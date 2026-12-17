@@ -1,4 +1,7 @@
 ---
+pagetitle: "Cheat sheet: VR presentations"
+pageurl: "https://learn.jollify.app/cheat-sheet/vr/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 updated: "2026-12-16"
 title: "Cheat sheet: VR presentations"
 description: "Every example from the Writing guide's VR presentations page, to print."

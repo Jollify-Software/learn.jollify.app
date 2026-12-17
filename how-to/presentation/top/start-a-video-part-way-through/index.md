@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Start a video part-way through"
+pageurl: "https://learn.jollify.app/how-to/presentation/top/start-a-video-part-way-through/"
+pageimage: "https://learn.jollify.app/media/video-start.png"
 title: "Start a video part-way through"
 kinds: [presentation]
 panel: top

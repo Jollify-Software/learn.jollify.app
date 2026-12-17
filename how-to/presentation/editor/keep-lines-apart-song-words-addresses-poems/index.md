@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Keep lines apart: song words, addresses, poems"
+pageurl: "https://learn.jollify.app/how-to/presentation/editor/keep-lines-apart-song-words-addresses-poems/"
+pageimage: "https://learn.jollify.app/media/keep-lines.png"
 title: "Keep lines apart: song words, addresses, poems"
 kinds: [presentation]
 panel: editor

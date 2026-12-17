@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-17"
+pagetitle: "Hang a picture on a wall"
+pageurl: "https://learn.jollify.app/how-to/layout/plan/hang-a-picture-on-a-wall/"
+pageimage: "https://learn.jollify.app/media/layout-hang-picture.png"
 title: "Hang a picture on a wall"
 kinds: [layout]
 panel: plan

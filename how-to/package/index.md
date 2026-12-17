@@ -1,4 +1,7 @@
 ---
+pagetitle: "Packages"
+pageurl: "https://learn.jollify.app/how-to/package/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Packages"
 description: "How to… on the packages screen."
 template: writing

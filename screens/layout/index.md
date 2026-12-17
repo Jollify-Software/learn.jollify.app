@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "The virtual layout screen"
+pageurl: "https://learn.jollify.app/screens/layout/"
+pageimage: "https://learn.jollify.app/media/screens/layout.png"
 template: writing
 order: 4
 title: "The virtual layout screen"

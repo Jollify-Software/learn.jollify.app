@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Type a page instead"
+pageurl: "https://learn.jollify.app/how-to/website/writer/type-a-page-instead/"
+pageimage: "https://learn.jollify.app/media/site-write.png"
 title: "Type a page instead"
 kinds: [website]
 panel: writer

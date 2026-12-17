@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Add speaker notes"
+pageurl: "https://learn.jollify.app/how-to/presentation/notes/add-speaker-notes/"
+pageimage: "https://learn.jollify.app/media/notes.png"
 title: "Add speaker notes"
 kinds: [presentation]
 panel: notes

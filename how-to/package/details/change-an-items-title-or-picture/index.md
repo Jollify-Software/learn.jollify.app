@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Change an item’s title or picture"
+pageurl: "https://learn.jollify.app/how-to/package/details/change-an-items-title-or-picture/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Change an item’s title or picture"
 kinds: [package]
 panel: details

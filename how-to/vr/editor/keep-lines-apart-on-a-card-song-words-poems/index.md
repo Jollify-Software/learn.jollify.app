@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Keep lines apart on a card: song words, poems"
+pageurl: "https://learn.jollify.app/how-to/vr/editor/keep-lines-apart-on-a-card-song-words-poems/"
+pageimage: "https://learn.jollify.app/media/vr-keep-lines.png"
 title: "Keep lines apart on a card: song words, poems"
 kinds: [vr]
 panel: editor

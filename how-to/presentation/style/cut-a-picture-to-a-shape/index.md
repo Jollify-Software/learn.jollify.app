@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Cut a picture to a shape"
+pageurl: "https://learn.jollify.app/how-to/presentation/style/cut-a-picture-to-a-shape/"
+pageimage: "https://learn.jollify.app/media/crop-picture.png"
 title: "Cut a picture to a shape"
 kinds: [presentation]
 panel: style

@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Put a chart in a chapter"
+pageurl: "https://learn.jollify.app/how-to/report/top/put-a-chart-in-a-chapter/"
+pageimage: "https://learn.jollify.app/media/report-chart.png"
 title: "Put a chart in a chapter"
 kinds: [report]
 panel: top

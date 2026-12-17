@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "The VR presentation screen"
+pageurl: "https://learn.jollify.app/screens/vr/"
+pageimage: "https://learn.jollify.app/media/screens/vr.png"
 template: writing
 order: 5
 title: "The VR presentation screen"

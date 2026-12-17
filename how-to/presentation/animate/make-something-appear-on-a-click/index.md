@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Make something appear on a click"
+pageurl: "https://learn.jollify.app/how-to/presentation/animate/make-something-appear-on-a-click/"
+pageimage: "https://learn.jollify.app/media/reveal.png"
 title: "Make something appear on a click"
 kinds: [presentation]
 panel: animate

@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Show a list’s cards on a page (your team, opening hours)"
+pageurl: "https://learn.jollify.app/how-to/website/top/show-a-lists-cards-on-a-page-your-team-opening-hours/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Show a list’s cards on a page (your team, opening hours)"
 kinds: [website]
 panel: top

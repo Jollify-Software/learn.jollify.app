@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Put a chart on a slide"
+pageurl: "https://learn.jollify.app/how-to/presentation/top/put-a-chart-on-a-slide/"
+pageimage: "https://learn.jollify.app/media/insert-chart.png"
 title: "Put a chart on a slide"
 kinds: [presentation]
 panel: top

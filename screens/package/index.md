@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "The package screen"
+pageurl: "https://learn.jollify.app/screens/package/"
+pageimage: "https://learn.jollify.app/media/screens/package.png"
 template: writing
 order: 6
 title: "The package screen"

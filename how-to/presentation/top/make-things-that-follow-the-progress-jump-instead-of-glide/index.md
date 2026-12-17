@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Make things that follow the progress jump instead of glide"
+pageurl: "https://learn.jollify.app/how-to/presentation/top/make-things-that-follow-the-progress-jump-instead-of-glide/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Make things that follow the progress jump instead of glide"
 kinds: [presentation]
 panel: top

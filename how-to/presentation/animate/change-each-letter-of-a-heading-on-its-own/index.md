@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Change each letter of a heading on its own"
+pageurl: "https://learn.jollify.app/how-to/presentation/animate/change-each-letter-of-a-heading-on-its-own/"
+pageimage: "https://learn.jollify.app/media/split-letters.png"
 title: "Change each letter of a heading on its own"
 kinds: [presentation]
 panel: animate

@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Add a platform"
+pageurl: "https://learn.jollify.app/how-to/vr/editor/add-a-platform/"
+pageimage: "https://learn.jollify.app/media/vr-platform.png"
 title: "Add a platform"
 kinds: [vr]
 panel: editor

@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Add a picture or a 3D model"
+pageurl: "https://learn.jollify.app/how-to/website/top/add-a-picture-or-a-3d-model/"
+pageimage: "https://learn.jollify.app/media/site-insert.png"
 title: "Add a picture or a 3D model"
 kinds: [website]
 panel: top

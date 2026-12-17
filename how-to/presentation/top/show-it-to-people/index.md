@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Show it to people"
+pageurl: "https://learn.jollify.app/how-to/presentation/top/show-it-to-people/"
+pageimage: "https://learn.jollify.app/media/present.png"
 title: "Show it to people"
 kinds: [presentation]
 panel: top

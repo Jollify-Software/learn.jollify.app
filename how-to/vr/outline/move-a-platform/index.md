@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Move a platform"
+pageurl: "https://learn.jollify.app/how-to/vr/outline/move-a-platform/"
+pageimage: "https://learn.jollify.app/media/vr-move.png"
 title: "Move a platform"
 kinds: [vr]
 panel: outline

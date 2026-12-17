@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Use the same kind of list in another website"
+pageurl: "https://learn.jollify.app/how-to/website/outline/use-the-same-kind-of-list-in-another-website/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Use the same kind of list in another website"
 kinds: [website]
 panel: outline

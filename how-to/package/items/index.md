@@ -1,4 +1,7 @@
 ---
+pagetitle: "Items"
+pageurl: "https://learn.jollify.app/how-to/package/items/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Items"
 description: "What is in the package, in the order the Jollify app shows it. Drag to change the order; New group puts items under a heading."
 template: writing

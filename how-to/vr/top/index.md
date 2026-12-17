@@ -1,4 +1,7 @@
 ---
+pagetitle: "Top bar"
+pageurl: "https://learn.jollify.app/how-to/vr/top/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Top bar"
 description: "Things for the whole presentation: Insert (scenes too), Undo and Redo, Help and Export."
 template: writing

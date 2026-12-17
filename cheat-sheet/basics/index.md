@@ -1,4 +1,7 @@
 ---
+pagetitle: "Cheat sheet: The basics"
+pageurl: "https://learn.jollify.app/cheat-sheet/basics/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 updated: "2026-12-17"
 title: "Cheat sheet: The basics"
 description: "Every example from the Writing guide's The basics page, to print."

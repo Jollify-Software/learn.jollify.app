@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Find out what I can write"
+pageurl: "https://learn.jollify.app/how-to/presentation/guide/find-out-what-i-can-write/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Find out what I can write"
 kinds: [presentation]
 panel: guide

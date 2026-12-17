@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Change a room’s name, size or colours"
+pageurl: "https://learn.jollify.app/how-to/layout/properties/change-a-rooms-name-size-or-colours/"
+pageimage: "https://learn.jollify.app/media/layout-properties.png"
 title: "Change a room’s name, size or colours"
 kinds: [layout]
 panel: properties

@@ -1,4 +1,7 @@
 ---
+pagetitle: "Documents"
+pageurl: "https://learn.jollify.app/how-to/dashboard/documents/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Documents"
 description: "Everything you have made, newest first. Click a card to open it; ⋯ on a card copies, renames, deletes it or adds it to a package."
 template: writing

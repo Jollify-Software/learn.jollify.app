@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Venues"
+pageurl: "https://learn.jollify.app/writing/venues/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 cheatsheet: "cheat-sheet/venues/"
 title: Venues
 type: scene

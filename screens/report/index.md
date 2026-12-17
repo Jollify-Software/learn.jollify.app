@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "The report screen"
+pageurl: "https://learn.jollify.app/screens/report/"
+pageimage: "https://learn.jollify.app/media/screens/report.png"
 template: writing
 order: 2
 title: "The report screen"

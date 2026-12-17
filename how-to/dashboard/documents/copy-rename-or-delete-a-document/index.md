@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Copy, rename or delete a document"
+pageurl: "https://learn.jollify.app/how-to/dashboard/documents/copy-rename-or-delete-a-document/"
+pageimage: "https://learn.jollify.app/media/dashboard-copy.png"
 title: "Copy, rename or delete a document"
 kinds: [dashboard]
 panel: documents

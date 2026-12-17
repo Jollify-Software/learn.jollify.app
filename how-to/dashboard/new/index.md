@@ -1,4 +1,7 @@
 ---
+pagetitle: "New (+)"
+pageurl: "https://learn.jollify.app/how-to/dashboard/new/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "New (+)"
 description: "Starts something: a presentation, report, website, virtual layout, VR presentation or note, empty or from a template. It also opens files you were sent."
 template: writing

@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Change the order things appear"
+pageurl: "https://learn.jollify.app/how-to/presentation/animate/change-the-order-things-appear/"
+pageimage: "https://learn.jollify.app/media/build-order.png"
 title: "Change the order things appear"
 kinds: [presentation]
 panel: animate

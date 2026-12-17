@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Change colours, fonts or sizes"
+pageurl: "https://learn.jollify.app/how-to/report/style/change-colours-fonts-or-sizes/"
+pageimage: "https://learn.jollify.app/media/report-style.png"
 title: "Change colours, fonts or sizes"
 kinds: [report]
 panel: style

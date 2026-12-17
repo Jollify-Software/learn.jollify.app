@@ -1,4 +1,7 @@
 ---
+pagetitle: "Scene"
+pageurl: "https://learn.jollify.app/how-to/layout/scene/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Scene"
 description: "The place in 3D, built as you draw. Overview looks from above; Walk walks round at eye height."
 template: writing

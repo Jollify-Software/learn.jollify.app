@@ -1,4 +1,7 @@
 ---
+pagetitle: "In every editor"
+pageurl: "https://learn.jollify.app/how-to/everywhere/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "In every editor"
 description: "How to… that works the same in several editors."
 template: writing

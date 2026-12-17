@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "The website screen"
+pageurl: "https://learn.jollify.app/screens/website/"
+pageimage: "https://learn.jollify.app/media/screens/website.png"
 template: writing
 order: 3
 title: "The website screen"

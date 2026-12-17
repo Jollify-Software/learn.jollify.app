@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Send it to someone or keep a copy"
+pageurl: "https://learn.jollify.app/how-to/presentation/top/send-it-to-someone-or-keep-a-copy/"
+pageimage: "https://learn.jollify.app/media/export.png"
 title: "Send it to someone or keep a copy"
 kinds: [presentation]
 panel: top

@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Change the look of the cards"
+pageurl: "https://learn.jollify.app/how-to/vr/style/change-the-look-of-the-cards/"
+pageimage: "https://learn.jollify.app/media/vr-style.png"
 title: "Change the look of the cards"
 kinds: [vr]
 panel: style

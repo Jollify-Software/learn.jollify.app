@@ -1,4 +1,7 @@
 ---
+pagetitle: "Outline"
+pageurl: "https://learn.jollify.app/how-to/website/outline/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Outline"
 description: "The website’s pages and what is on each. + Page adds a page; the ⚙ at the top has the site’s settings, the shop’s too."
 template: writing

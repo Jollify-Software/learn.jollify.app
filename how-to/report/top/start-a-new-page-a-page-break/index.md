@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Start a new page (a page break)"
+pageurl: "https://learn.jollify.app/how-to/report/top/start-a-new-page-a-page-break/"
+pageimage: "https://learn.jollify.app/media/report-new-page.png"
 title: "Start a new page (a page break)"
 kinds: [report]
 panel: top

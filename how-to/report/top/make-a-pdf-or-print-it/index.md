@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Make a PDF or print it"
+pageurl: "https://learn.jollify.app/how-to/report/top/make-a-pdf-or-print-it/"
+pageimage: "https://learn.jollify.app/media/report-pdf.png"
 title: "Make a PDF or print it"
 kinds: [report]
 panel: top

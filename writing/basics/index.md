@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-17"
+pagetitle: "The basics"
+pageurl: "https://learn.jollify.app/writing/basics/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 cheatsheet: "cheat-sheet/basics/"
 title: The basics
 type: presentation

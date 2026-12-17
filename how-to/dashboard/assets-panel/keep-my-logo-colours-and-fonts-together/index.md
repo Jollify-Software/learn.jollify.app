@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-17"
+pagetitle: "Keep my logo, colours and fonts together"
+pageurl: "https://learn.jollify.app/how-to/dashboard/assets-panel/keep-my-logo-colours-and-fonts-together/"
+pageimage: "https://learn.jollify.app/media/dashboard-brand.png"
 title: "Keep my logo, colours and fonts together"
 kinds: [dashboard]
 panel: assets

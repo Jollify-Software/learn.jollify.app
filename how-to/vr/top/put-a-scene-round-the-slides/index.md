@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Put a scene round the slides"
+pageurl: "https://learn.jollify.app/how-to/vr/top/put-a-scene-round-the-slides/"
+pageimage: "https://learn.jollify.app/media/vr-scene.png"
 title: "Put a scene round the slides"
 kinds: [vr]
 panel: top

@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Add a page"
+pageurl: "https://learn.jollify.app/how-to/website/outline/add-a-page/"
+pageimage: "https://learn.jollify.app/media/site-add-page.png"
 title: "Add a page"
 kinds: [website]
 panel: outline

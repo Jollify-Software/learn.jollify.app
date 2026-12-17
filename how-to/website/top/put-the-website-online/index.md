@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Put the website online"
+pageurl: "https://learn.jollify.app/how-to/website/top/put-the-website-online/"
+pageimage: "https://learn.jollify.app/media/site-online.png"
 title: "Put the website online"
 kinds: [website]
 panel: top

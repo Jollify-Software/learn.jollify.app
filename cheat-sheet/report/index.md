@@ -1,4 +1,7 @@
 ---
+pagetitle: "Cheat sheet: Reports"
+pageurl: "https://learn.jollify.app/cheat-sheet/report/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 updated: "2026-12-16"
 title: "Cheat sheet: Reports"
 description: "Every example from the Writing guide's Reports page, to print."

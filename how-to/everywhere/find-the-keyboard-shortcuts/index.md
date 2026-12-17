@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Find the keyboard shortcuts"
+pageurl: "https://learn.jollify.app/how-to/everywhere/find-the-keyboard-shortcuts/"
+pageimage: "https://learn.jollify.app/media/shortcuts.png"
 title: "Find the keyboard shortcuts"
 kinds: [dashboard, presentation, report, website]
 panel: everywhere

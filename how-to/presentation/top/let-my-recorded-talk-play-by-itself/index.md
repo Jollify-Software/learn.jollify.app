@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Let my recorded talk play by itself"
+pageurl: "https://learn.jollify.app/how-to/presentation/top/let-my-recorded-talk-play-by-itself/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Let my recorded talk play by itself"
 kinds: [presentation]
 panel: top

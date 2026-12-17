@@ -1,4 +1,7 @@
 ---
+pagetitle: "Cheat sheet: Websites"
+pageurl: "https://learn.jollify.app/cheat-sheet/website/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 updated: "2026-12-16"
 title: "Cheat sheet: Websites"
 description: "Every example from the Writing guide's Websites page, to print."

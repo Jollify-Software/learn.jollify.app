@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Delete several slides at once"
+pageurl: "https://learn.jollify.app/how-to/presentation/outline/delete-several-slides-at-once/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Delete several slides at once"
 kinds: [presentation]
 panel: outline

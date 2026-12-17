@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Show or hide \"3 of 9\" on a tablet"
+pageurl: "https://learn.jollify.app/how-to/presentation/top/show-or-hide-3-of-9-on-a-tablet/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Show or hide \"3 of 9\" on a tablet"
 kinds: [presentation]
 panel: top

@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Make a website from a Publisher newsletter"
+pageurl: "https://learn.jollify.app/how-to/website/top/make-a-website-from-a-publisher-newsletter/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Make a website from a Publisher newsletter"
 kinds: [website]
 panel: top

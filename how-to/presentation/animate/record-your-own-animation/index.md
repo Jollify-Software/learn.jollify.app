@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Record your own animation"
+pageurl: "https://learn.jollify.app/how-to/presentation/animate/record-your-own-animation/"
+pageimage: "https://learn.jollify.app/media/record-animation.png"
 title: "Record your own animation"
 kinds: [presentation]
 panel: animate

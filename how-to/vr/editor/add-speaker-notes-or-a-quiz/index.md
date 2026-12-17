@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Add speaker notes or a quiz"
+pageurl: "https://learn.jollify.app/how-to/vr/editor/add-speaker-notes-or-a-quiz/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Add speaker notes or a quiz"
 kinds: [vr]
 panel: editor

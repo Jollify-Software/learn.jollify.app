@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Add sheet music"
+pageurl: "https://learn.jollify.app/how-to/everywhere/add-sheet-music/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Add sheet music"
 kinds: [presentation, report, website]
 panel: top

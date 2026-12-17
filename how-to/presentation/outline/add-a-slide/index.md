@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Add a slide"
+pageurl: "https://learn.jollify.app/how-to/presentation/outline/add-a-slide/"
+pageimage: "https://learn.jollify.app/media/add-slide.png"
 title: "Add a slide"
 kinds: [presentation]
 panel: outline

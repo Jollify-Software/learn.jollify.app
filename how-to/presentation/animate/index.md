@@ -1,4 +1,7 @@
 ---
+pagetitle: "Animate (in the Style panel)"
+pageurl: "https://learn.jollify.app/how-to/presentation/animate/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Animate (in the Style panel)"
 description: "How the thing you chose arrives on a press, its letters one by one if you like, and what a click on it does when you present."
 template: writing

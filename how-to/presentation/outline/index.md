@@ -1,4 +1,7 @@
 ---
+pagetitle: "Outline"
+pageurl: "https://learn.jollify.app/how-to/presentation/outline/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Outline"
 description: "Every slide, in order. Click one to show it, drag one to move it, and press ⋯ beside it to copy, delete or hide it."
 template: writing

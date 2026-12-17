@@ -1,4 +1,7 @@
 ---
+pagetitle: "Editor"
+pageurl: "https://learn.jollify.app/how-to/presentation/editor/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Editor"
 description: "The same presentation as words you type. A line of three dashes, ---, starts a new slide, as between the slides already there; change either side and the other follows."
 template: writing

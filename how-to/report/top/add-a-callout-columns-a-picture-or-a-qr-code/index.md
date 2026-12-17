@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Add a callout, columns, a picture or a QR code"
+pageurl: "https://learn.jollify.app/how-to/report/top/add-a-callout-columns-a-picture-or-a-qr-code/"
+pageimage: "https://learn.jollify.app/media/report-insert.png"
 title: "Add a callout, columns, a picture or a QR code"
 kinds: [report]
 panel: top

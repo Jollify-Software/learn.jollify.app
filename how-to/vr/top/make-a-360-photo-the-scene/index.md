@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Make a 360° photo the scene"
+pageurl: "https://learn.jollify.app/how-to/vr/top/make-a-360-photo-the-scene/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Make a 360° photo the scene"
 kinds: [vr]
 panel: top

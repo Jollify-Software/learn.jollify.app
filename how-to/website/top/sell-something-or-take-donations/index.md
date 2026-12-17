@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Sell something or take donations"
+pageurl: "https://learn.jollify.app/how-to/website/top/sell-something-or-take-donations/"
+pageimage: "https://learn.jollify.app/media/site-sell.png"
 title: "Sell something or take donations"
 kinds: [website]
 panel: top

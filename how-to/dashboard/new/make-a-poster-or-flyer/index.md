@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Make a poster or flyer"
+pageurl: "https://learn.jollify.app/how-to/dashboard/new/make-a-poster-or-flyer/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Make a poster or flyer"
 kinds: [dashboard]
 panel: new

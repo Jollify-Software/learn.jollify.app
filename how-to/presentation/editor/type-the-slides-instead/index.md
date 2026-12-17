@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Type the slides instead"
+pageurl: "https://learn.jollify.app/how-to/presentation/editor/type-the-slides-instead/"
+pageimage: "https://learn.jollify.app/media/write-slides.png"
 title: "Type the slides instead"
 kinds: [presentation]
 panel: editor

@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Stop the slides moving"
+pageurl: "https://learn.jollify.app/how-to/presentation/top/stop-the-slides-moving/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Stop the slides moving"
 kinds: [presentation]
 panel: top

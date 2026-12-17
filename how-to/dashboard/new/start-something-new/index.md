@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Start something new"
+pageurl: "https://learn.jollify.app/how-to/dashboard/new/start-something-new/"
+pageimage: "https://learn.jollify.app/media/dashboard-template.png"
 title: "Start something new"
 kinds: [dashboard]
 panel: new

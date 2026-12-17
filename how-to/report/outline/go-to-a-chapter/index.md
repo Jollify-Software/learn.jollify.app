@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Go to a chapter"
+pageurl: "https://learn.jollify.app/how-to/report/outline/go-to-a-chapter/"
+pageimage: "https://learn.jollify.app/media/report-go.png"
 title: "Go to a chapter"
 kinds: [report]
 panel: outline

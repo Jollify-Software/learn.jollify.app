@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Writing guide"
+pageurl: "https://learn.jollify.app/writing/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: Writing guide
 description: What you can write in Jollify, with an example for each thing.
 template: section

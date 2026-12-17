@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Write a chapter"
+pageurl: "https://learn.jollify.app/how-to/report/writer/write-a-chapter/"
+pageimage: "https://learn.jollify.app/media/report-write.png"
 title: "Write a chapter"
 kinds: [report]
 panel: writer

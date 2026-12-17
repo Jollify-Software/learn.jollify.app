@@ -1,4 +1,7 @@
 ---
+pagetitle: "Cheat sheets"
+pageurl: "https://learn.jollify.app/cheat-sheet/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Cheat sheets"
 description: "Every example from the Writing guide, one sheet per kind of document, to print."
 template: section

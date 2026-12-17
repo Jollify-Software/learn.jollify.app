@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Save my work"
+pageurl: "https://learn.jollify.app/how-to/everywhere/save-my-work/"
+pageimage: "https://learn.jollify.app/media/saved.png"
 title: "Save my work"
 kinds: [presentation, report, website, layout, vr]
 panel: everywhere

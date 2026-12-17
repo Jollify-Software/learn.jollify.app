@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Change the order of the menu"
+pageurl: "https://learn.jollify.app/how-to/website/outline/change-the-order-of-the-menu/"
+pageimage: "https://learn.jollify.app/media/site-menu.png"
 title: "Change the order of the menu"
 kinds: [website]
 panel: outline

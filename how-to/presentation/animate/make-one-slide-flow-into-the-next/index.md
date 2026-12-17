@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Make one slide flow into the next"
+pageurl: "https://learn.jollify.app/how-to/presentation/animate/make-one-slide-flow-into-the-next/"
+pageimage: "https://learn.jollify.app/media/auto-animate.png"
 title: "Make one slide flow into the next"
 kinds: [presentation]
 panel: animate

@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Add something to the package"
+pageurl: "https://learn.jollify.app/how-to/package/items/add-something-to-the-package/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Add something to the package"
 kinds: [package]
 panel: items

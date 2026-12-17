@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Put items under a heading"
+pageurl: "https://learn.jollify.app/how-to/package/items/put-items-under-a-heading/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Put items under a heading"
 kinds: [package]
 panel: items

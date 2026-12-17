@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Open a file someone sent me"
+pageurl: "https://learn.jollify.app/how-to/dashboard/new/open-a-file-someone-sent-me/"
+pageimage: "https://learn.jollify.app/media/dashboard-open-file.png"
 title: "Open a file someone sent me"
 kinds: [dashboard]
 panel: new

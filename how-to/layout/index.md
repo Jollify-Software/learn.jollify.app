@@ -1,4 +1,7 @@
 ---
+pagetitle: "Virtual layouts"
+pageurl: "https://learn.jollify.app/how-to/layout/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Virtual layouts"
 description: "How to… on the virtual layouts screen."
 template: writing

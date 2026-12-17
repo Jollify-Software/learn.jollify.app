@@ -1,4 +1,7 @@
 ---
+pagetitle: "Properties"
+pageurl: "https://learn.jollify.app/how-to/layout/properties/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Properties"
 description: "The room, door or wall you chose: its name, size, colours and what is in it."
 template: writing

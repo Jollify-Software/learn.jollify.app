@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Make one thing show another when it is clicked"
+pageurl: "https://learn.jollify.app/how-to/presentation/animate/make-one-thing-show-another-when-it-is-clicked/"
+pageimage: "https://learn.jollify.app/media/click-show.png"
 title: "Make one thing show another when it is clicked"
 kinds: [presentation]
 panel: animate

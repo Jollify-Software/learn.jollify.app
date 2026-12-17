@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Change the words on a slide"
+pageurl: "https://learn.jollify.app/how-to/presentation/designer/change-the-words-on-a-slide/"
+pageimage: "https://learn.jollify.app/media/change-words.png"
 title: "Change the words on a slide"
 kinds: [presentation]
 panel: designer

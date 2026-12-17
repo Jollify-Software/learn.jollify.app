@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-17"
+pagetitle: "Use my brand for something new"
+pageurl: "https://learn.jollify.app/how-to/dashboard/new/use-my-brand-for-something-new/"
+pageimage: "https://learn.jollify.app/media/dashboard-use-brand.png"
 title: "Use my brand for something new"
 kinds: [dashboard]
 panel: new

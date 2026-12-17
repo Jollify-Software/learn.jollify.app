@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Set the title, cover and paper size"
+pageurl: "https://learn.jollify.app/how-to/report/outline/set-the-title-cover-and-paper-size/"
+pageimage: "https://learn.jollify.app/media/report-settings.png"
 title: "Set the title, cover and paper size"
 kinds: [report]
 panel: outline

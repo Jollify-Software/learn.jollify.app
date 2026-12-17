@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Websites"
+pageurl: "https://learn.jollify.app/writing/website/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 cheatsheet: "cheat-sheet/website/"
 title: Websites
 type: site

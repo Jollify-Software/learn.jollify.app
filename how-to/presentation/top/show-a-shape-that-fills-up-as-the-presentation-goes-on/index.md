@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Show a shape that fills up as the presentation goes on"
+pageurl: "https://learn.jollify.app/how-to/presentation/top/show-a-shape-that-fills-up-as-the-presentation-goes-on/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Show a shape that fills up as the presentation goes on"
 kinds: [presentation]
 panel: top

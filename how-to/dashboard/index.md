@@ -1,4 +1,7 @@
 ---
+pagetitle: "Dashboard"
+pageurl: "https://learn.jollify.app/how-to/dashboard/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Dashboard"
 description: "How to… on the Dashboard."
 template: writing

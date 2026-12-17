@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Add another storey"
+pageurl: "https://learn.jollify.app/how-to/layout/outline/add-another-storey/"
+pageimage: "https://learn.jollify.app/media/layout-storey.png"
 title: "Add another storey"
 kinds: [layout]
 panel: outline

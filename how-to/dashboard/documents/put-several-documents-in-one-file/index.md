@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-17"
+pagetitle: "Put several documents in one file"
+pageurl: "https://learn.jollify.app/how-to/dashboard/documents/put-several-documents-in-one-file/"
+pageimage: "https://learn.jollify.app/media/dashboard-package.png"
 title: "Put several documents in one file"
 kinds: [dashboard]
 panel: documents

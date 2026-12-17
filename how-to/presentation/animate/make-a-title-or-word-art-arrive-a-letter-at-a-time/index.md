@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Make a title or Word art arrive a letter at a time"
+pageurl: "https://learn.jollify.app/how-to/presentation/animate/make-a-title-or-word-art-arrive-a-letter-at-a-time/"
+pageimage: "https://learn.jollify.app/media/letter-by-letter.png"
 title: "Make a title or Word art arrive a letter at a time"
 kinds: [presentation]
 panel: animate

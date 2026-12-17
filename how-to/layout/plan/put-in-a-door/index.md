@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Put in a door"
+pageurl: "https://learn.jollify.app/how-to/layout/plan/put-in-a-door/"
+pageimage: "https://learn.jollify.app/media/layout-door.png"
 title: "Put in a door"
 kinds: [layout]
 panel: plan

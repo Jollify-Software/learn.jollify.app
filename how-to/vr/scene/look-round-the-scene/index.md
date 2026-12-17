@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Look round the scene"
+pageurl: "https://learn.jollify.app/how-to/vr/scene/look-round-the-scene/"
+pageimage: "https://learn.jollify.app/media/vr-look.png"
 title: "Look round the scene"
 kinds: [vr]
 panel: scene

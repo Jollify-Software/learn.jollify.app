@@ -34,7 +34,8 @@ a { color: var(--link); }
 
 .site-header { display: flex; gap: 24px; align-items: center; flex-wrap: wrap; padding: 12px 24px; background: var(--cyan); color: ivory; }
 .site-header a { color: ivory; }
-.site-header .home { font-family: Oswald, system-ui, sans-serif; font-size: 1.3rem; text-decoration: none; }
+.site-header .home { display: inline-flex; gap: 8px; align-items: center; font-family: Oswald, system-ui, sans-serif; font-size: 1.3rem; text-decoration: none; }
+.site-header .home::before { content: ""; width: 28px; height: 32px; background: url(images/logo.png) center / contain no-repeat; }
 .site-header nav { display: flex; gap: 16px; flex-wrap: wrap; }
 .site-header .site-links { display: flex; gap: 16px; align-items: center; margin-left: auto; }
 .site-header .open-app { padding: 6px 14px; border-radius: 6px; background: ivory; color: var(--cyan); font-weight: 600; text-decoration: none; }

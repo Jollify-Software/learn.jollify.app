@@ -1,4 +1,7 @@
 ---
+pagetitle: "Websites"
+pageurl: "https://learn.jollify.app/how-to/website/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Websites"
 description: "How to… on the websites screen."
 template: writing

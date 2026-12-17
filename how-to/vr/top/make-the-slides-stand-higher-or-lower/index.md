@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Make the ## slides stand higher (or lower)"
+pageurl: "https://learn.jollify.app/how-to/vr/top/make-the-slides-stand-higher-or-lower/"
+pageimage: "https://learn.jollify.app/media/vr-heights.png"
 title: "Make the ## slides stand higher (or lower)"
 kinds: [vr]
 panel: top

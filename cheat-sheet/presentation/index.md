@@ -1,4 +1,7 @@
 ---
+pagetitle: "Cheat sheet: Presentations"
+pageurl: "https://learn.jollify.app/cheat-sheet/presentation/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 updated: "2026-12-17"
 title: "Cheat sheet: Presentations"
 description: "Every example from the Writing guide's Presentations page, to print."

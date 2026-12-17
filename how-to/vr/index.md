@@ -1,4 +1,7 @@
 ---
+pagetitle: "VR presentations"
+pageurl: "https://learn.jollify.app/how-to/vr/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "VR presentations"
 description: "How to… on the vr presentations screen."
 template: writing

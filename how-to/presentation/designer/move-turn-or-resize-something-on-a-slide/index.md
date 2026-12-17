@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Move, turn or resize something on a slide"
+pageurl: "https://learn.jollify.app/how-to/presentation/designer/move-turn-or-resize-something-on-a-slide/"
+pageimage: "https://learn.jollify.app/media/move-turn.png"
 title: "Move, turn or resize something on a slide"
 kinds: [presentation]
 panel: designer

@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Reports"
+pageurl: "https://learn.jollify.app/writing/report/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 cheatsheet: "cheat-sheet/report/"
 title: Reports
 type: report

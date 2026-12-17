@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "VR presentations"
+pageurl: "https://learn.jollify.app/writing/vr/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 cheatsheet: "cheat-sheet/vr/"
 title: VR presentations
 type: vr

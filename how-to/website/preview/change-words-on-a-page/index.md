@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Change words on a page"
+pageurl: "https://learn.jollify.app/how-to/website/preview/change-words-on-a-page/"
+pageimage: "https://learn.jollify.app/media/site-words.png"
 title: "Change words on a page"
 kinds: [website]
 panel: preview

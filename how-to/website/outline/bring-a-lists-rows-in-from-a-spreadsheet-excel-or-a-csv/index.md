@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Bring a list’s rows in from a spreadsheet (Excel or a .csv)"
+pageurl: "https://learn.jollify.app/how-to/website/outline/bring-a-lists-rows-in-from-a-spreadsheet-excel-or-a-csv/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Bring a list’s rows in from a spreadsheet (Excel or a .csv)"
 kinds: [website]
 panel: outline

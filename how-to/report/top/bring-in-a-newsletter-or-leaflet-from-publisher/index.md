@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Bring in a newsletter or leaflet from Publisher"
+pageurl: "https://learn.jollify.app/how-to/report/top/bring-in-a-newsletter-or-leaflet-from-publisher/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Bring in a newsletter or leaflet from Publisher"
 kinds: [report]
 panel: top

@@ -1,4 +1,7 @@
 ---
+pagetitle: "Plan"
+pageurl: "https://learn.jollify.app/how-to/layout/plan/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Plan"
 description: "The floor plan, seen from above. Draw rooms, doors and walls on it with the tools along its top."
 template: writing

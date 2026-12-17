@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Add a picture, chart, table, video or quiz"
+pageurl: "https://learn.jollify.app/how-to/presentation/top/add-a-picture-chart-table-video-or-quiz/"
+pageimage: "https://learn.jollify.app/media/insert-table.png"
 title: "Add a picture, chart, table, video or quiz"
 kinds: [presentation]
 panel: top

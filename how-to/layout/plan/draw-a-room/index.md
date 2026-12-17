@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Draw a room"
+pageurl: "https://learn.jollify.app/how-to/layout/plan/draw-a-room/"
+pageimage: "https://learn.jollify.app/media/layout-room.png"
 title: "Draw a room"
 kinds: [layout]
 panel: plan

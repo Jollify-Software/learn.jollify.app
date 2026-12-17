@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Put a quiz on a slide"
+pageurl: "https://learn.jollify.app/how-to/presentation/top/put-a-quiz-on-a-slide/"
+pageimage: "https://learn.jollify.app/media/insert-quiz.png"
 title: "Put a quiz on a slide"
 kinds: [presentation]
 panel: top

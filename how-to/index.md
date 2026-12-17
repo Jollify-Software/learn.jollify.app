@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "How to…"
+pageurl: "https://learn.jollify.app/how-to/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: How to…
 description: Answers to what people ask, screen by screen, in plain words.
 template: writing

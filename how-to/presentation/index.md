@@ -1,4 +1,7 @@
 ---
+pagetitle: "Presentations"
+pageurl: "https://learn.jollify.app/how-to/presentation/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Presentations"
 description: "How to… on the presentations screen."
 template: writing

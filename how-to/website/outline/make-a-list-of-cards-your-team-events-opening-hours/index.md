@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Make a list of cards (your team, events, opening hours)"
+pageurl: "https://learn.jollify.app/how-to/website/outline/make-a-list-of-cards-your-team-events-opening-hours/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Make a list of cards (your team, events, opening hours)"
 kinds: [website]
 panel: outline

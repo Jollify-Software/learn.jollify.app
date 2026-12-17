@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "See it in 3D"
+pageurl: "https://learn.jollify.app/how-to/layout/scene/see-it-in-3d/"
+pageimage: "https://learn.jollify.app/media/layout-scene.png"
 title: "See it in 3D"
 kinds: [layout]
 panel: scene

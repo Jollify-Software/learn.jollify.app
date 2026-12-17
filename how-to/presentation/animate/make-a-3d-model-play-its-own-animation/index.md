@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Make a 3D model play its own animation"
+pageurl: "https://learn.jollify.app/how-to/presentation/animate/make-a-3d-model-play-its-own-animation/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Make a 3D model play its own animation"
 kinds: [presentation]
 panel: animate

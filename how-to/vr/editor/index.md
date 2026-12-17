@@ -1,4 +1,7 @@
 ---
+pagetitle: "Editor"
+pageurl: "https://learn.jollify.app/how-to/vr/editor/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Editor"
 description: "The slides as words you type. Each heading starts a slide, and each slide is a platform you stand on."
 template: writing

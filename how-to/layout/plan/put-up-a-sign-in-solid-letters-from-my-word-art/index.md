@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-17"
+pagetitle: "Put up a sign in solid letters, from my Word art"
+pageurl: "https://learn.jollify.app/how-to/layout/plan/put-up-a-sign-in-solid-letters-from-my-word-art/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Put up a sign in solid letters, from my Word art"
 kinds: [layout]
 panel: plan

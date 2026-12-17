@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Bring in a report from Word"
+pageurl: "https://learn.jollify.app/how-to/report/top/bring-in-a-report-from-word/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Bring in a report from Word"
 kinds: [report]
 panel: top

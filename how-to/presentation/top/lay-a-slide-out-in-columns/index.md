@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Lay a slide out in columns"
+pageurl: "https://learn.jollify.app/how-to/presentation/top/lay-a-slide-out-in-columns/"
+pageimage: "https://learn.jollify.app/media/two-columns.png"
 title: "Lay a slide out in columns"
 kinds: [presentation]
 panel: top

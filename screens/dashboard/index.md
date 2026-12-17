@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "The Dashboard"
+pageurl: "https://learn.jollify.app/screens/dashboard/"
+pageimage: "https://learn.jollify.app/media/screens/dashboard.png"
 template: writing
 order: 0
 title: "The Dashboard"

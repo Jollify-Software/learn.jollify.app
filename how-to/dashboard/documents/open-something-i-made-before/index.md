@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Open something I made before"
+pageurl: "https://learn.jollify.app/how-to/dashboard/documents/open-something-i-made-before/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Open something I made before"
 kinds: [dashboard]
 panel: documents

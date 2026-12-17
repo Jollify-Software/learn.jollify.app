@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-17"
+pagetitle: "Move something along a path"
+pageurl: "https://learn.jollify.app/how-to/presentation/animate/move-something-along-a-path/"
+pageimage: "https://learn.jollify.app/media/move-path.png"
 title: "Move something along a path"
 kinds: [presentation]
 panel: animate

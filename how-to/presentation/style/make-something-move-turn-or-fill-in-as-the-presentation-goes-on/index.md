@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Make something move, turn or fill in as the presentation goes on"
+pageurl: "https://learn.jollify.app/how-to/presentation/style/make-something-move-turn-or-fill-in-as-the-presentation-goes-on/"
+pageimage: "https://learn.jollify.app/media/follow-progress.png"
 title: "Make something move, turn or fill in as the presentation goes on"
 kinds: [presentation]
 panel: style

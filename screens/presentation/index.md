@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "The presentation screen"
+pageurl: "https://learn.jollify.app/screens/presentation/"
+pageimage: "https://learn.jollify.app/media/screens/presentation.png"
 template: writing
 order: 1
 title: "The presentation screen"

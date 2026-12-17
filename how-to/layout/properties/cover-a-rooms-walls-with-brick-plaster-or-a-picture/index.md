@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-17"
+pagetitle: "Cover a room’s walls with brick, plaster or a picture"
+pageurl: "https://learn.jollify.app/how-to/layout/properties/cover-a-rooms-walls-with-brick-plaster-or-a-picture/"
+pageimage: "https://learn.jollify.app/media/layout-wall-picture.png"
 title: "Cover a room’s walls with brick, plaster or a picture"
 kinds: [layout]
 panel: properties

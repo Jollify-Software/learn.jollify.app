@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Give something a shadow"
+pageurl: "https://learn.jollify.app/how-to/presentation/style/give-something-a-shadow/"
+pageimage: "https://learn.jollify.app/media/shadow.png"
 title: "Give something a shadow"
 kinds: [presentation]
 panel: style

@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Add a formula, such as a fraction"
+pageurl: "https://learn.jollify.app/how-to/everywhere/add-a-formula-such-as-a-fraction/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Add a formula, such as a fraction"
 kinds: [presentation, report, website]
 panel: top

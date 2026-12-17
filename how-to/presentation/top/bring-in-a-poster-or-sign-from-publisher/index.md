@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Bring in a poster or sign from Publisher"
+pageurl: "https://learn.jollify.app/how-to/presentation/top/bring-in-a-poster-or-sign-from-publisher/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Bring in a poster or sign from Publisher"
 kinds: [presentation]
 panel: top

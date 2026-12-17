@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Change the look of every slide at once"
+pageurl: "https://learn.jollify.app/how-to/presentation/top/change-the-look-of-every-slide-at-once/"
+pageimage: "https://learn.jollify.app/media/theme.png"
 title: "Change the look of every slide at once"
 kinds: [presentation]
 panel: top

@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Show it in a headset"
+pageurl: "https://learn.jollify.app/how-to/vr/top/show-it-in-a-headset/"
+pageimage: "https://learn.jollify.app/media/vr-headset.png"
 title: "Show it in a headset"
 kinds: [vr]
 panel: top

@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Undo a change"
+pageurl: "https://learn.jollify.app/how-to/everywhere/undo-a-change/"
+pageimage: "https://learn.jollify.app/media/undo.png"
 title: "Undo a change"
 kinds: [presentation, report, website, layout, vr]
 panel: top

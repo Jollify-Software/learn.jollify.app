@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Make a title in Word art"
+pageurl: "https://learn.jollify.app/how-to/everywhere/make-a-title-in-word-art/"
+pageimage: "https://learn.jollify.app/media/word-art.png"
 title: "Make a title in Word art"
 kinds: [presentation, report, website]
 panel: top

@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-16"
+pagetitle: "Show it to visitors"
+pageurl: "https://learn.jollify.app/how-to/layout/top/show-it-to-visitors/"
+pageimage: "https://learn.jollify.app/media/layout-walk.png"
 title: "Show it to visitors"
 kinds: [layout]
 panel: top

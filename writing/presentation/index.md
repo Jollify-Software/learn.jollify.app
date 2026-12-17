@@ -1,5 +1,8 @@
 ---
 updated: "2026-12-17"
+pagetitle: "Presentations"
+pageurl: "https://learn.jollify.app/writing/presentation/"
+pageimage: "https://learn.jollify.app/images/share-card.png"
 cheatsheet: "cheat-sheet/presentation/"
 title: Presentations
 type: presentation
