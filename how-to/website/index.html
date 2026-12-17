@@ -13,35 +13,48 @@
     <meta property="og:url" content="https://learn.jollify.app/how-to/website/">
     <meta property="og:image" content="https://learn.jollify.app/images/share-card.png">
     <meta name="twitter:card" content="summary_large_image">
+    <!-- The site design jollify.app shares (SITES-PLAN §4: ../_www/design, copied in by the build), then learn's own. -->
+    <link rel="preload" href="../../design/fonts/nunito/nunito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin="">
+    <link href="../../design/site.css" rel="stylesheet">
     <link href="../../pagefind/pagefind-ui.css" rel="stylesheet">
     <link href="../../styles.css" rel="stylesheet">
+    <script defer="" src="../../juel/image-map.js"></script>
+    <script defer="" src="../../design/site.js"></script>
     <script defer="" src="../../pagefind/pagefind-ui.js"></script>
     <script defer="" src="../../site.js"></script>
 </head>
 
 <body>
-    <a class="skip" href="#main">Skip to the page</a>
-    <header class="site-header">
-        <a class="home" href="../../">Learn Jollify</a>
-        <nav aria-label="Sections">
+    <a class="skip-link" href="#main">Skip to the page</a>
+    <header class="site-header"><div class="wrap">
+        <a class="brand" href="../../">Jollify <small>Learn</small></a>
+        <nav class="site-nav" aria-label="Sections">
             <a href="../">How to…</a>
+            <a href="../../screens/">Tour of the screen</a>
             <a href="../../writing/">Writing guide</a>
-        </nav>
-        <nav class="site-links" aria-label="Jollify">
             <a href="https://jollify.app/" target="_blank">jollify.app</a>
-            <a class="open-app" href="https://jollify.app/app/#/" target="_blank">Open Jollify</a>
         </nav>
-        <button class="search-open" type="button" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K /">Search <kbd>Ctrl K</kbd></button>
-    </header>
+        <div class="header-end">
+            <button class="search-btn search-open" type="button" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K /"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>Search help <kbd>Ctrl K</kbd></button>
+            <a class="btn btn-primary open-app" href="https://jollify.app/app/#/" target="_blank">Open Jollify</a>
+            <details class="menu"><summary aria-label="Menu"></summary>
+                <nav class="menu-panel" aria-label="Sections (small screens)">
+                    <button class="search-open menu-search" type="button">Search help</button>
+                    <a href="../">How to…</a><a href="../../screens/">Tour of the screen</a><a href="../../writing/">Writing guide</a><a href="https://jollify.app/" target="_blank">jollify.app</a>
+                </nav>
+            </details>
+        </div>
+    </div></header>
     <dialog class="search" aria-label="Search">
-        <form method="dialog"><button class="search-close" type="submit">Close</button></form>
+        <form method="dialog"><button class="search-close btn btn-secondary" type="submit">Close</button></form>
         <div id="search-ui"></div>
     </dialog>
 
     <main id="main" data-pagefind-body="">
-<nav class="breadcrumbs" aria-label="Breadcrumbs"><ol><li><a href="../../">Learn</a></li><li><a href="../">How to…</a></li><li aria-current="page">Websites</li></ol></nav>
-<div class="doc-layout">
-    <article class="doc">
+<div class="doc-grid">
+    <nav class="doc-side" aria-label="Pages near this one" data-pagefind-ignore=""><p class="group"><a href="../../how-to/website/">Websites</a></p><ul><li><a href="../../screens/website/">Tour of the screen</a></li></ul><p class="group">Outline</p><ul><li><a href="../../how-to/website/outline/add-a-page/">Add a page</a></li><li><a href="../../how-to/website/outline/change-the-order-of-the-menu/">Change the order of the menu</a></li><li><a href="../../how-to/website/outline/make-a-list-of-cards-your-team-events-opening-hours/">Make a list of cards (your team, events, opening hours)</a></li><li><a href="../../how-to/website/outline/use-the-same-kind-of-list-in-another-website/">Use the same kind of list in another website</a></li><li><a href="../../how-to/website/outline/bring-a-lists-rows-in-from-a-spreadsheet-excel-or-a-csv/">Bring a list’s rows in from a spreadsheet (Excel or a .csv)</a></li></ul><p class="group">Writer</p><ul><li><a href="../../how-to/website/writer/type-a-page-instead/">Type a page instead</a></li></ul><p class="group">Preview</p><ul><li><a href="../../how-to/website/preview/change-words-on-a-page/">Change words on a page</a></li></ul><p class="group">Style panel</p><ul><li><a href="../../how-to/website/style/change-colours-fonts-or-sizes/">Change colours, fonts or sizes</a></li></ul><p class="group">Top bar</p><ul><li><a href="../../how-to/website/top/add-a-picture-or-a-3d-model/">Add a picture or a 3D model</a></li><li><a href="../../how-to/everywhere/add-a-formula-such-as-a-fraction/">Add a formula, such as a fraction</a></li><li><a href="../../how-to/everywhere/add-sheet-music/">Add sheet music</a></li><li><a href="../../how-to/everywhere/make-a-title-in-word-art/">Make a title in Word art</a></li><li><a href="../../how-to/website/top/show-a-lists-cards-on-a-page-your-team-opening-hours/">Show a list’s cards on a page (your team, opening hours)</a></li><li><a href="../../how-to/website/top/sell-something-or-take-donations/">Sell something or take donations</a></li><li><a href="../../how-to/website/top/make-a-website-from-a-publisher-newsletter/">Make a website from a Publisher newsletter</a></li><li><a href="../../how-to/website/top/put-the-website-online/">Put the website online</a></li><li><a href="../../how-to/everywhere/undo-a-change/">Undo a change</a></li></ul><p class="group">Everywhere</p><ul><li><a href="../../how-to/everywhere/save-my-work/">Save my work</a></li><li><a href="../../how-to/everywhere/find-the-keyboard-shortcuts/">Find the keyboard shortcuts</a></li></ul></nav>
+    <article class="doc doc-main">
+        <nav class="breadcrumbs" aria-label="Breadcrumbs"><ol><li><a href="../../">Learn</a></li><li><a href="../">How to…</a></li><li aria-current="page">Websites</li></ol></nav>
         <h1>Websites</h1>
         
         <section class="section-1 section-websites" data-level="H1">
@@ -50,86 +63,71 @@
 <section class="section-1 section-outline" data-level="H2">
 <h2 id="outline">Outline</h2>
 <p>The website’s pages and what is on each. + Page adds a page; the ⚙ at the top has the site’s settings, the shop’s too.</p>
-<ul>
-<li><a href="outline/add-a-page/">Add a page</a></li>
-<li><a href="outline/change-the-order-of-the-menu/">Change the order of the menu</a></li>
-<li><a href="outline/make-a-list-of-cards-your-team-events-opening-hours/">Make a list of cards (your team, events, opening hours)</a></li>
-<li><a href="outline/use-the-same-kind-of-list-in-another-website/">Use the same kind of list in another website</a></li>
-<li><a href="outline/bring-a-lists-rows-in-from-a-spreadsheet-excel-or-a-csv/">Bring a list’s rows in from a spreadsheet (Excel or a .csv)</a></li>
-</ul>
+<div class="card-grid small"><a class="card" href="../../how-to/website/outline/add-a-page/"><img loading="lazy" src="../../steps/site-add-page/step-1-800.webp" alt="Press + Page in the Outline." width="1200" height="750"><div class="card-body"><h3>Add a page</h3></div></a><a class="card" href="../../how-to/website/outline/change-the-order-of-the-menu/"><img loading="lazy" src="../../steps/site-menu/step-1-800.webp" alt="The menu follows the Outline. Press ⋯ beside a page…" width="1200" height="750"><div class="card-body"><h3>Change the order of the menu</h3></div></a><a class="card card-text" href="../../how-to/website/outline/make-a-list-of-cards-your-team-events-opening-hours/"><div class="card-body"><h3>Make a list of cards (your team, events, opening hours)</h3></div></a><a class="card card-text" href="../../how-to/website/outline/use-the-same-kind-of-list-in-another-website/"><div class="card-body"><h3>Use the same kind of list in another website</h3></div></a><a class="card card-text" href="../../how-to/website/outline/bring-a-lists-rows-in-from-a-spreadsheet-excel-or-a-csv/"><div class="card-body"><h3>Bring a list’s rows in from a spreadsheet (Excel or a .csv)</h3></div></a></div>
 </section>
 <section class="section-2 section-writer" data-level="H2">
 <h2 id="writer">Writer</h2>
 <p>The page as words you type. Each heading under the title is a panel on the page.</p>
-<ul>
-<li><a href="writer/type-a-page-instead/">Type a page instead</a></li>
-</ul>
+<div class="card-grid small"><a class="card" href="../../how-to/website/writer/type-a-page-instead/"><img loading="lazy" src="../../steps/site-write/step-1-800.webp" alt="Type in the Writer…" width="1200" height="750"><div class="card-body"><h3>Type a page instead</h3></div></a></div>
 </section>
 <section class="section-3 section-preview" data-level="H2">
 <h2 id="preview">Preview</h2>
 <p>The page as visitors will see it. Click something to style it; double-click words to change them.</p>
-<ul>
-<li><a href="preview/change-words-on-a-page/">Change words on a page</a></li>
-</ul>
+<div class="card-grid small"><a class="card" href="../../how-to/website/preview/change-words-on-a-page/"><img loading="lazy" src="../../steps/site-words/step-1-800.webp" alt="Double-click the words in the Preview, and type." width="1200" height="750"><div class="card-body"><h3>Change words on a page</h3></div></a></div>
 </section>
 <section class="section-4 section-style-panel" data-level="H2">
 <h2 id="style-panel">Style panel</h2>
 <p>How the thing you chose in the Preview looks. Style has its colours, fonts and sizes; Effects has see-through, shadows and turning. Advanced styles… at the bottom shows every style written out.</p>
-<ul>
-<li><a href="style/change-colours-fonts-or-sizes/">Change colours, fonts or sizes</a></li>
-</ul>
+<div class="card-grid small"><a class="card" href="../../how-to/website/style/change-colours-fonts-or-sizes/"><img loading="lazy" src="../../steps/site-style/step-1-800.webp" alt="Click the thing to change in the Preview: a heading." width="1200" height="750"><div class="card-body"><h3>Change colours, fonts or sizes</h3></div></a></div>
 </section>
 <section class="section-5 section-top-bar" data-level="H2">
 <h2 id="top-bar">Top bar</h2>
 <p>Things for the whole website: Insert, Theme, Undo and Redo, Help, and Export to put it online.</p>
-<ul>
-<li><a href="top/add-a-picture-or-a-3d-model/">Add a picture or a 3D model</a></li>
-<li><a href="../everywhere/add-a-formula-such-as-a-fraction/">Add a formula, such as a fraction</a></li>
-<li><a href="../everywhere/add-sheet-music/">Add sheet music</a></li>
-<li><a href="../everywhere/make-a-title-in-word-art/">Make a title in Word art</a></li>
-<li><a href="top/show-a-lists-cards-on-a-page-your-team-opening-hours/">Show a list’s cards on a page (your team, opening hours)</a></li>
-<li><a href="top/sell-something-or-take-donations/">Sell something or take donations</a></li>
-<li><a href="top/make-a-website-from-a-publisher-newsletter/">Make a website from a Publisher newsletter</a></li>
-<li><a href="top/put-the-website-online/">Put the website online</a></li>
-<li><a href="../everywhere/undo-a-change/">Undo a change</a></li>
-</ul>
+<div class="card-grid small"><a class="card" href="../../how-to/website/top/add-a-picture-or-a-3d-model/"><img loading="lazy" src="../../steps/site-insert/step-1-800.webp" alt="Press Insert on the top bar." width="1200" height="750"><div class="card-body"><h3>Add a picture or a 3D model</h3></div></a><a class="card card-text" href="../../how-to/everywhere/add-a-formula-such-as-a-fraction/"><div class="card-body"><h3>Add a formula, such as a fraction</h3></div></a><a class="card card-text" href="../../how-to/everywhere/add-sheet-music/"><div class="card-body"><h3>Add sheet music</h3></div></a><a class="card" href="../../how-to/everywhere/make-a-title-in-word-art/"><img loading="lazy" src="../../steps/word-art/step-1-800.webp" alt="Press Insert on the top bar." width="1200" height="750"><div class="card-body"><h3>Make a title in Word art</h3></div></a><a class="card card-text" href="../../how-to/website/top/show-a-lists-cards-on-a-page-your-team-opening-hours/"><div class="card-body"><h3>Show a list’s cards on a page (your team, opening hours)</h3></div></a><a class="card" href="../../how-to/website/top/sell-something-or-take-donations/"><img loading="lazy" src="../../steps/site-sell/step-1-800.webp" alt="In a shop website, Insert has…" width="1200" height="750"><div class="card-body"><h3>Sell something or take donations</h3></div></a><a class="card card-text" href="../../how-to/website/top/make-a-website-from-a-publisher-newsletter/"><div class="card-body"><h3>Make a website from a Publisher newsletter</h3></div></a><a class="card" href="../../how-to/website/top/put-the-website-online/"><img loading="lazy" src="../../steps/site-online/step-1-800.webp" alt="Press Export on the top bar." width="1200" height="750"><div class="card-body"><h3>Put the website online</h3></div></a><a class="card" href="../../how-to/everywhere/undo-a-change/"><img loading="lazy" src="../../steps/undo/step-1-800.webp" alt="Say you change something…" width="1200" height="750"><div class="card-body"><h3>Undo a change</h3></div></a></div>
 </section>
 <section class="section-6 section-everywhere" data-level="H2">
 <h2 id="everywhere">Everywhere</h2>
 <p>Things that work wherever you are on the page.</p>
-<ul>
-<li><a href="../everywhere/save-my-work/">Save my work</a></li>
-<li><a href="../everywhere/find-the-keyboard-shortcuts/">Find the keyboard shortcuts</a></li>
-</ul>
+<div class="card-grid small"><a class="card" href="../../how-to/everywhere/save-my-work/"><img loading="lazy" src="../../steps/saved/step-1-800.webp" alt="Saved, down here, means your work is kept in this browser as you go." width="1200" height="750"><div class="card-body"><h3>Save my work</h3></div></a><a class="card" href="../../how-to/everywhere/find-the-keyboard-shortcuts/"><img loading="lazy" src="../../steps/shortcuts/step-1-800.webp" alt="When you are not typing…" width="1200" height="750"><div class="card-body"><h3>Find the keyboard shortcuts</h3></div></a></div>
+
 </section>
 </section>
 
         
-        <nav class="prev-next" aria-label="Previous and next">
+        <nav class="prev-next" aria-label="Previous and next" data-pagefind-ignore="">
             <span></span>
             
         </nav>
     </article>
-    <details class="on-this-page" open="" data-pagefind-ignore="">
+    <details class="doc-toc on-this-page" open="" data-pagefind-ignore="">
         <summary>On this page</summary>
         <ul>
             <li><a href="#outline">Outline</a></li>
+        
             <li><a href="#writer">Writer</a></li>
+        
             <li><a href="#preview">Preview</a></li>
+        
             <li><a href="#style-panel">Style panel</a></li>
+        
             <li><a href="#top-bar">Top bar</a></li>
+        
             <li><a href="#everywhere">Everywhere</a></li>
         </ul>
     </details>
 </div>
     </main>
 
-    <footer class="site-footer">
-        <span>© Jollify Software 2026</span>
-        <a href="https://jollify.app/" target="_blank">jollify.app</a>
-        <a href="https://jollify.app/app/#/" target="_blank">Open Jollify</a>
-        <a href="https://jollify.app/privacy/" target="_blank">Privacy</a>
-    </footer>
+    <footer class="site-footer"><div class="wrap">
+        <div class="cols">
+            <div><a class="brand" href="../../">Jollify</a><p style="margin-top:12px">Presentations, reports, websites and VR, made in your browser.</p></div>
+            <nav aria-labelledby="f-learn"><h2 id="f-learn">Learn</h2><ul><li><a href="../">How to…</a></li><li><a href="../../screens/">Tour of the screen</a></li><li><a href="../../writing/">Writing guide</a></li><li><a href="../../cheat-sheet/">Cheat sheets</a></li></ul></nav>
+            <nav aria-labelledby="f-product"><h2 id="f-product">Jollify</h2><ul><li><a href="https://jollify.app/" target="_blank">jollify.app</a></li><li><a href="https://jollify.app/app/#/" target="_blank">Open Jollify</a></li></ul></nav>
+            <nav aria-labelledby="f-company"><h2 id="f-company">Company</h2><ul><li><a href="https://jollify.app/#feedback" target="_blank">Contact us</a></li></ul></nav>
+            <nav aria-labelledby="f-legal"><h2 id="f-legal">Legal</h2><ul><li><a href="https://jollify.app/privacy/" target="_blank">Privacy</a></li></ul></nav>
+        </div>
+        <div class="bottom"><span>© 2026 Luke O'Brien. Jollify is in beta.</span><span class="made">Made with Jollify</span></div>
+    </div></footer>
 
 
 </body></html>

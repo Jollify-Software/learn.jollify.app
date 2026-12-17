@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.019 --> 00:00:06.753
+Split into lets you change each letter of a heading on its own. Let’s split this one.
+
+2
+00:00:06.753 --> 00:00:09.377
+Click the heading on the slide.
+
+3
+00:00:09.377 --> 00:00:11.878
+Open Animate in the Style panel.
+
+4
+00:00:11.878 --> 00:00:13.785
+Choose Split into ▸ Letters.
+
+5
+00:00:13.789 --> 00:00:20.131
+Each letter is a piece of its own now. Click one: only that letter is chosen.
+
+6
+00:00:20.135 --> 00:00:23.286
+Drag the move handle to lift the letter…
+
+7
+00:00:23.286 --> 00:00:26.125
+…and the turn handle to tilt it.
+
+8
+00:00:26.125 --> 00:00:29.835
+Give it a colour of its own, in Style.
+
+9
+00:00:32.252 --> 00:00:34.726
+Now choose the whole heading again.
+
+10
+00:00:36.344 --> 00:00:40.146
+Choose a Reveal, and the letters arrive one after another.
+
+11
+00:00:40.146 --> 00:00:41.927
+Preview plays them here.
+
+12
+00:00:44.719 --> 00:00:52.161
+To make it one piece again, choose Split into ▸ Not split. Your presentation goes back as it was now.

@@ -172,3 +172,5 @@ You get, in a VR presentation, a platform whose card shows this heading and text
 
 New ▸ Virtual layout ▸ From a template offers **Museum** and **Two storeys**; Blank starts you with
 the ground and one room. Start from a template and walk round it to see what each tool makes.
+
+<aside class="side-src" data-pagefind-ignore><p class="group"><a href="../../writing/">Writing guide</a></p><ul><li><a href="../../writing/basics/">The basics</a></li><li><a href="../../writing/presentation/">Presentations</a></li><li><a href="../../writing/report/">Reports</a></li><li><a href="../../writing/website/">Websites</a></li><li><a href="../../writing/vr/">VR presentations</a></li><li><a href="../../writing/venues/" aria-current="page">Venues</a></li><li><a href="../../cheat-sheet/">Cheat sheets</a></li></ul></aside>

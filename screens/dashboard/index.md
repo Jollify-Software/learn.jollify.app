@@ -24,7 +24,7 @@ panels:
 
 # The Dashboard
 
-![The Dashboard in Jollify](../../media/screens/dashboard.png){.screen}
+![The Dashboard in Jollify](../../media/screens/dashboard.png){.screen width="1280" height="800"}
 
 1. **New (+)**: Starts something: a presentation, report, website, virtual layout, VR presentation or note, empty or from a template. It also opens files you were sent.
 
@@ -47,3 +47,5 @@ A brand (your logo, colours and fonts), a theme, chart data, shapes and diagrams
 ### Find a document
 
 Search by its name, or untick a kind of document to hide it.
+
+<aside class="side-src" data-pagefind-ignore><p class="group"><a href="../../how-to/dashboard/">Dashboard</a></p><ul><li><a href="../../screens/dashboard/" aria-current="page">Tour of the screen</a></li></ul><p class="group">New (+)</p><ul><li><a href="../../how-to/dashboard/new/start-something-new/">Start something new</a></li><li><a href="../../how-to/dashboard/new/make-a-poster-or-flyer/">Make a poster or flyer</a></li><li><a href="../../how-to/dashboard/new/open-a-file-someone-sent-me/">Open a file someone sent me</a></li><li><a href="../../how-to/dashboard/new/use-my-brand-for-something-new/">Use my brand for something new</a></li></ul><p class="group">Documents</p><ul><li><a href="../../how-to/dashboard/documents/open-something-i-made-before/">Open something I made before</a></li><li><a href="../../how-to/dashboard/documents/copy-rename-or-delete-a-document/">Copy, rename or delete a document</a></li><li><a href="../../how-to/dashboard/documents/put-several-documents-in-one-file/">Put several documents in one file</a></li></ul><p class="group">Assets</p><ul><li><a href="../../how-to/dashboard/assets-panel/keep-my-logo-colours-and-fonts-together/">Keep my logo, colours and fonts together</a></li></ul><p class="group">Everywhere</p><ul><li><a href="../../how-to/everywhere/find-the-keyboard-shortcuts/">Find the keyboard shortcuts</a></li></ul></aside>

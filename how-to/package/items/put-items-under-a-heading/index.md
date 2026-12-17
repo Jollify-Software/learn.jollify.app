@@ -23,3 +23,5 @@ What is in the package, in the order the Jollify app shows it. Drag to change th
 ## Related
 
 - [Add something to the package](how-to/package/items/add-something-to-the-package/)
+
+<aside class="side-src" data-pagefind-ignore><p class="group"><a href="../../../../how-to/package/">Packages</a></p><ul><li><a href="../../../../screens/package/">Tour of the screen</a></li></ul><p class="group">Items</p><ul><li><a href="../../../../how-to/package/items/add-something-to-the-package/">Add something to the package</a></li><li><a href="../../../../how-to/package/items/put-items-under-a-heading/" aria-current="page">Put items under a heading</a></li></ul><p class="group">Details</p><ul><li><a href="../../../../how-to/package/details/change-an-items-title-or-picture/">Change an item’s title or picture</a></li></ul><p class="group">Top bar</p><ul><li><a href="../../../../how-to/package/top/make-the-file-to-send/">Make the file to send</a></li></ul></aside>

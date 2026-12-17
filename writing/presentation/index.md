@@ -975,3 +975,5 @@ A poster, sign or notice made in Microsoft Publisher can be a presentation: choo
 the `.pub` and choose **Presentation**. Each Publisher page becomes a slide, the slides the shape of the pages.
 **Keep the look** places each box and picture where it was; **Use a Jollify theme** gives each page's words and
 pictures to the theme you pick. The import report lists anything that didn't come across, as for a PowerPoint.
+
+<aside class="side-src" data-pagefind-ignore><p class="group"><a href="../../writing/">Writing guide</a></p><ul><li><a href="../../writing/basics/">The basics</a></li><li><a href="../../writing/presentation/" aria-current="page">Presentations</a></li><li><a href="../../writing/report/">Reports</a></li><li><a href="../../writing/website/">Websites</a></li><li><a href="../../writing/vr/">VR presentations</a></li><li><a href="../../writing/venues/">Venues</a></li><li><a href="../../cheat-sheet/">Cheat sheets</a></li></ul></aside>

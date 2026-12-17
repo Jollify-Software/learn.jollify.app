@@ -13,40 +13,53 @@
     <meta property="og:url" content="https://learn.jollify.app/screens/layout/">
     <meta property="og:image" content="https://learn.jollify.app/media/screens/layout.png">
     <meta name="twitter:card" content="summary_large_image">
+    <!-- The site design jollify.app shares (SITES-PLAN §4: ../_www/design, copied in by the build), then learn's own. -->
+    <link rel="preload" href="../../design/fonts/nunito/nunito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin="">
+    <link href="../../design/site.css" rel="stylesheet">
     <link href="../../pagefind/pagefind-ui.css" rel="stylesheet">
     <link href="../../styles.css" rel="stylesheet">
+    <script defer="" src="../../juel/image-map.js"></script>
+    <script defer="" src="../../design/site.js"></script>
     <script defer="" src="../../pagefind/pagefind-ui.js"></script>
     <script defer="" src="../../site.js"></script>
 </head>
 
 <body>
-    <a class="skip" href="#main">Skip to the page</a>
-    <header class="site-header">
-        <a class="home" href="../../">Learn Jollify</a>
-        <nav aria-label="Sections">
+    <a class="skip-link" href="#main">Skip to the page</a>
+    <header class="site-header"><div class="wrap">
+        <a class="brand" href="../../">Jollify <small>Learn</small></a>
+        <nav class="site-nav" aria-label="Sections">
             <a href="../../how-to/">How to…</a>
+            <a href="../">Tour of the screen</a>
             <a href="../../writing/">Writing guide</a>
-        </nav>
-        <nav class="site-links" aria-label="Jollify">
             <a href="https://jollify.app/" target="_blank">jollify.app</a>
-            <a class="open-app" href="https://jollify.app/app/#/" target="_blank">Open Jollify</a>
         </nav>
-        <button class="search-open" type="button" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K /">Search <kbd>Ctrl K</kbd></button>
-    </header>
+        <div class="header-end">
+            <button class="search-btn search-open" type="button" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K /"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>Search help <kbd>Ctrl K</kbd></button>
+            <a class="btn btn-primary open-app" href="https://jollify.app/app/#/" target="_blank">Open Jollify</a>
+            <details class="menu"><summary aria-label="Menu"></summary>
+                <nav class="menu-panel" aria-label="Sections (small screens)">
+                    <button class="search-open menu-search" type="button">Search help</button>
+                    <a href="../../how-to/">How to…</a><a href="../">Tour of the screen</a><a href="../../writing/">Writing guide</a><a href="https://jollify.app/" target="_blank">jollify.app</a>
+                </nav>
+            </details>
+        </div>
+    </div></header>
     <dialog class="search" aria-label="Search">
-        <form method="dialog"><button class="search-close" type="submit">Close</button></form>
+        <form method="dialog"><button class="search-close btn btn-secondary" type="submit">Close</button></form>
         <div id="search-ui"></div>
     </dialog>
 
     <main id="main" data-pagefind-body="">
-<nav class="breadcrumbs" aria-label="Breadcrumbs"><ol><li><a href="../../">Learn</a></li><li><a href="../">Tour of the screen</a></li><li aria-current="page">The virtual layout screen</li></ol></nav>
-<div class="doc-layout">
-    <article class="doc">
+<div class="doc-grid">
+    <nav class="doc-side" aria-label="Pages near this one" data-pagefind-ignore=""><p class="group"><a href="../../how-to/layout/">Virtual layouts</a></p><ul><li><a href="../../screens/layout/" aria-current="page">Tour of the screen</a></li></ul><p class="group">Plan</p><ul><li><a href="../../how-to/layout/plan/draw-a-room/">Draw a room</a></li><li><a href="../../how-to/layout/plan/put-in-a-door/">Put in a door</a></li><li><a href="../../how-to/layout/plan/hang-a-picture-on-a-wall/">Hang a picture on a wall</a></li><li><a href="../../how-to/layout/plan/put-up-a-sign-in-solid-letters-from-my-word-art/">Put up a sign in solid letters, from my Word art</a></li></ul><p class="group">Outline</p><ul><li><a href="../../how-to/layout/outline/add-another-storey/">Add another storey</a></li></ul><p class="group">Properties</p><ul><li><a href="../../how-to/layout/properties/cover-a-rooms-walls-with-brick-plaster-or-a-picture/">Cover a room’s walls with brick, plaster or a picture</a></li><li><a href="../../how-to/layout/properties/change-a-rooms-name-size-or-colours/">Change a room’s name, size or colours</a></li></ul><p class="group">Scene</p><ul><li><a href="../../how-to/layout/scene/see-it-in-3d/">See it in 3D</a></li></ul><p class="group">Top bar</p><ul><li><a href="../../how-to/layout/top/show-it-to-visitors/">Show it to visitors</a></li><li><a href="../../how-to/everywhere/undo-a-change/">Undo a change</a></li></ul><p class="group">Everywhere</p><ul><li><a href="../../how-to/everywhere/save-my-work/">Save my work</a></li></ul></nav>
+    <article class="doc doc-main">
+        <nav class="breadcrumbs" aria-label="Breadcrumbs"><ol><li><a href="../../">Learn</a></li><li><a href="../">Tour of the screen</a></li><li aria-current="page">The virtual layout screen</li></ol></nav>
         <h1>The virtual layout screen</h1>
         
         <section class="section-1 section-the-virtual-layout-screen" data-level="H1">
 
-<p><img src="../../media/screens/layout.png" class="screen" alt="The virtual layout screen in Jollify"></p>
+<div class="screen-map" data-pagefind-ignore=""><div class="screen-map-bar"><button type="button" class="btn btn-primary" data-tour="screen-layout">Take the tour</button><span>Point at any part to see what it is. Press it for what you can do there.</span></div><juel-image-map id="screen-layout" class="screen" src="../../media/screens/layout.png" alt="The virtual layout screen in Jollify" width="1280" height="800"><juel-hotspot name="plan" number="1" x="184" y="46" w="477" h="719" label="Plan" href="../../how-to/layout/plan/">The floor plan, seen from above. Draw rooms, doors and walls on it with the tools along its top.</juel-hotspot><juel-hotspot name="outline" number="2" x="0" y="46" w="176" h="719" label="Outline" href="../../how-to/layout/outline/">The storeys and the rooms on each. + Storey adds a floor above; + Storey below adds one under the ground.</juel-hotspot><juel-hotspot name="properties" number="3" x="669" y="46" w="226" h="719" label="Properties" href="../../how-to/layout/properties/">The room, door or wall you chose: its name, size, colours and what is in it.</juel-hotspot><juel-hotspot name="scene" number="4" x="903" y="46" w="377" h="719" label="Scene" href="../../how-to/layout/scene/">The place in 3D, built as you draw. Overview looks from above; Walk walks round at eye height.</juel-hotspot></juel-image-map><img class="screen map-fallback" src="../../media/screens/layout.png" alt="The virtual layout screen in Jollify" width="1280" height="800"></div>
 <ol>
 <li><p><strong>Plan</strong>: The floor plan, seen from above. Draw rooms, doors and walls on it with the tools along its top.</p>
 </li>
@@ -74,17 +87,18 @@
 <section class="section-4 section-walk-round-it" data-level="H3">
 <h3 id="walk-round-it">Walk round it</h3>
 <p>Look from above, or walk round at eye height.</p>
+
 </section>
 </section>
 </section>
 
         <p class="updated">Updated 2026-12-16</p>
-        <nav class="prev-next" aria-label="Previous and next">
-            <a class="prev" rel="prev" href="../website/">← The website screen</a>
-            <a class="next" rel="next" href="../vr/">The VR presentation screen →</a>
+        <nav class="prev-next" aria-label="Previous and next" data-pagefind-ignore="">
+            <a class="prev" rel="prev" href="../website/"><small>Previous</small>The website screen</a>
+            <a class="next" rel="next" href="../vr/"><small>Next</small>The VR presentation screen</a>
         </nav>
     </article>
-    <details class="on-this-page" open="" data-pagefind-ignore="">
+    <details class="doc-toc on-this-page" open="" data-pagefind-ignore="">
         <summary>On this page</summary>
         <ul>
             <li><a href="#tour">Tour</a></li>
@@ -93,12 +107,16 @@
 </div>
     </main>
 
-    <footer class="site-footer">
-        <span>© Jollify Software 2026</span>
-        <a href="https://jollify.app/" target="_blank">jollify.app</a>
-        <a href="https://jollify.app/app/#/" target="_blank">Open Jollify</a>
-        <a href="https://jollify.app/privacy/" target="_blank">Privacy</a>
-    </footer>
+    <footer class="site-footer"><div class="wrap">
+        <div class="cols">
+            <div><a class="brand" href="../../">Jollify</a><p style="margin-top:12px">Presentations, reports, websites and VR, made in your browser.</p></div>
+            <nav aria-labelledby="f-learn"><h2 id="f-learn">Learn</h2><ul><li><a href="../../how-to/">How to…</a></li><li><a href="../">Tour of the screen</a></li><li><a href="../../writing/">Writing guide</a></li><li><a href="../../cheat-sheet/">Cheat sheets</a></li></ul></nav>
+            <nav aria-labelledby="f-product"><h2 id="f-product">Jollify</h2><ul><li><a href="https://jollify.app/" target="_blank">jollify.app</a></li><li><a href="https://jollify.app/app/#/" target="_blank">Open Jollify</a></li></ul></nav>
+            <nav aria-labelledby="f-company"><h2 id="f-company">Company</h2><ul><li><a href="https://jollify.app/#feedback" target="_blank">Contact us</a></li></ul></nav>
+            <nav aria-labelledby="f-legal"><h2 id="f-legal">Legal</h2><ul><li><a href="https://jollify.app/privacy/" target="_blank">Privacy</a></li></ul></nav>
+        </div>
+        <div class="bottom"><span>© 2026 Luke O'Brien. Jollify is in beta.</span><span class="made">Made with Jollify</span></div>
+    </div></footer>
 
 
 </body></html>

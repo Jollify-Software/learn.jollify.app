@@ -13,35 +13,48 @@
     <meta property="og:url" content="https://learn.jollify.app/how-to/dashboard/new/make-a-poster-or-flyer/">
     <meta property="og:image" content="https://learn.jollify.app/images/share-card.png">
     <meta name="twitter:card" content="summary_large_image">
+    <!-- The site design jollify.app shares (SITES-PLAN §4: ../_www/design, copied in by the build), then learn's own. -->
+    <link rel="preload" href="../../../../design/fonts/nunito/nunito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin="">
+    <link href="../../../../design/site.css" rel="stylesheet">
     <link href="../../../../pagefind/pagefind-ui.css" rel="stylesheet">
     <link href="../../../../styles.css" rel="stylesheet">
+    <script defer="" src="../../../../juel/image-map.js"></script>
+    <script defer="" src="../../../../design/site.js"></script>
     <script defer="" src="../../../../pagefind/pagefind-ui.js"></script>
     <script defer="" src="../../../../site.js"></script>
 </head>
 
 <body>
-    <a class="skip" href="#main">Skip to the page</a>
-    <header class="site-header">
-        <a class="home" href="../../../../">Learn Jollify</a>
-        <nav aria-label="Sections">
+    <a class="skip-link" href="#main">Skip to the page</a>
+    <header class="site-header"><div class="wrap">
+        <a class="brand" href="../../../../">Jollify <small>Learn</small></a>
+        <nav class="site-nav" aria-label="Sections">
             <a href="../../../">How to…</a>
+            <a href="../../../../screens/">Tour of the screen</a>
             <a href="../../../../writing/">Writing guide</a>
-        </nav>
-        <nav class="site-links" aria-label="Jollify">
             <a href="https://jollify.app/" target="_blank">jollify.app</a>
-            <a class="open-app" href="https://jollify.app/app/#/" target="_blank">Open Jollify</a>
         </nav>
-        <button class="search-open" type="button" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K /">Search <kbd>Ctrl K</kbd></button>
-    </header>
+        <div class="header-end">
+            <button class="search-btn search-open" type="button" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K /"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>Search help <kbd>Ctrl K</kbd></button>
+            <a class="btn btn-primary open-app" href="https://jollify.app/app/#/" target="_blank">Open Jollify</a>
+            <details class="menu"><summary aria-label="Menu"></summary>
+                <nav class="menu-panel" aria-label="Sections (small screens)">
+                    <button class="search-open menu-search" type="button">Search help</button>
+                    <a href="../../../">How to…</a><a href="../../../../screens/">Tour of the screen</a><a href="../../../../writing/">Writing guide</a><a href="https://jollify.app/" target="_blank">jollify.app</a>
+                </nav>
+            </details>
+        </div>
+    </div></header>
     <dialog class="search" aria-label="Search">
-        <form method="dialog"><button class="search-close" type="submit">Close</button></form>
+        <form method="dialog"><button class="search-close btn btn-secondary" type="submit">Close</button></form>
         <div id="search-ui"></div>
     </dialog>
 
     <main id="main" data-pagefind-body="">
-<nav class="breadcrumbs" aria-label="Breadcrumbs"><ol><li><a href="../../../../">Learn</a></li><li><a href="../../../">How to…</a></li><li><a href="../../">Dashboard</a></li><li><a href="../">New (+)</a></li><li aria-current="page">Make a poster or flyer</li></ol></nav>
-<div class="doc-layout">
-    <article class="doc">
+<div class="doc-grid">
+    <nav class="doc-side" aria-label="Pages near this one" data-pagefind-ignore=""><p class="group"><a href="../../../../how-to/dashboard/">Dashboard</a></p><ul><li><a href="../../../../screens/dashboard/">Tour of the screen</a></li></ul><p class="group">New (+)</p><ul><li><a href="../../../../how-to/dashboard/new/start-something-new/">Start something new</a></li><li><a href="../../../../how-to/dashboard/new/make-a-poster-or-flyer/" aria-current="page">Make a poster or flyer</a></li><li><a href="../../../../how-to/dashboard/new/open-a-file-someone-sent-me/">Open a file someone sent me</a></li><li><a href="../../../../how-to/dashboard/new/use-my-brand-for-something-new/">Use my brand for something new</a></li></ul><p class="group">Documents</p><ul><li><a href="../../../../how-to/dashboard/documents/open-something-i-made-before/">Open something I made before</a></li><li><a href="../../../../how-to/dashboard/documents/copy-rename-or-delete-a-document/">Copy, rename or delete a document</a></li><li><a href="../../../../how-to/dashboard/documents/put-several-documents-in-one-file/">Put several documents in one file</a></li></ul><p class="group">Assets</p><ul><li><a href="../../../../how-to/dashboard/assets-panel/keep-my-logo-colours-and-fonts-together/">Keep my logo, colours and fonts together</a></li></ul><p class="group">Everywhere</p><ul><li><a href="../../../../how-to/everywhere/find-the-keyboard-shortcuts/">Find the keyboard shortcuts</a></li></ul></nav>
+    <article class="doc doc-main">
+        <nav class="breadcrumbs" aria-label="Breadcrumbs"><ol><li><a href="../../../../">Learn</a></li><li><a href="../../../">How to…</a></li><li><a href="../../">Dashboard</a></li><li><a href="../">New (+)</a></li><li aria-current="page">Make a poster or flyer</li></ol></nav>
         <h1>Make a poster or flyer</h1>
         
         <section class="section-1 section-make-a-poster-or-flyer" data-level="H1">
@@ -58,31 +71,37 @@
 <li><a href="../open-a-file-someone-sent-me/">Open a file someone sent me</a></li>
 <li><a href="../use-my-brand-for-something-new/">Use my brand for something new</a></li>
 </ul>
+
 </section>
 </section>
 
         <p class="updated">Updated 2026-12-16</p>
-        <nav class="prev-next" aria-label="Previous and next">
-            <a class="prev" rel="prev" href="../start-something-new/">← Start something new</a>
-            <a class="next" rel="next" href="../open-a-file-someone-sent-me/">Open a file someone sent me →</a>
+        <nav class="prev-next" aria-label="Previous and next" data-pagefind-ignore="">
+            <a class="prev" rel="prev" href="../start-something-new/"><small>Previous</small>Start something new</a>
+            <a class="next" rel="next" href="../open-a-file-someone-sent-me/"><small>Next</small>Open a file someone sent me</a>
         </nav>
     </article>
-    <details class="on-this-page" open="" data-pagefind-ignore="">
+    <details class="doc-toc on-this-page" open="" data-pagefind-ignore="">
         <summary>On this page</summary>
         <ul>
             <li><a href="#new">New (+)</a></li>
+        
             <li><a href="#related">Related</a></li>
         </ul>
     </details>
 </div>
     </main>
 
-    <footer class="site-footer">
-        <span>© Jollify Software 2026</span>
-        <a href="https://jollify.app/" target="_blank">jollify.app</a>
-        <a href="https://jollify.app/app/#/" target="_blank">Open Jollify</a>
-        <a href="https://jollify.app/privacy/" target="_blank">Privacy</a>
-    </footer>
+    <footer class="site-footer"><div class="wrap">
+        <div class="cols">
+            <div><a class="brand" href="../../../../">Jollify</a><p style="margin-top:12px">Presentations, reports, websites and VR, made in your browser.</p></div>
+            <nav aria-labelledby="f-learn"><h2 id="f-learn">Learn</h2><ul><li><a href="../../../">How to…</a></li><li><a href="../../../../screens/">Tour of the screen</a></li><li><a href="../../../../writing/">Writing guide</a></li><li><a href="../../../../cheat-sheet/">Cheat sheets</a></li></ul></nav>
+            <nav aria-labelledby="f-product"><h2 id="f-product">Jollify</h2><ul><li><a href="https://jollify.app/" target="_blank">jollify.app</a></li><li><a href="https://jollify.app/app/#/" target="_blank">Open Jollify</a></li></ul></nav>
+            <nav aria-labelledby="f-company"><h2 id="f-company">Company</h2><ul><li><a href="https://jollify.app/#feedback" target="_blank">Contact us</a></li></ul></nav>
+            <nav aria-labelledby="f-legal"><h2 id="f-legal">Legal</h2><ul><li><a href="https://jollify.app/privacy/" target="_blank">Privacy</a></li></ul></nav>
+        </div>
+        <div class="bottom"><span>© 2026 Luke O'Brien. Jollify is in beta.</span><span class="made">Made with Jollify</span></div>
+    </div></footer>
 
 
 </body></html>

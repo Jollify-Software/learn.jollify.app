@@ -1,104 +1,89 @@
-/* learn.jollify.app (LEARN-PLAN §7): the Jollify look from _www (its cyan, navy, ivory and orange, Oswald
-   headings on Open Sans), light and dark by the system's setting. No web fonts are loaded: nothing
-   third-party at run time, so the font names fall back to the system's. */
-:root {
-    color-scheme: light dark;
-    --cyan: #0b7a7a;
-    --navy: #1d2a44;
-    --orange: #f4803b;
-    --bg: #fffff8;
-    --text: #1d2a44;
-    --muted: #55607a;
-    --link: #075c5c;
-    --panel: #eef6f5;
-    --code: #f1f3f2;
-    --rule: color-mix(in srgb, currentColor 18%, transparent);
-}
-@media (prefers-color-scheme: dark) {
-    :root {
-        --bg: #1d2a44;
-        --text: ivory;
-        --muted: #b9c2d4;
-        --link: #7fd6d0;
-        --panel: #253553;
-        --code: #16213a;
-    }
-}
-* { box-sizing: border-box; }
-body { margin: 0; font: 17px/1.6 "Open Sans", system-ui, Arial, sans-serif; background: var(--bg); color: var(--text); }
-h1, h2, h3 { font-family: Oswald, "Arial Narrow", system-ui, sans-serif; font-weight: 500; line-height: 1.25; }
-a { color: var(--link); }
-:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
-.skip { position: absolute; left: -999px; top: 0; }
-.skip:focus { left: 8px; top: 8px; background: var(--bg); padding: 4px 8px; z-index: 10; }
+/* learn.jollify.app's own parts. The look itself is the site design jollify.app shares (SITES-PLAN §4, WS2): design/site.css,
+   copied in from ../_www/design by the build, loaded first. Light and dark follow the system; the fonts are our own. */
+:root { --code: #f6ede0; }
+@media (prefers-color-scheme: dark) { :root { --code: #16121a; } }
 
-.site-header { display: flex; gap: 24px; align-items: center; flex-wrap: wrap; padding: 12px 24px; background: var(--cyan); color: ivory; }
-.site-header a { color: ivory; }
-.site-header .home { display: inline-flex; gap: 8px; align-items: center; font-family: Oswald, system-ui, sans-serif; font-size: 1.3rem; text-decoration: none; }
-.site-header .home::before { content: ""; width: 28px; height: 32px; background: url(images/logo.png) center / contain no-repeat; }
-.site-header nav { display: flex; gap: 16px; flex-wrap: wrap; }
-.site-header .site-links { display: flex; gap: 16px; align-items: center; margin-left: auto; }
-.site-header .open-app { padding: 6px 14px; border-radius: 6px; background: ivory; color: var(--cyan); font-weight: 600; text-decoration: none; }
-.site-header .open-app:hover, .site-header .open-app:focus-visible { background: #fff; }
-.site-links + .search-open { margin-left: 0; }
-@media (max-width: 600px) { .site-header .site-links a:not(.open-app) { display: none; } }
-.site-footer { display: flex; gap: 8px 20px; flex-wrap: wrap; justify-content: center; }
-.site-footer { padding: 16px 24px; color: var(--muted); font-size: 14px; text-align: center; border-top: 1px solid var(--rule); }
+main { display: block; }
+.wrap.section-page { padding-top: 24px; padding-bottom: 64px; }
+.home-sections { padding-bottom: 32px; }
+.home-sections > .section { padding: 56px 0 0; }
+.home-sections > .section-flush { padding-top: 48px; }
+.home-sections > p:empty { display: none; }
+.hero .start-title { font-size: 1.4rem; margin-bottom: 6px; }
+.hero .card a.tile { font-weight: 700; }
+.card-text { border-top: 5px solid var(--accent); }
+.card-grid h2.card-title { font-size: 1.2rem; margin-bottom: 4px; }
 
-main { max-width: 72rem; margin: 0 auto; padding: 16px 24px 48px; }
-.breadcrumbs ol { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 8px 0; font-size: 14px; }
-.breadcrumbs li + li::before { content: "›"; margin-right: 6px; color: var(--muted); }
+/* The trail at the top of a reading page ({{breadcrumbs}}) */
+.breadcrumbs ol { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0 0 10px; font-size: .88rem; color: var(--muted); }
+.breadcrumbs li + li::before { content: "›"; margin-right: 6px; }
+.breadcrumbs a { color: var(--muted); }
 
-.doc-layout { display: grid; grid-template-columns: minmax(0, 1fr) 15rem; gap: 32px; align-items: start; }
-.doc { min-width: 0; max-width: 52rem; }
-.on-this-page { position: sticky; top: 16px; font-size: 14px; border-left: 3px solid var(--cyan); padding-left: 12px; }
-.on-this-page summary { font-family: Oswald, system-ui, sans-serif; margin: 0 0 6px; cursor: pointer; }
+/* A reading page */
+.doc h1 { margin-bottom: .4em; }
+.doc h2 { margin-top: 1.8em; }
+.doc .stepper { margin: 8px 0 12px; }
+.doc .stepper .stepper-head h2 { margin: 0; }
+.doc .steps p { margin: 0; }
+.doc .steps .shot { max-width: 760px; }
+.doc > p:first-of-type { font-size: 1.12em; }
+.doc img.screen { border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); margin: 8px 0 20px; }
+.doc video.clip { width: 100%; height: auto; background: #000; }
+/* Try it: an outline button (one filled button per view, and the Writing guide has one per example) */
+.doc a.try { display: inline-flex; align-items: center; min-height: 40px; padding: 8px 18px; border-radius: var(--pill); border: 2px solid currentColor; color: var(--accent-text);
+    font-weight: 800; text-decoration: none; margin: 4px 0 12px; }
+.doc a.try::after { content: " →"; white-space: pre; }
+.doc a.try:hover { background: var(--surface-2); }
+.doc pre { background: var(--code); padding: 12px 14px; border-radius: var(--radius-sm); overflow-x: auto; font-size: .88rem; line-height: 1.5; }
+.doc :not(pre) > code { background: var(--code); padding: 1px 5px; border-radius: 5px; }
+.updated { color: var(--muted); font-size: .88rem; margin-top: 2rem; }
+.prev-next > span { flex: 1 1 260px; }
+.cheat-link { margin: -.3rem 0 1.5rem; font-size: .92em; }
+.on-this-page > summary { font-weight: 800; color: var(--text); cursor: pointer; list-style: none; margin-bottom: 6px; }
+.on-this-page > summary::-webkit-details-marker { display: none; }
 .on-this-page ul { list-style: none; padding: 0; margin: 0; }
-.on-this-page li { margin: 4px 0; }
-@media (max-width: 52rem) {
-    .doc-layout { grid-template-columns: minmax(0, 1fr); }
-    .on-this-page { position: static; order: -1; }
+.doc-side:empty { display: none; }
+
+/* The side menu on a phone: folded under the page's title row */
+@media (max-width: 900px) {
+    .doc-grid { display: flex; flex-direction: column; }
+    .doc-side { order: 2; border-top: 1px solid var(--line); padding-top: 12px; }
 }
 
-h2 { margin-top: 2.2em; }
-pre { background: var(--code); padding: 12px 14px; border-radius: 6px; overflow-x: auto; }
-code { font-family: ui-monospace, Consolas, monospace; font-size: 0.92em; }
-table { border-collapse: collapse; display: block; overflow-x: auto; max-width: 100%; }
-td, th { border: 1px solid var(--rule); padding: 4px 8px; }
-img { max-width: 100%; height: auto; }
-img.screen { display: block; margin: .5rem 0 1rem; border: 1px solid var(--rule); border-radius: 8px; }
-@media (min-width: 60rem) { img.screen { float: right; width: 60%; margin: .25rem 0 1rem 1.5rem; } article.doc h2 { clear: both; } }
-video.clip { display: block; width: 100%; max-width: 48rem; height: auto; aspect-ratio: 16 / 10; margin: .5rem 0; border-radius: 8px; background: #000; }
-a.try { display: inline-block; margin: .25rem 0 .75rem; font-weight: 600; }
-a.try::after { content: " →"; }
-
-.updated { color: var(--muted); font-size: 14px; margin-top: 2rem; }
-.prev-next { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; border-top: 1px solid var(--rule); padding-top: 12px; }
-
-.tiles { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 16px; }
-.tile { display: block; height: 100%; padding: 16px; border-radius: 8px; background: var(--panel); border-top: 4px solid var(--orange); text-decoration: none; color: var(--text); }
-.tile strong { display: block; font-family: Oswald, system-ui, sans-serif; font-weight: 500; font-size: 1.25rem; color: var(--link); }
-.tile span { display: block; margin-top: 4px; }
-
-.search-open { margin-left: auto; font: inherit; color: ivory; background: transparent; border: 1px solid ivory; border-radius: 6px; padding: 4px 10px; cursor: pointer; }
-.search-open kbd { font: 12px ui-monospace, Consolas, monospace; opacity: .8; margin-left: 6px; }
-dialog.search { width: min(44rem, calc(100vw - 24px)); max-height: 80vh; border: 0; border-radius: 10px; padding: 16px; background: var(--bg); color: var(--text); }
-dialog.search::backdrop { background: rgb(0 0 0 / .5); }
-.search-close { float: right; font: inherit; }
-#search-ui { --pagefind-ui-primary: var(--link); --pagefind-ui-text: var(--text); --pagefind-ui-background: var(--bg); --pagefind-ui-border: var(--muted); --pagefind-ui-tag: var(--panel); clear: both; }
+/* Search (LEARN-PLAN §7): Pagefind's own UI in a dialog */
+dialog.search { width: min(44rem, calc(100vw - 24px)); max-height: 80vh; border: 0; border-radius: var(--radius-lg); padding: 18px; background: var(--bg); color: var(--text); box-shadow: var(--shadow-lg); }
+dialog.search::backdrop { background: rgb(28 23 32 / .55); }
+.search-close { float: right; min-height: 36px; padding: 6px 14px; }
+#search-ui { --pagefind-ui-primary: var(--link); --pagefind-ui-text: var(--text); --pagefind-ui-background: var(--surface); --pagefind-ui-border: var(--line);
+    --pagefind-ui-tag: var(--surface-2); --pagefind-ui-font: var(--font); --pagefind-ui-border-radius: 12px; clear: both; }
+.menu-search { display: block; width: 100%; text-align: left; padding: 10px 12px; border: 0; border-radius: var(--radius-sm); background: var(--surface-2); color: var(--text); font: 700 1rem var(--font); cursor: pointer; margin-bottom: 4px; }
 
 /* Cheat sheets (QUESTIONS §103 Q1): a guide page's examples under its headings, in columns; a page or two printed. */
-.cheat-link { margin: -.5rem 0 1.5rem; font-size: .9em; }
 .cheat-sheet { max-width: none; }
 .cheat-sheet .sheet { columns: 2 22rem; column-gap: 2rem; }
 .cheat-sheet .sheet h2 { font-size: 1rem; margin: .9rem 0 .3rem; break-after: avoid; }
 .cheat-sheet .sheet pre { font-size: .8rem; margin: 0 0 .5rem; padding: .4rem .6rem; break-inside: avoid; white-space: pre-wrap; }
 @media print {
-    .site-header, .site-footer, dialog.search, .breadcrumbs, .on-this-page, .prev-next, .cheat-link, .skip, a.try { display: none !important; }
+    .site-header, .site-footer, dialog.search, .breadcrumbs, .on-this-page, .doc-side, .prev-next, .cheat-link, .skip-link, a.try, .stepper { display: none !important; }
     body { font-size: 11pt; background: #fff; color: #000; }
+    .doc-grid { display: block; padding: 0; }
     .cheat-sheet h1 { font-size: 15pt; margin: 0 0 4pt; }
     .cheat-sheet .sheet { columns: 3; column-gap: 5mm; }
     .cheat-sheet .sheet h2 { font-size: 9pt; margin: 5pt 0 2pt; }
     .cheat-sheet .sheet pre { font-size: 7pt; line-height: 1.2; padding: 2pt 3pt; margin: 0 0 3pt; background: #f3f3f3; color: #000; }
     @page { margin: 10mm; }
 }
+
+/* Each part keeps its own column, so a page with no side menu doesn't slide its words into the side column. */
+@media (min-width: 901px) {
+    .doc-grid > .doc-side { grid-column: 1; grid-row: 1; }
+    .doc-grid > .doc-main { grid-column: 2; grid-row: 1; }
+    .doc-grid > .doc-toc { grid-column: 3; grid-row: 1; }
+}
+@media (min-width: 901px) and (max-width: 1100px) { .doc-grid > .doc-toc { display: none; } }
+
+/* Tour of the screen: the screen as an image map (SITES-PLAN WS4) */
+.screen-map { margin: 8px 0 24px; }
+.screen-map-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-bottom: 12px; color: var(--muted); font-size: .95rem; }
+.screen-map juel-image-map, .screen-map img.screen { border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); background: var(--surface); }
+.stepper-frame juel-image-map { display: block; }

@@ -13,35 +13,48 @@
     <meta property="og:url" content="https://learn.jollify.app/how-to/everywhere/make-a-title-in-word-art/">
     <meta property="og:image" content="https://learn.jollify.app/media/word-art.png">
     <meta name="twitter:card" content="summary_large_image">
+    <!-- The site design jollify.app shares (SITES-PLAN §4: ../_www/design, copied in by the build), then learn's own. -->
+    <link rel="preload" href="../../../design/fonts/nunito/nunito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin="">
+    <link href="../../../design/site.css" rel="stylesheet">
     <link href="../../../pagefind/pagefind-ui.css" rel="stylesheet">
     <link href="../../../styles.css" rel="stylesheet">
+    <script defer="" src="../../../juel/image-map.js"></script>
+    <script defer="" src="../../../design/site.js"></script>
     <script defer="" src="../../../pagefind/pagefind-ui.js"></script>
     <script defer="" src="../../../site.js"></script>
 </head>
 
 <body>
-    <a class="skip" href="#main">Skip to the page</a>
-    <header class="site-header">
-        <a class="home" href="../../../">Learn Jollify</a>
-        <nav aria-label="Sections">
+    <a class="skip-link" href="#main">Skip to the page</a>
+    <header class="site-header"><div class="wrap">
+        <a class="brand" href="../../../">Jollify <small>Learn</small></a>
+        <nav class="site-nav" aria-label="Sections">
             <a href="../../">How to…</a>
+            <a href="../../../screens/">Tour of the screen</a>
             <a href="../../../writing/">Writing guide</a>
-        </nav>
-        <nav class="site-links" aria-label="Jollify">
             <a href="https://jollify.app/" target="_blank">jollify.app</a>
-            <a class="open-app" href="https://jollify.app/app/#/" target="_blank">Open Jollify</a>
         </nav>
-        <button class="search-open" type="button" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K /">Search <kbd>Ctrl K</kbd></button>
-    </header>
+        <div class="header-end">
+            <button class="search-btn search-open" type="button" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K /"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>Search help <kbd>Ctrl K</kbd></button>
+            <a class="btn btn-primary open-app" href="https://jollify.app/app/#/" target="_blank">Open Jollify</a>
+            <details class="menu"><summary aria-label="Menu"></summary>
+                <nav class="menu-panel" aria-label="Sections (small screens)">
+                    <button class="search-open menu-search" type="button">Search help</button>
+                    <a href="../../">How to…</a><a href="../../../screens/">Tour of the screen</a><a href="../../../writing/">Writing guide</a><a href="https://jollify.app/" target="_blank">jollify.app</a>
+                </nav>
+            </details>
+        </div>
+    </div></header>
     <dialog class="search" aria-label="Search">
-        <form method="dialog"><button class="search-close" type="submit">Close</button></form>
+        <form method="dialog"><button class="search-close btn btn-secondary" type="submit">Close</button></form>
         <div id="search-ui"></div>
     </dialog>
 
     <main id="main" data-pagefind-body="">
-<nav class="breadcrumbs" aria-label="Breadcrumbs"><ol><li><a href="../../../">Learn</a></li><li><a href="../../">How to…</a></li><li><a href="../">In every editor</a></li><li aria-current="page">Make a title in Word art</li></ol></nav>
-<div class="doc-layout">
-    <article class="doc">
+<div class="doc-grid">
+    <nav class="doc-side" aria-label="Pages near this one" data-pagefind-ignore=""><p class="group"><a href="../../../how-to/everywhere/">In every editor</a></p><ul><li><a href="../../../how-to/everywhere/add-a-formula-such-as-a-fraction/">Add a formula, such as a fraction</a></li><li><a href="../../../how-to/everywhere/add-sheet-music/">Add sheet music</a></li><li><a href="../../../how-to/everywhere/find-the-keyboard-shortcuts/">Find the keyboard shortcuts</a></li><li><a href="../../../how-to/everywhere/make-a-title-in-word-art/" aria-current="page">Make a title in Word art</a></li><li><a href="../../../how-to/everywhere/save-my-work/">Save my work</a></li><li><a href="../../../how-to/everywhere/undo-a-change/">Undo a change</a></li></ul></nav>
+    <article class="doc doc-main">
+        <nav class="breadcrumbs" aria-label="Breadcrumbs"><ol><li><a href="../../../">Learn</a></li><li><a href="../../">How to…</a></li><li><a href="../">In every editor</a></li><li aria-current="page">Make a title in Word art</li></ol></nav>
         <h1>Make a title in Word art</h1>
         
         <section class="section-1 section-make-a-title-in-word-art" data-level="H1">
@@ -49,14 +62,28 @@
 <p>Press Insert on the top bar ▸ Word art…, then pick one of yours or press New Word art…. Type your words, then choose a ready-made style (Fairground, Neon sign, Chalk board and more) or pick a font, a shape and a finish yourself; Colours from your brand gives it your colours. Press Make it: it goes in where you are and is kept on the Assets tab. To change it later, put the cursor on it and press Insert ▸ Word art… again, or press Edit on its card in Assets: every document that uses it changes too.</p>
 <section class="section-1 section-in-a-presentation" data-level="H2">
 <h2 id="in-a-presentation">In a presentation</h2>
-<video class="clip" muted="" playsinline="" controls="" preload="none" poster="../../../media/word-art.png" aria-label="Show me: Make a title in Word art, in a presentation">
-<source src="../../../media/word-art.webm" type="video/webm">
-<source src="../../../media/word-art.mp4" type="video/mp4">
+<section class="stepper" data-steps="../../../steps/word-art/steps.json" aria-label="Show me: Make a title in Word art, in a presentation" data-pagefind-ignore="">
+<div class="stepper-head"><h3 id="show-me-word-art">Show me</h3><div class="tabs" role="tablist" aria-label="Show me as"><button type="button" role="tab" id="sm-word-art-t1" aria-controls="sm-word-art-p1" aria-selected="true">Step by step</button><button type="button" role="tab" id="sm-word-art-t2" aria-controls="sm-word-art-p2" aria-selected="false">Watch it</button></div></div>
+<div id="sm-word-art-p1" role="tabpanel" aria-labelledby="sm-word-art-t1" tabindex="0">
+<div class="stepper-frame"><juel-image-map src="../../../steps/word-art/step-1-800.webp" alt="Press Insert on the top bar." width="1200" height="750"></juel-image-map><img class="map-fallback" fetchpriority="high" src="../../../steps/word-art/step-1-800.webp" srcset="../../../steps/word-art/step-1-800.webp 800w, ../../../steps/word-art/step-1.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Press Insert on the top bar." width="1200" height="750"></div>
+<div class="stepper-caption"><span class="n" aria-hidden="true">1</span><p>Press Insert on the top bar.</p><div class="stepper-controls"><button type="button" data-act="back">Back</button><button type="button" data-act="play">Play</button><button type="button" data-act="next" class="primary">Next</button></div></div>
+<div class="stepper-dots" aria-hidden="true"></div>
+</div>
+<div id="sm-word-art-p2" role="tabpanel" aria-labelledby="sm-word-art-t2" hidden="">
+<video class="clip" controls="" playsinline="" preload="none" poster="../../../steps/word-art/step-1.webp" width="1280" height="800" aria-label="Show me: Make a title in Word art, in a presentation">
+<source src="../../../steps/word-art/demo.mp4" type="video/mp4">
+<track kind="captions" src="../../../steps/word-art/demo.vtt" srclang="en" label="English" default="">
 </video>
+</div>
+</section>
+<section class="section-2 section-steps-word-art" data-level="H3">
+<h3 id="steps-word-art">Steps</h3>
+<ol class="steps"><li><p>Press Insert on the top bar.</p><figure class="shot"><img loading="lazy" src="../../../steps/word-art/step-1-800.webp" srcset="../../../steps/word-art/step-1-800.webp 800w, ../../../steps/word-art/step-1.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Press Insert on the top bar." width="1200" height="750"></figure></li><li><p>Open Graphics…</p><figure class="shot"><img loading="lazy" src="../../../steps/word-art/step-2-800.webp" srcset="../../../steps/word-art/step-2-800.webp 800w, ../../../steps/word-art/step-2.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Open Graphics…" width="1200" height="750"></figure></li><li><p>…choose Word art…</p><figure class="shot"><img loading="lazy" src="../../../steps/word-art/step-3-800.webp" srcset="../../../steps/word-art/step-3-800.webp 800w, ../../../steps/word-art/step-3.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="…choose Word art…" width="1200" height="750"></figure></li><li><p>…and press Insert.</p><figure class="shot"><img loading="lazy" src="../../../steps/word-art/step-4-800.webp" srcset="../../../steps/word-art/step-4-800.webp 800w, ../../../steps/word-art/step-4.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="…and press Insert." width="1200" height="750"></figure></li><li><p>Your Word art is listed here. Press New Word art… to make one.</p><figure class="shot"><img loading="lazy" src="../../../steps/word-art/step-5-800.webp" srcset="../../../steps/word-art/step-5-800.webp 800w, ../../../steps/word-art/step-5.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Your Word art is listed here. Press New Word art… to make one." width="1200" height="750"></figure></li><li><p>Type your words.</p><figure class="shot"><img loading="lazy" src="../../../steps/word-art/step-6-800.webp" srcset="../../../steps/word-art/step-6-800.webp 800w, ../../../steps/word-art/step-6.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="Type your words." width="1600" height="1000"></figure></li><li><p>Choose a ready-made style: its font, shape and finish, all at once.</p><figure class="shot"><img loading="lazy" src="../../../steps/word-art/step-7-800.webp" srcset="../../../steps/word-art/step-7-800.webp 800w, ../../../steps/word-art/step-7.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Choose a ready-made style: its font, shape and finish, all at once." width="1200" height="750"></figure></li><li><p>Try another: your words stay as they are.</p><figure class="shot"><img loading="lazy" src="../../../steps/word-art/step-8-800.webp" srcset="../../../steps/word-art/step-8-800.webp 800w, ../../../steps/word-art/step-8.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Try another: your words stay as they are." width="1200" height="750"></figure></li><li><p>Change anything after: the shape, the colours, the outline. Make it puts it on your slide and keeps it on the Assets tab. This time we will cancel.</p><figure class="shot"><img loading="lazy" src="../../../steps/word-art/step-9-800.webp" srcset="../../../steps/word-art/step-9-800.webp 800w, ../../../steps/word-art/step-9.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="Change anything after: the shape, the colours, the outline. Make it puts it on your slide and keeps it on the Assets tab. This time we will cancel." width="1600" height="1000"></figure></li><li><p>Then press here.</p><figure class="shot"><img loading="lazy" src="../../../steps/word-art/step-10-800.webp" srcset="../../../steps/word-art/step-10-800.webp 800w, ../../../steps/word-art/step-10.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Then press here." width="1200" height="750"></figure></li></ol>
 <p><a href="https://jollify.app/app/#/edit?demo=word-art" class="try" target="_blank">Try it in Jollify</a></p>
 <p>In: <a href="../../presentation/">Presentations</a>, <a href="../../report/">Reports</a>, <a href="../../website/">Websites</a>.</p>
 </section>
-<section class="section-2 section-related" data-level="H2">
+</section>
+<section class="section-3 section-related" data-level="H2">
 <h2 id="related">Related</h2>
 <ul>
 <li><a href="../save-my-work/">Save my work</a></li>
@@ -65,31 +92,37 @@
 <li><a href="../add-sheet-music/">Add sheet music</a></li>
 <li><a href="../undo-a-change/">Undo a change</a></li>
 </ul>
+
 </section>
 </section>
 
         <p class="updated">Updated 2026-12-16</p>
-        <nav class="prev-next" aria-label="Previous and next">
-            <a class="prev" rel="prev" href="../add-sheet-music/">← Add sheet music</a>
-            <a class="next" rel="next" href="../undo-a-change/">Undo a change →</a>
+        <nav class="prev-next" aria-label="Previous and next" data-pagefind-ignore="">
+            <a class="prev" rel="prev" href="../add-sheet-music/"><small>Previous</small>Add sheet music</a>
+            <a class="next" rel="next" href="../undo-a-change/"><small>Next</small>Undo a change</a>
         </nav>
     </article>
-    <details class="on-this-page" open="" data-pagefind-ignore="">
+    <details class="doc-toc on-this-page" open="" data-pagefind-ignore="">
         <summary>On this page</summary>
         <ul>
             <li><a href="#in-a-presentation">In a presentation</a></li>
+        
             <li><a href="#related">Related</a></li>
         </ul>
     </details>
 </div>
     </main>
 
-    <footer class="site-footer">
-        <span>© Jollify Software 2026</span>
-        <a href="https://jollify.app/" target="_blank">jollify.app</a>
-        <a href="https://jollify.app/app/#/" target="_blank">Open Jollify</a>
-        <a href="https://jollify.app/privacy/" target="_blank">Privacy</a>
-    </footer>
+    <footer class="site-footer"><div class="wrap">
+        <div class="cols">
+            <div><a class="brand" href="../../../">Jollify</a><p style="margin-top:12px">Presentations, reports, websites and VR, made in your browser.</p></div>
+            <nav aria-labelledby="f-learn"><h2 id="f-learn">Learn</h2><ul><li><a href="../../">How to…</a></li><li><a href="../../../screens/">Tour of the screen</a></li><li><a href="../../../writing/">Writing guide</a></li><li><a href="../../../cheat-sheet/">Cheat sheets</a></li></ul></nav>
+            <nav aria-labelledby="f-product"><h2 id="f-product">Jollify</h2><ul><li><a href="https://jollify.app/" target="_blank">jollify.app</a></li><li><a href="https://jollify.app/app/#/" target="_blank">Open Jollify</a></li></ul></nav>
+            <nav aria-labelledby="f-company"><h2 id="f-company">Company</h2><ul><li><a href="https://jollify.app/#feedback" target="_blank">Contact us</a></li></ul></nav>
+            <nav aria-labelledby="f-legal"><h2 id="f-legal">Legal</h2><ul><li><a href="https://jollify.app/privacy/" target="_blank">Privacy</a></li></ul></nav>
+        </div>
+        <div class="bottom"><span>© 2026 Luke O'Brien. Jollify is in beta.</span><span class="made">Made with Jollify</span></div>
+    </div></footer>
 
 
 </body></html>

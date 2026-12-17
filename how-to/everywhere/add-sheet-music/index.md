@@ -26,3 +26,5 @@ In: [Presentations](how-to/presentation/), [Reports](how-to/report/), [Websites]
 - [Add a formula, such as a fraction](how-to/everywhere/add-a-formula-such-as-a-fraction/)
 - [Make a title in Word art](how-to/everywhere/make-a-title-in-word-art/)
 - [Undo a change](how-to/everywhere/undo-a-change/)
+
+<aside class="side-src" data-pagefind-ignore><p class="group"><a href="../../../how-to/everywhere/">In every editor</a></p><ul><li><a href="../../../how-to/everywhere/add-a-formula-such-as-a-fraction/">Add a formula, such as a fraction</a></li><li><a href="../../../how-to/everywhere/add-sheet-music/" aria-current="page">Add sheet music</a></li><li><a href="../../../how-to/everywhere/find-the-keyboard-shortcuts/">Find the keyboard shortcuts</a></li><li><a href="../../../how-to/everywhere/make-a-title-in-word-art/">Make a title in Word art</a></li><li><a href="../../../how-to/everywhere/save-my-work/">Save my work</a></li><li><a href="../../../how-to/everywhere/undo-a-change/">Undo a change</a></li></ul></aside>

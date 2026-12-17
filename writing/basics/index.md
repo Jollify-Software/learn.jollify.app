@@ -289,3 +289,5 @@ reads them:
 
 Change one later from ⋯ on its card ▸ Edit, or put the cursor on it and press Insert › Word art…:
 every document that uses it changes too, and so does a brand whose logo it is.
+
+<aside class="side-src" data-pagefind-ignore><p class="group"><a href="../../writing/">Writing guide</a></p><ul><li><a href="../../writing/basics/" aria-current="page">The basics</a></li><li><a href="../../writing/presentation/">Presentations</a></li><li><a href="../../writing/report/">Reports</a></li><li><a href="../../writing/website/">Websites</a></li><li><a href="../../writing/vr/">VR presentations</a></li><li><a href="../../writing/venues/">Venues</a></li><li><a href="../../cheat-sheet/">Cheat sheets</a></li></ul></aside>

@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.033 --> 00:00:02.068
+Type the first line…
+
+2
+00:00:03.819 --> 00:00:08.255
+…then press Shift+Enter, not Enter, and type the next line.
+
+3
+00:00:09.676 --> 00:00:17.591
+The card keeps them one under the other. The Editor shows the kept break as a \ at the end of the line.

@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:00.011 --> 00:00:03.000
+Click the thing to move: this heading.
+
+2
+00:00:03.000 --> 00:00:05.483
+Open Animate in the Style panel.
+
+3
+00:00:05.483 --> 00:00:10.593
+Press Move along a path: a line goes from it on the slide.
+
+4
+00:00:10.597 --> 00:00:13.325
+Drag End to where it should finish…
+
+5
+00:00:13.325 --> 00:00:16.516
+…and Bend, halfway along, to curve the line.
+
+6
+00:00:16.520 --> 00:00:22.457
+Play shows it moving along the path. In the presentation it moves on a press.

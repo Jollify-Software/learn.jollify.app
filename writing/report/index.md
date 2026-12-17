@@ -512,3 +512,5 @@ description stays in the package.
 To put the report in a package with other documents, open its **⋯** menu on Documents and choose **Add to
 package…** (see "Put several decks in one package" in the presentation guide: a package takes reports,
 websites and venues too). The package keeps its own copy; **Play** in the package editor shows it.
+
+<aside class="side-src" data-pagefind-ignore><p class="group"><a href="../../writing/">Writing guide</a></p><ul><li><a href="../../writing/basics/">The basics</a></li><li><a href="../../writing/presentation/">Presentations</a></li><li><a href="../../writing/report/" aria-current="page">Reports</a></li><li><a href="../../writing/website/">Websites</a></li><li><a href="../../writing/vr/">VR presentations</a></li><li><a href="../../writing/venues/">Venues</a></li><li><a href="../../cheat-sheet/">Cheat sheets</a></li></ul></aside>

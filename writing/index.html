@@ -13,34 +13,46 @@
     <meta property="og:url" content="https://learn.jollify.app/writing/">
     <meta property="og:image" content="https://learn.jollify.app/images/share-card.png">
     <meta name="twitter:card" content="summary_large_image">
+    <!-- The site design jollify.app shares (SITES-PLAN §4: ../_www/design, copied in by the build), then learn's own. -->
+    <link rel="preload" href="../design/fonts/nunito/nunito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin="">
+    <link href="../design/site.css" rel="stylesheet">
     <link href="../pagefind/pagefind-ui.css" rel="stylesheet">
     <link href="../styles.css" rel="stylesheet">
+    <script defer="" src="../juel/image-map.js"></script>
+    <script defer="" src="../design/site.js"></script>
     <script defer="" src="../pagefind/pagefind-ui.js"></script>
     <script defer="" src="../site.js"></script>
 </head>
 
 <body>
-    <a class="skip" href="#main">Skip to the page</a>
-    <header class="site-header">
-        <a class="home" href="../">Learn Jollify</a>
-        <nav aria-label="Sections">
+    <a class="skip-link" href="#main">Skip to the page</a>
+    <header class="site-header"><div class="wrap">
+        <a class="brand" href="../">Jollify <small>Learn</small></a>
+        <nav class="site-nav" aria-label="Sections">
             <a href="../how-to/">How to…</a>
+            <a href="../screens/">Tour of the screen</a>
             <a href="./">Writing guide</a>
-        </nav>
-        <nav class="site-links" aria-label="Jollify">
             <a href="https://jollify.app/" target="_blank">jollify.app</a>
-            <a class="open-app" href="https://jollify.app/app/#/" target="_blank">Open Jollify</a>
         </nav>
-        <button class="search-open" type="button" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K /">Search <kbd>Ctrl K</kbd></button>
-    </header>
+        <div class="header-end">
+            <button class="search-btn search-open" type="button" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K /"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>Search help <kbd>Ctrl K</kbd></button>
+            <a class="btn btn-primary open-app" href="https://jollify.app/app/#/" target="_blank">Open Jollify</a>
+            <details class="menu"><summary aria-label="Menu"></summary>
+                <nav class="menu-panel" aria-label="Sections (small screens)">
+                    <button class="search-open menu-search" type="button">Search help</button>
+                    <a href="../how-to/">How to…</a><a href="../screens/">Tour of the screen</a><a href="./">Writing guide</a><a href="https://jollify.app/" target="_blank">jollify.app</a>
+                </nav>
+            </details>
+        </div>
+    </div></header>
     <dialog class="search" aria-label="Search">
-        <form method="dialog"><button class="search-close" type="submit">Close</button></form>
+        <form method="dialog"><button class="search-close btn btn-secondary" type="submit">Close</button></form>
         <div id="search-ui"></div>
     </dialog>
 
     <main id="main" data-pagefind-body="">
-<nav class="breadcrumbs" aria-label="Breadcrumbs"><ol><li><a href="../">Learn</a></li><li aria-current="page">Writing guide</li></ol></nav>
-<article class="section">
+<div class="wrap section-page">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><ol><li><a href="../">Learn</a></li><li aria-current="page">Writing guide</li></ol></nav>
     <h1>Writing guide</h1>
     <section class="section-1 section-writing-guide" data-level="H1">
 
@@ -58,23 +70,27 @@
 </section>
 </section>
 
-    <ul class="tiles" data-pagefind-ignore="">
-        <li><a class="tile" href="basics/"><strong>The basics</strong><span>The Markdown that works in every Jollify document, from headings and lists to blocks and shapes.</span></a></li>
-        <li><a class="tile" href="presentation/"><strong>Presentations</strong><span>How to write a presentation in Jollify, from the first slide to quizzes and charts.</span></a></li>
-        <li><a class="tile" href="report/"><strong>Reports</strong><span>How to write a printable report in Jollify, with chapters, callouts, footnotes and charts.</span></a></li>
-        <li><a class="tile" href="website/"><strong>Websites</strong><span>How to write the pages of a website in Jollify, and how the menu is made from them.</span></a></li>
-        <li><a class="tile" href="vr/"><strong>VR presentations</strong><span>How to write a presentation you stand inside, one platform per slide, in Jollify.</span></a></li>
-        <li><a class="tile" href="venues/"><strong>Venues</strong><span>How Jollify turns a floor plan into a 3D walk-through of a building.</span></a></li>
-    </ul>
-</article>
+    <div class="card-grid" data-pagefind-ignore="">
+        <a class="card card-text tile" href="basics/"><div class="card-body"><h2 class="card-title">The basics</h2><p>The Markdown that works in every Jollify document, from headings and lists to blocks and shapes.</p></div></a>
+        <a class="card card-text tile" href="presentation/"><div class="card-body"><h2 class="card-title">Presentations</h2><p>How to write a presentation in Jollify, from the first slide to quizzes and charts.</p></div></a>
+        <a class="card card-text tile" href="report/"><div class="card-body"><h2 class="card-title">Reports</h2><p>How to write a printable report in Jollify, with chapters, callouts, footnotes and charts.</p></div></a>
+        <a class="card card-text tile" href="website/"><div class="card-body"><h2 class="card-title">Websites</h2><p>How to write the pages of a website in Jollify, and how the menu is made from them.</p></div></a>
+        <a class="card card-text tile" href="vr/"><div class="card-body"><h2 class="card-title">VR presentations</h2><p>How to write a presentation you stand inside, one platform per slide, in Jollify.</p></div></a>
+        <a class="card card-text tile" href="venues/"><div class="card-body"><h2 class="card-title">Venues</h2><p>How Jollify turns a floor plan into a 3D walk-through of a building.</p></div></a>
+    </div>
+</div>
     </main>
 
-    <footer class="site-footer">
-        <span>© Jollify Software 2026</span>
-        <a href="https://jollify.app/" target="_blank">jollify.app</a>
-        <a href="https://jollify.app/app/#/" target="_blank">Open Jollify</a>
-        <a href="https://jollify.app/privacy/" target="_blank">Privacy</a>
-    </footer>
+    <footer class="site-footer"><div class="wrap">
+        <div class="cols">
+            <div><a class="brand" href="../">Jollify</a><p style="margin-top:12px">Presentations, reports, websites and VR, made in your browser.</p></div>
+            <nav aria-labelledby="f-learn"><h2 id="f-learn">Learn</h2><ul><li><a href="../how-to/">How to…</a></li><li><a href="../screens/">Tour of the screen</a></li><li><a href="./">Writing guide</a></li><li><a href="../cheat-sheet/">Cheat sheets</a></li></ul></nav>
+            <nav aria-labelledby="f-product"><h2 id="f-product">Jollify</h2><ul><li><a href="https://jollify.app/" target="_blank">jollify.app</a></li><li><a href="https://jollify.app/app/#/" target="_blank">Open Jollify</a></li></ul></nav>
+            <nav aria-labelledby="f-company"><h2 id="f-company">Company</h2><ul><li><a href="https://jollify.app/#feedback" target="_blank">Contact us</a></li></ul></nav>
+            <nav aria-labelledby="f-legal"><h2 id="f-legal">Legal</h2><ul><li><a href="https://jollify.app/privacy/" target="_blank">Privacy</a></li></ul></nav>
+        </div>
+        <div class="bottom"><span>© 2026 Luke O'Brien. Jollify is in beta.</span><span class="made">Made with Jollify</span></div>
+    </div></footer>
 
 
 </body></html>

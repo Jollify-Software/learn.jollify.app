@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.567 --> 00:00:03.888
+Click the thing people will click: the question.
+
+2
+00:00:03.888 --> 00:00:06.359
+Open Animate in the Style panel.
+
+3
+00:00:06.359 --> 00:00:09.690
+Choose When clicked ▸ Show ▸ Pick on the slide…
+
+4
+00:00:09.690 --> 00:00:12.628
+Then click what it shows: the answer.
+
+5
+00:00:12.631 --> 00:00:18.336
+Now, when you present, the answer waits until someone clicks the question.

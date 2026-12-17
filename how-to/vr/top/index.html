@@ -13,69 +13,77 @@
     <meta property="og:url" content="https://learn.jollify.app/how-to/vr/top/">
     <meta property="og:image" content="https://learn.jollify.app/images/share-card.png">
     <meta name="twitter:card" content="summary_large_image">
+    <!-- The site design jollify.app shares (SITES-PLAN §4: ../_www/design, copied in by the build), then learn's own. -->
+    <link rel="preload" href="../../../design/fonts/nunito/nunito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin="">
+    <link href="../../../design/site.css" rel="stylesheet">
     <link href="../../../pagefind/pagefind-ui.css" rel="stylesheet">
     <link href="../../../styles.css" rel="stylesheet">
+    <script defer="" src="../../../juel/image-map.js"></script>
+    <script defer="" src="../../../design/site.js"></script>
     <script defer="" src="../../../pagefind/pagefind-ui.js"></script>
     <script defer="" src="../../../site.js"></script>
 </head>
 
 <body>
-    <a class="skip" href="#main">Skip to the page</a>
-    <header class="site-header">
-        <a class="home" href="../../../">Learn Jollify</a>
-        <nav aria-label="Sections">
+    <a class="skip-link" href="#main">Skip to the page</a>
+    <header class="site-header"><div class="wrap">
+        <a class="brand" href="../../../">Jollify <small>Learn</small></a>
+        <nav class="site-nav" aria-label="Sections">
             <a href="../../">How to…</a>
+            <a href="../../../screens/">Tour of the screen</a>
             <a href="../../../writing/">Writing guide</a>
-        </nav>
-        <nav class="site-links" aria-label="Jollify">
             <a href="https://jollify.app/" target="_blank">jollify.app</a>
-            <a class="open-app" href="https://jollify.app/app/#/" target="_blank">Open Jollify</a>
         </nav>
-        <button class="search-open" type="button" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K /">Search <kbd>Ctrl K</kbd></button>
-    </header>
+        <div class="header-end">
+            <button class="search-btn search-open" type="button" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K /"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>Search help <kbd>Ctrl K</kbd></button>
+            <a class="btn btn-primary open-app" href="https://jollify.app/app/#/" target="_blank">Open Jollify</a>
+            <details class="menu"><summary aria-label="Menu"></summary>
+                <nav class="menu-panel" aria-label="Sections (small screens)">
+                    <button class="search-open menu-search" type="button">Search help</button>
+                    <a href="../../">How to…</a><a href="../../../screens/">Tour of the screen</a><a href="../../../writing/">Writing guide</a><a href="https://jollify.app/" target="_blank">jollify.app</a>
+                </nav>
+            </details>
+        </div>
+    </div></header>
     <dialog class="search" aria-label="Search">
-        <form method="dialog"><button class="search-close" type="submit">Close</button></form>
+        <form method="dialog"><button class="search-close btn btn-secondary" type="submit">Close</button></form>
         <div id="search-ui"></div>
     </dialog>
 
     <main id="main" data-pagefind-body="">
-<nav class="breadcrumbs" aria-label="Breadcrumbs"><ol><li><a href="../../../">Learn</a></li><li><a href="../../">How to…</a></li><li><a href="../">VR presentations</a></li><li aria-current="page">Top bar</li></ol></nav>
-<div class="doc-layout">
-    <article class="doc">
+<div class="doc-grid">
+    <nav class="doc-side" aria-label="Pages near this one" data-pagefind-ignore=""><p class="group"><a href="../../../how-to/vr/">VR presentations</a></p><ul><li><a href="../../../screens/vr/">Tour of the screen</a></li></ul><p class="group">Editor</p><ul><li><a href="../../../how-to/vr/editor/add-a-platform/">Add a platform</a></li><li><a href="../../../how-to/vr/editor/keep-lines-apart-on-a-card-song-words-poems/">Keep lines apart on a card: song words, poems</a></li><li><a href="../../../how-to/vr/editor/add-speaker-notes-or-a-quiz/">Add speaker notes or a quiz</a></li></ul><p class="group">Outline</p><ul><li><a href="../../../how-to/vr/outline/move-a-platform/">Move a platform</a></li></ul><p class="group">Scene</p><ul><li><a href="../../../how-to/vr/scene/look-round-the-scene/">Look round the scene</a></li></ul><p class="group">Style panel</p><ul><li><a href="../../../how-to/vr/style/change-the-look-of-the-cards/">Change the look of the cards</a></li></ul><p class="group">Top bar</p><ul><li><a href="../../../how-to/vr/top/put-a-scene-round-the-slides/">Put a scene round the slides</a></li><li><a href="../../../how-to/vr/top/make-a-360-photo-the-scene/">Make a 360° photo the scene</a></li><li><a href="../../../how-to/vr/top/make-the-slides-stand-higher-or-lower/">Make the ## slides stand higher (or lower)</a></li><li><a href="../../../how-to/vr/top/show-it-in-a-headset/">Show it in a headset</a></li><li><a href="../../../how-to/everywhere/undo-a-change/">Undo a change</a></li></ul><p class="group">Everywhere</p><ul><li><a href="../../../how-to/everywhere/save-my-work/">Save my work</a></li></ul></nav>
+    <article class="doc doc-main">
+        <nav class="breadcrumbs" aria-label="Breadcrumbs"><ol><li><a href="../../../">Learn</a></li><li><a href="../../">How to…</a></li><li><a href="../">VR presentations</a></li><li aria-current="page">Top bar</li></ol></nav>
         <h1>Top bar</h1>
         
         <section class="section-1 section-top-bar" data-level="H1">
 
 <p>Things for the whole presentation: Insert (scenes too), Undo and Redo, Help and Export.</p>
-<ul>
-<li><a href="put-a-scene-round-the-slides/">Put a scene round the slides</a></li>
-<li><a href="make-a-360-photo-the-scene/">Make a 360° photo the scene</a></li>
-<li><a href="make-the-slides-stand-higher-or-lower/">Make the ## slides stand higher (or lower)</a></li>
-<li><a href="show-it-in-a-headset/">Show it in a headset</a></li>
-<li><a href="../../everywhere/undo-a-change/">Undo a change</a></li>
-</ul>
+<div class="card-grid small"><a class="card" href="../../../how-to/vr/top/put-a-scene-round-the-slides/"><img loading="lazy" src="../../../steps/vr-scene/step-1-800.webp" alt="Insert ▸ Scene, and choose one: a classroom." width="1200" height="750"><div class="card-body"><h3>Put a scene round the slides</h3></div></a><a class="card card-text" href="../../../how-to/vr/top/make-a-360-photo-the-scene/"><div class="card-body"><h3>Make a 360° photo the scene</h3></div></a><a class="card" href="../../../how-to/vr/top/make-the-slides-stand-higher-or-lower/"><img loading="lazy" src="../../../steps/vr-heights/step-1-800.webp" alt="Press the Jollify logo at the top left…" width="1200" height="750"><div class="card-body"><h3>Make the ## slides stand higher (or lower)</h3></div></a><a class="card" href="../../../how-to/vr/top/show-it-in-a-headset/"><img loading="lazy" src="../../../steps/vr-headset/step-1-800.webp" alt="Press Export on the top bar." width="1200" height="750"><div class="card-body"><h3>Show it in a headset</h3></div></a><a class="card" href="../../../how-to/everywhere/undo-a-change/"><img loading="lazy" src="../../../steps/undo/step-1-800.webp" alt="Say you change something…" width="1200" height="750"><div class="card-body"><h3>Undo a change</h3></div></a></div>
+
 </section>
 
         
-        <nav class="prev-next" aria-label="Previous and next">
+        <nav class="prev-next" aria-label="Previous and next" data-pagefind-ignore="">
             <span></span>
             
         </nav>
     </article>
-    <details class="on-this-page" open="" data-pagefind-ignore="">
-        <summary>On this page</summary>
-        <ul>
-        </ul>
-    </details>
+    
 </div>
     </main>
 
-    <footer class="site-footer">
-        <span>© Jollify Software 2026</span>
-        <a href="https://jollify.app/" target="_blank">jollify.app</a>
-        <a href="https://jollify.app/app/#/" target="_blank">Open Jollify</a>
-        <a href="https://jollify.app/privacy/" target="_blank">Privacy</a>
-    </footer>
+    <footer class="site-footer"><div class="wrap">
+        <div class="cols">
+            <div><a class="brand" href="../../../">Jollify</a><p style="margin-top:12px">Presentations, reports, websites and VR, made in your browser.</p></div>
+            <nav aria-labelledby="f-learn"><h2 id="f-learn">Learn</h2><ul><li><a href="../../">How to…</a></li><li><a href="../../../screens/">Tour of the screen</a></li><li><a href="../../../writing/">Writing guide</a></li><li><a href="../../../cheat-sheet/">Cheat sheets</a></li></ul></nav>
+            <nav aria-labelledby="f-product"><h2 id="f-product">Jollify</h2><ul><li><a href="https://jollify.app/" target="_blank">jollify.app</a></li><li><a href="https://jollify.app/app/#/" target="_blank">Open Jollify</a></li></ul></nav>
+            <nav aria-labelledby="f-company"><h2 id="f-company">Company</h2><ul><li><a href="https://jollify.app/#feedback" target="_blank">Contact us</a></li></ul></nav>
+            <nav aria-labelledby="f-legal"><h2 id="f-legal">Legal</h2><ul><li><a href="https://jollify.app/privacy/" target="_blank">Privacy</a></li></ul></nav>
+        </div>
+        <div class="bottom"><span>© 2026 Luke O'Brien. Jollify is in beta.</span><span class="made">Made with Jollify</span></div>
+    </div></footer>
 
 
 </body></html>

@@ -171,3 +171,5 @@ On a headset, choose **Enter VR** in the scene. Headsets need an address that st
 Draw a **Platform** on the plan to place a slide yourself; its **Slide** field in the inspector says
 which slide it shows. Slides with no platform drawn carry on along a path past the drawn ones, so a
 plan can place only the slides that matter and leave the rest.
+
+<aside class="side-src" data-pagefind-ignore><p class="group"><a href="../../writing/">Writing guide</a></p><ul><li><a href="../../writing/basics/">The basics</a></li><li><a href="../../writing/presentation/">Presentations</a></li><li><a href="../../writing/report/">Reports</a></li><li><a href="../../writing/website/">Websites</a></li><li><a href="../../writing/vr/" aria-current="page">VR presentations</a></li><li><a href="../../writing/venues/">Venues</a></li><li><a href="../../cheat-sheet/">Cheat sheets</a></li></ul></aside>

@@ -13,71 +13,107 @@
     <meta property="og:url" content="https://learn.jollify.app/how-to/dashboard/assets-panel/keep-my-logo-colours-and-fonts-together/">
     <meta property="og:image" content="https://learn.jollify.app/media/dashboard-brand.png">
     <meta name="twitter:card" content="summary_large_image">
+    <!-- The site design jollify.app shares (SITES-PLAN §4: ../_www/design, copied in by the build), then learn's own. -->
+    <link rel="preload" href="../../../../design/fonts/nunito/nunito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin="">
+    <link href="../../../../design/site.css" rel="stylesheet">
     <link href="../../../../pagefind/pagefind-ui.css" rel="stylesheet">
     <link href="../../../../styles.css" rel="stylesheet">
+    <script defer="" src="../../../../juel/image-map.js"></script>
+    <script defer="" src="../../../../design/site.js"></script>
     <script defer="" src="../../../../pagefind/pagefind-ui.js"></script>
     <script defer="" src="../../../../site.js"></script>
 </head>
 
 <body>
-    <a class="skip" href="#main">Skip to the page</a>
-    <header class="site-header">
-        <a class="home" href="../../../../">Learn Jollify</a>
-        <nav aria-label="Sections">
+    <a class="skip-link" href="#main">Skip to the page</a>
+    <header class="site-header"><div class="wrap">
+        <a class="brand" href="../../../../">Jollify <small>Learn</small></a>
+        <nav class="site-nav" aria-label="Sections">
             <a href="../../../">How to…</a>
+            <a href="../../../../screens/">Tour of the screen</a>
             <a href="../../../../writing/">Writing guide</a>
-        </nav>
-        <nav class="site-links" aria-label="Jollify">
             <a href="https://jollify.app/" target="_blank">jollify.app</a>
-            <a class="open-app" href="https://jollify.app/app/#/" target="_blank">Open Jollify</a>
         </nav>
-        <button class="search-open" type="button" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K /">Search <kbd>Ctrl K</kbd></button>
-    </header>
+        <div class="header-end">
+            <button class="search-btn search-open" type="button" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K /"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>Search help <kbd>Ctrl K</kbd></button>
+            <a class="btn btn-primary open-app" href="https://jollify.app/app/#/" target="_blank">Open Jollify</a>
+            <details class="menu"><summary aria-label="Menu"></summary>
+                <nav class="menu-panel" aria-label="Sections (small screens)">
+                    <button class="search-open menu-search" type="button">Search help</button>
+                    <a href="../../../">How to…</a><a href="../../../../screens/">Tour of the screen</a><a href="../../../../writing/">Writing guide</a><a href="https://jollify.app/" target="_blank">jollify.app</a>
+                </nav>
+            </details>
+        </div>
+    </div></header>
     <dialog class="search" aria-label="Search">
-        <form method="dialog"><button class="search-close" type="submit">Close</button></form>
+        <form method="dialog"><button class="search-close btn btn-secondary" type="submit">Close</button></form>
         <div id="search-ui"></div>
     </dialog>
 
     <main id="main" data-pagefind-body="">
-<nav class="breadcrumbs" aria-label="Breadcrumbs"><ol><li><a href="../../../../">Learn</a></li><li><a href="../../../">How to…</a></li><li><a href="../../">Dashboard</a></li><li><a href="../">Assets</a></li><li aria-current="page">Keep my logo, colours and fonts together</li></ol></nav>
-<div class="doc-layout">
-    <article class="doc">
+<div class="doc-grid">
+    <nav class="doc-side" aria-label="Pages near this one" data-pagefind-ignore=""><p class="group"><a href="../../../../how-to/dashboard/">Dashboard</a></p><ul><li><a href="../../../../screens/dashboard/">Tour of the screen</a></li></ul><p class="group">New (+)</p><ul><li><a href="../../../../how-to/dashboard/new/start-something-new/">Start something new</a></li><li><a href="../../../../how-to/dashboard/new/make-a-poster-or-flyer/">Make a poster or flyer</a></li><li><a href="../../../../how-to/dashboard/new/open-a-file-someone-sent-me/">Open a file someone sent me</a></li><li><a href="../../../../how-to/dashboard/new/use-my-brand-for-something-new/">Use my brand for something new</a></li></ul><p class="group">Documents</p><ul><li><a href="../../../../how-to/dashboard/documents/open-something-i-made-before/">Open something I made before</a></li><li><a href="../../../../how-to/dashboard/documents/copy-rename-or-delete-a-document/">Copy, rename or delete a document</a></li><li><a href="../../../../how-to/dashboard/documents/put-several-documents-in-one-file/">Put several documents in one file</a></li></ul><p class="group">Assets</p><ul><li><a href="../../../../how-to/dashboard/assets-panel/keep-my-logo-colours-and-fonts-together/" aria-current="page">Keep my logo, colours and fonts together</a></li></ul><p class="group">Everywhere</p><ul><li><a href="../../../../how-to/everywhere/find-the-keyboard-shortcuts/">Find the keyboard shortcuts</a></li></ul></nav>
+    <article class="doc doc-main">
+        <nav class="breadcrumbs" aria-label="Breadcrumbs"><ol><li><a href="../../../../">Learn</a></li><li><a href="../../../">How to…</a></li><li><a href="../../">Dashboard</a></li><li><a href="../">Assets</a></li><li aria-current="page">Keep my logo, colours and fonts together</li></ol></nav>
         <h1>Keep my logo, colours and fonts together</h1>
         
         <section class="section-1 section-keep-my-logo-colours-and-fonts-together" data-level="H1">
 
 <p>On the Assets tab, press New (+) ▸ Brand. A brand can then be chosen for any document in its settings (Theme on a presentation’s top bar, ⚙ at the top of a report’s or website’s Outline, Settings… in a layout’s logo menu), or when you start it. Once you set its Background and Text, Muted text follows them so the smaller words stay readable; choose your own to keep it. Choose a Heading font and it suggests body fonts that go well with it (or the other way round): press one to use it.</p>
-<video class="clip" muted="" playsinline="" controls="" preload="none" poster="../../../../media/dashboard-brand.png" aria-label="Show me: Keep my logo, colours and fonts together">
-<source src="../../../../media/dashboard-brand.webm" type="video/webm">
-<source src="../../../../media/dashboard-brand.mp4" type="video/mp4">
+<section class="stepper" data-steps="../../../../steps/dashboard-brand/steps.json" aria-label="Show me: Keep my logo, colours and fonts together" data-pagefind-ignore="">
+<div class="stepper-head"><h2 id="show-me">Show me</h2><div class="tabs" role="tablist" aria-label="Show me as"><button type="button" role="tab" id="sm-dashboard-brand-t1" aria-controls="sm-dashboard-brand-p1" aria-selected="true">Step by step</button><button type="button" role="tab" id="sm-dashboard-brand-t2" aria-controls="sm-dashboard-brand-p2" aria-selected="false">Watch it</button></div></div>
+<div id="sm-dashboard-brand-p1" role="tabpanel" aria-labelledby="sm-dashboard-brand-t1" tabindex="0">
+<div class="stepper-frame"><juel-image-map src="../../../../steps/dashboard-brand/step-1-800.webp" alt="Open the Assets tab: the things you use again and again." width="1200" height="750"></juel-image-map><img class="map-fallback" fetchpriority="high" src="../../../../steps/dashboard-brand/step-1-800.webp" srcset="../../../../steps/dashboard-brand/step-1-800.webp 800w, ../../../../steps/dashboard-brand/step-1.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Open the Assets tab: the things you use again and again." width="1200" height="750"></div>
+<div class="stepper-caption"><span class="n" aria-hidden="true">1</span><p>Open the Assets tab: the things you use again and again.</p><div class="stepper-controls"><button type="button" data-act="back">Back</button><button type="button" data-act="play">Play</button><button type="button" data-act="next" class="primary">Next</button></div></div>
+<div class="stepper-dots" aria-hidden="true"></div>
+</div>
+<div id="sm-dashboard-brand-p2" role="tabpanel" aria-labelledby="sm-dashboard-brand-t2" hidden="">
+<video class="clip" controls="" playsinline="" preload="none" poster="../../../../steps/dashboard-brand/step-1.webp" width="1280" height="800" aria-label="Show me: Keep my logo, colours and fonts together">
+<source src="../../../../steps/dashboard-brand/demo.mp4" type="video/mp4">
+<track kind="captions" src="../../../../steps/dashboard-brand/demo.vtt" srclang="en" label="English" default="">
 </video>
-<section class="section-1 section-assets" data-level="H2">
+</div>
+</section>
+<section class="section-1 section-steps" data-level="H2">
+<h2 id="steps">Steps</h2>
+<ol class="steps"><li><p>Open the Assets tab: the things you use again and again.</p><figure class="shot"><img loading="lazy" src="../../../../steps/dashboard-brand/step-1-800.webp" srcset="../../../../steps/dashboard-brand/step-1-800.webp 800w, ../../../../steps/dashboard-brand/step-1.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Open the Assets tab: the things you use again and again." width="1200" height="750"></figure></li><li><p>Under Brands, press New.</p><figure class="shot"><img loading="lazy" src="../../../../steps/dashboard-brand/step-2-800.webp" srcset="../../../../steps/dashboard-brand/step-2-800.webp 800w, ../../../../steps/dashboard-brand/step-2.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Under Brands, press New." width="1200" height="750"></figure></li><li><p>Give it a name: your club’s, your business’s, yours.</p><figure class="shot"><img loading="lazy" src="../../../../steps/dashboard-brand/step-3-800.webp" srcset="../../../../steps/dashboard-brand/step-3-800.webp 800w, ../../../../steps/dashboard-brand/step-3.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="Give it a name: your club’s, your business’s, yours." width="1600" height="1000"></figure></li><li><p>Make brand opens the Brand editor: choose your logo, colours and fonts there. This time we cancel.</p><figure class="shot"><img loading="lazy" src="../../../../steps/dashboard-brand/step-4-800.webp" srcset="../../../../steps/dashboard-brand/step-4-800.webp 800w, ../../../../steps/dashboard-brand/step-4.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Make brand opens the Brand editor: choose your logo, colours and fonts there. This time we cancel." width="1200" height="750"></figure></li><li><p>Then press here.</p><figure class="shot"><img loading="lazy" src="../../../../steps/dashboard-brand/step-5-800.webp" srcset="../../../../steps/dashboard-brand/step-5-800.webp 800w, ../../../../steps/dashboard-brand/step-5.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Then press here." width="1200" height="750"></figure></li><li><p>Its card goes here, under Brands. Press it to change the brand later: everything that uses it changes too.</p><figure class="shot"><img loading="lazy" src="../../../../steps/dashboard-brand/step-6-800.webp" srcset="../../../../steps/dashboard-brand/step-6-800.webp 800w, ../../../../steps/dashboard-brand/step-6.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="Its card goes here, under Brands. Press it to change the brand later: everything that uses it changes too." width="1600" height="1000"></figure></li></ol>
+</section>
+<section class="section-2 section-assets" data-level="H2">
 <h2 id="assets">Assets</h2>
 <p>Things you use again and again: brands (your logo, colours and fonts), charts, diagrams, shapes, pictures, formulas, music and kinds of list for websites.</p>
+
 </section>
 </section>
 
         <p class="updated">Updated 2026-12-17</p>
-        <nav class="prev-next" aria-label="Previous and next">
+        <nav class="prev-next" aria-label="Previous and next" data-pagefind-ignore="">
             <span></span>
             
         </nav>
     </article>
-    <details class="on-this-page" open="" data-pagefind-ignore="">
+    <details class="doc-toc on-this-page" open="" data-pagefind-ignore="">
         <summary>On this page</summary>
         <ul>
+            <li><a href="#show-me">Show me</a></li>
+        
+            <li><a href="#steps">Steps</a></li>
+        
             <li><a href="#assets">Assets</a></li>
         </ul>
     </details>
 </div>
     </main>
 
-    <footer class="site-footer">
-        <span>© Jollify Software 2026</span>
-        <a href="https://jollify.app/" target="_blank">jollify.app</a>
-        <a href="https://jollify.app/app/#/" target="_blank">Open Jollify</a>
-        <a href="https://jollify.app/privacy/" target="_blank">Privacy</a>
-    </footer>
+    <footer class="site-footer"><div class="wrap">
+        <div class="cols">
+            <div><a class="brand" href="../../../../">Jollify</a><p style="margin-top:12px">Presentations, reports, websites and VR, made in your browser.</p></div>
+            <nav aria-labelledby="f-learn"><h2 id="f-learn">Learn</h2><ul><li><a href="../../../">How to…</a></li><li><a href="../../../../screens/">Tour of the screen</a></li><li><a href="../../../../writing/">Writing guide</a></li><li><a href="../../../../cheat-sheet/">Cheat sheets</a></li></ul></nav>
+            <nav aria-labelledby="f-product"><h2 id="f-product">Jollify</h2><ul><li><a href="https://jollify.app/" target="_blank">jollify.app</a></li><li><a href="https://jollify.app/app/#/" target="_blank">Open Jollify</a></li></ul></nav>
+            <nav aria-labelledby="f-company"><h2 id="f-company">Company</h2><ul><li><a href="https://jollify.app/#feedback" target="_blank">Contact us</a></li></ul></nav>
+            <nav aria-labelledby="f-legal"><h2 id="f-legal">Legal</h2><ul><li><a href="https://jollify.app/privacy/" target="_blank">Privacy</a></li></ul></nav>
+        </div>
+        <div class="bottom"><span>© 2026 Luke O'Brien. Jollify is in beta.</span><span class="made">Made with Jollify</span></div>
+    </div></footer>
 
 
 </body></html>
