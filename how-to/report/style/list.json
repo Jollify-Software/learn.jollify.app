@@ -1,0 +1,60 @@
+[
+  {
+    "id": "change-colours-fonts-or-sizes",
+    "name": "Learn Jollify: Change colours, fonts or sizes",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/report/style/change-colours-fonts-or-sizes",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: Change colours, fonts or sizes",
+      "description": "Click the thing on the Pages, then choose in the Style panel."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "Click the thing on the Pages, then choose in the Style panel.",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  },
+  {
+    "id": "index",
+    "name": "Learn Jollify: Style panel",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/report/style/index",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: Style panel",
+      "description": "How the thing you chose on the page looks. Style has its colours, fonts and sizes; Effects has see-through, shadows and turning. Advanced styles\u2026 at the bottom shows every style written out."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "How the thing you chose on the page looks. Style has its colours, fonts and sizes; Effects has see-through, shadows and turning. Advanced styles\u2026 at the bottom shows every style written out.",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  }
+]

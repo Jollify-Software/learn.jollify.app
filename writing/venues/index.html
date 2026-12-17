@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="How Jollify turns a floor plan into a 3D walk-through of a building.">
+    <title>Learn Jollify: Venues · Learn Jollify</title>
+    <link href="../../pagefind/pagefind-ui.css" rel="stylesheet">
+    <link href="../../styles.css" rel="stylesheet">
+    <script defer="" src="../../pagefind/pagefind-ui.js"></script>
+    <script defer="" src="../../site.js"></script>
+</head>
+
+<body>
+    <a class="skip" href="#main">Skip to the page</a>
+    <header class="site-header">
+        <a class="home" href="../../">Learn Jollify</a>
+        <nav aria-label="Sections">
+            <a href="../../how-to/">How to…</a>
+            <a href="../">Writing guide</a>
+        </nav>
+        <button class="search-open" type="button" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K /">Search <kbd>Ctrl K</kbd></button>
+    </header>
+    <dialog class="search" aria-label="Search">
+        <form method="dialog"><button class="search-close" type="submit">Close</button></form>
+        <div id="search-ui"></div>
+    </dialog>
+
+    <main id="main" data-pagefind-body="">
+<nav class="breadcrumbs" aria-label="Breadcrumbs"><ol><li><a href="../../">Learn</a></li><li><a href="../">Writing guide</a></li><li aria-current="page">Venues</li></ol></nav>
+<div class="doc-layout">
+    <article class="doc">
+        <h1>Venues</h1>
+        <p class="cheat-link" data-pagefind-ignore=""><a href="../../cheat-sheet/venues/">Cheat sheet, to print</a></p>
+        <section class="section-1 section-venues" data-level="H1">
+
+<p>A venue is a 3D walk-through of a real place, such as a museum, a school or a village hall.
+Visitors walk round it in their web browser, or in a VR headset. You don't write a venue in
+Markdown: you draw it as a floor plan, seen from above, and Jollify builds the rooms and walls up
+from the plan. In Jollify a venue is a <strong>Virtual layout</strong>.</p>
+<section class="section-1 section-drawing-the-plan" data-level="H2">
+<h2 id="drawing-the-plan">Drawing the plan</h2>
+<p>Choose <strong>Insert</strong> above the plan, pick what to draw, and draw. It stays chosen, so you can draw several,
+until you choose <strong>Select</strong> or press Escape. Every shape you draw becomes part of the building.
+<strong>Fit to view</strong> zooms so the whole plan shows.</p>
+<p><strong>Room</strong> draws a room with walls and a floor: drag from corner to corner. <strong>Any shape</strong> draws a room
+of any shape: click its corners, then the first one again. <strong>Built-in shapes</strong> has about 40 that come
+with Jollify, such as a heart, a star or an arrow: click one and it goes on the plan as a room of that
+shape. <strong>My shapes</strong> and <strong>Shape from a file</strong> make a room the shape of an SVG: one you drew or uploaded
+on the Assets tab, or a file. Drag it into place and use its corners to size it. <strong>Wall</strong> draws a wall: click along it, then double-click (or
+press Enter) to finish.</p>
+<p><strong>Door</strong> makes a door or window: drawn near a wall, or the side between two rooms, it snaps across
+it. <strong>Stairs</strong> makes a flight of stairs up to the next storey. <strong>Model</strong> places a 3D model (a <code>.glb</code>, or a <code>.gltf</code> with
+its other files beside it in the same folder, which the venue keeps inside the model) from your files, such as a statue or a display case. <strong>Ground</strong> lays grass or paving under the
+building.</p>
+<p>You get a building you can walk through, with rooms joined by the doors you drew.</p>
+<p>In a walk-through, the arrow keys or W, A, S and D walk, a drag looks round and Space jumps. On a touch screen, tap the floor to walk. The first few steps show a reminder at the bottom of the screen.</p>
+</section>
+<section class="section-2 section-storeys" data-level="H2">
+<h2 id="storeys">Storeys</h2>
+<p>The storeys are listed on the left, starting with the ground floor. <strong>+ Storey</strong> adds one above the
+top one, and <strong>+ Storey below</strong> adds one under the lowest, such as a basement or a crypt; click a
+storey to draw on it, and double-click it to rename it. Stairs join a storey to the one above, so
+stairs from a basement are drawn on the basement. Where they come up through the ground, the ground
+opens to let them through. <strong>Lift</strong> draws a lift through the storeys: visitors click it and choose a
+floor, and its <strong>Properties</strong> panel says which way the doors face and which storeys it stops at. Doors snap to 1 m wide across the wall they're drawn on,
+and a selected door's <strong>Width</strong> widens it. With nothing selected, <strong>This storey's height</strong> says how tall the storey you're on is: it's how far its stairs
+climb, and where the next floor sits.</p>
+<p>While you're on a storey below ground, the scene's Overview leaves out the ground and everything
+above it, so you can see what you're drawing. Walk shows the whole place, as a visitor sees it.</p>
+<p>You get a building with more than one storey, and stairs that take visitors between them.</p>
+</section>
+<section class="section-3 section-setting-up-each-shape" data-level="H2">
+<h2 id="setting-up-each-shape">Setting up each shape</h2>
+<p>Select a shape with <strong>Select</strong> and the <strong>Properties</strong> panel sets it up: every shape has a name (shown on its
+card or sign), a height and how far it is raised; a room can have a roof (flat, dome, cone or glass);
+stairs say which way they climb; a model says which file to show and how far it is turned.</p>
+<p>You get rooms with their names, at the heights you chose, and models turned the right way.</p>
+</section>
+<section class="section-4 section-how-big-the-plan-is" data-level="H2">
+<h2 id="how-big-the-plan-is">How big the plan is</h2>
+<p>A new layout is drawn in centimetres, with a grid every half metre. <strong>Settings…</strong> (in the logo menu) shows the grid in metres and
+how big the whole plan comes out. Tracing a plan from a drawing whose scale you don't know? Draw one thing you know the length
+of, such as a wall or a room, select it, and choose <strong>Set the scale from this…</strong> under Properties: type how long it really is, and
+the whole plan is scaled to match. The grid stays the same number of metres.</p>
+</section>
+<section class="section-5 section-brick-walls-tile-floors-and-painted-domes" data-level="H2">
+<h2 id="brick-walls-tile-floors-and-painted-domes">Brick walls, tile floors and painted domes</h2>
+<p>A room, a shop, a wall and the ground each have a <strong>How it looks</strong> part in the <strong>Properties</strong> panel: a row for the
+floor, the walls and, once it has one, the roof. A dome has two rows, because its inside and outside can differ.</p>
+<ul>
+<li><strong>Picture…</strong> chooses one of the pictures that come with Jollify, or <strong>From your files…</strong> for your own.</li>
+<li><strong>Size across</strong> and <strong>Size up</strong> say how big the picture is in real life, in metres. A picture that comes
+with Jollify fills them in for you (the red brick covers about 1 m, the floor tiles 4 m), so a brick is
+the same size on a short wall and a long one, in a square room or a round one. Make the numbers smaller
+for smaller bricks. Leave them empty to show the picture once, as you would for a painting inside a dome.
+A plan made before November 2026 may say how many times a picture repeats instead: give it a size and
+it shows the same size on every wall.</li>
+<li>The <strong>colour</strong> tints the picture, or stands alone when there isn't one.</li>
+<li><strong>Clear</strong> puts the surface back to plain.</li>
+</ul>
+<p><strong>Each side on its own</strong> gives one wall of a square-cornered room its own look, so an outer wall can be
+white plaster beside brick ones. A round room or an any-shape room has one look for all its walls.</p>
+<p>You get a scene that wears them straight away, and a package carries only the pictures you used. The pictures
+that come with Jollify are free to use (CC0); <code>textures/LICENCES.md</code> beside the app says where each came from.</p>
+</section>
+<section class="section-6 section-fire-and-sound" data-level="H2">
+<h2 id="fire-and-sound">Fire and sound</h2>
+<p>Select any shape with an area, and the <strong>Properties</strong> panel offers these below its look:</p>
+<ul>
+<li><strong>Fire or smoke:</strong> fire, smoke or sparks, rising from the middle of the shape.</li>
+<li><strong>Sound:</strong> a sound from your files that plays at the middle of the shape, louder as a visitor comes
+nearer. <strong>Full volume within</strong> says how far off it stays at full volume, and <strong>Plays</strong> can make it play
+once rather than round and round.</li>
+<li><strong>Above the floor</strong> lifts both of them: a flame on top of a 2 m column is 2.</li>
+</ul>
+<p>The scene beside the plan shows the fire but stays silent while you work. You hear the sound in <strong>Walk
+through</strong> and in the package, which carries the file. Browsers wait for a click or a key press before they
+play anything, so it starts when the visitor first does something.</p>
+</section>
+<section class="section-7 section-lights-for-dark-rooms" data-level="H2">
+<h2 id="lights-for-dark-rooms">Lights for dark rooms</h2>
+<p>The <strong>Light</strong> tool puts a light at a point on the plan. Select it to set its <strong>Colour</strong>, its <strong>Brightness</strong>, how far
+it <strong>Reaches</strong>, and its <strong>Height</strong> above the floor (2.2 m if you leave it empty). A light right beside a wall burns
+that wall out to white, so one nearer than half a metre is moved off it, and the <strong>Properties</strong> panel says so. A surface
+shows three lights at most, so give a big room fewer lights with a longer reach. A light's dot is small on the
+plan: its line under <strong>On this storey</strong> is the easy way to select it.</p>
+</section>
+<section class="section-8 section-columns-trees-rocks-water-and-the-sky" data-level="H2">
+<h2 id="columns-trees-rocks-water-and-the-sky">Columns, trees, rocks, water and the sky</h2>
+<p>Each of these has its own tool, and needs no file:</p>
+<ul>
+<li><strong>Column:</strong> drag out from its middle. Select it to set its <strong>Height</strong>, its <strong>Thickness</strong> and its look. You
+can't walk through one.</li>
+<li><strong>Trees:</strong> drag over the area they fill. <strong>How many</strong> says how many; they stand 2.5 m apart, so a small area
+has fewer, and the <strong>Properties</strong> panel says so. A different number under <strong>Arrangement</strong> places them differently.</li>
+<li><strong>Rocks:</strong> the same, with a <strong>Colour</strong>.</li>
+<li><strong>Water:</strong> drag out from its middle for a still round pool, with a <strong>Colour</strong>. It's a surface only, so a visitor
+can walk across it, and through trees and rocks too.</li>
+</ul>
+<p><strong>The sky</strong> belongs to the whole plan, so it shows in the <strong>Properties</strong> panel when nothing is selected. Give it a colour, or
+<strong>Picture…</strong> to wrap a picture from your files all the way round: a wide photograph, twice as wide as it is tall,
+fits best. The package carries the picture. <strong>Clear</strong> puts back the plain background.</p>
+</section>
+<section class="section-9 section-walk-round-it" data-level="H2">
+<h2 id="walk-round-it">Walk round it</h2>
+<p>The scene beside the plan has two ways to look: <strong>Overview</strong> shows the whole building from above
+(drag to look round), and <strong>Walk</strong> puts you inside it at eye height.</p>
+<p>You get a live 3D preview beside the plan, which changes as you draw.</p>
+<p>A visitor starts in the middle of the plan, looking north. To start them somewhere else, use the <strong>Start</strong> tool: click
+where they arrive, then Select it and set <strong>Looks</strong> to the way they face. A package's page takes its title from the name
+of your layout.</p>
+<p>Visitors walk with the arrow keys or W, A, S and D, and Space jumps. On a phone or tablet they push the stick at the bottom
+left or tap the floor to walk, drag to look round, and press the <strong>Jump</strong> button on the right.</p>
+</section>
+<section class="section-10 section-title-description-and-author-in-a-package" data-level="H2">
+<h2 id="title-description-and-author-in-a-package">Title, description and author in a package</h2>
+<p>The first time you choose <strong>Export</strong>, then <strong>Jollify package…</strong>, Jollify asks for the venue's details. On
+<strong>This item</strong>: its title, a description (Jollify shows it under the title when the package is opened), the
+author, a version and a language, and a thumbnail: a picture the plan uses, or one from disk. On <strong>Package</strong>:
+the same for the <code>.jollify</code> file as a whole. <strong>Details…</strong> in the logo menu changes them later. They're kept
+in the package only: the scene's own page still takes its title from the name of your layout.</p>
+<p>To put the venue in a package with other documents, open its <strong>⋯</strong> menu on Documents and choose <strong>Add to
+package…</strong> (see "Put several decks in one package" in the presentation guide: a package takes reports,
+websites and venues too). The package keeps its own copy; <strong>Play</strong> in the package editor shows it.</p>
+</section>
+<section class="section-11 section-slides-on-a-plan" data-level="H2">
+<h2 id="slides-on-a-plan">Slides on a plan</h2>
+<p>The only Markdown that goes with a plan is the script of a VR presentation (see the VR
+presentations guide), which puts slides on platforms you draw.</p>
+<pre><code class="markdown"># The Victorian gallery
+
+Toys and games from the 1800s, on the first floor.
+</code></pre>
+<p>You get, in a VR presentation, a platform whose card shows this heading and text.</p>
+</section>
+<section class="section-12 section-start-from-a-template" data-level="H2">
+<h2 id="start-from-a-template">Start from a template</h2>
+<p>New ▸ Virtual layout ▸ From a template offers <strong>Museum</strong> and <strong>Two storeys</strong>; Blank starts you with
+the ground and one room. Start from a template and walk round it to see what each tool makes.</p>
+</section>
+</section>
+
+        <p class="updated">Updated 2026-12-16</p>
+        <nav class="prev-next" aria-label="Previous and next">
+            <a class="prev" rel="prev" href="../vr/">← VR presentations</a>
+            
+        </nav>
+    </article>
+    <details class="on-this-page" open="" data-pagefind-ignore="">
+        <summary>On this page</summary>
+        <ul>
+            <li><a href="#drawing-the-plan">Drawing the plan</a></li>
+            <li><a href="#storeys">Storeys</a></li>
+            <li><a href="#setting-up-each-shape">Setting up each shape</a></li>
+            <li><a href="#how-big-the-plan-is">How big the plan is</a></li>
+            <li><a href="#brick-walls-tile-floors-and-painted-domes">Brick walls, tile floors and painted domes</a></li>
+            <li><a href="#fire-and-sound">Fire and sound</a></li>
+            <li><a href="#lights-for-dark-rooms">Lights for dark rooms</a></li>
+            <li><a href="#columns-trees-rocks-water-and-the-sky">Columns, trees, rocks, water and the sky</a></li>
+            <li><a href="#walk-round-it">Walk round it</a></li>
+            <li><a href="#title-description-and-author-in-a-package">Title, description and author in a package</a></li>
+            <li><a href="#slides-on-a-plan">Slides on a plan</a></li>
+            <li><a href="#start-from-a-template">Start from a template</a></li>
+        </ul>
+    </details>
+</div>
+    </main>
+
+    <footer class="site-footer">© Jollify Software 2026</footer>
+
+
+</body></html>

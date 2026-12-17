@@ -1,0 +1,97 @@
+/* learn.jollify.app (LEARN-PLAN §7): the Jollify look from _www (its cyan, navy, ivory and orange, Oswald
+   headings on Open Sans), light and dark by the system's setting. No web fonts are loaded: nothing
+   third-party at run time, so the font names fall back to the system's. */
+:root {
+    color-scheme: light dark;
+    --cyan: #0b7a7a;
+    --navy: #1d2a44;
+    --orange: #f4803b;
+    --bg: #fffff8;
+    --text: #1d2a44;
+    --muted: #55607a;
+    --link: #075c5c;
+    --panel: #eef6f5;
+    --code: #f1f3f2;
+    --rule: color-mix(in srgb, currentColor 18%, transparent);
+}
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #1d2a44;
+        --text: ivory;
+        --muted: #b9c2d4;
+        --link: #7fd6d0;
+        --panel: #253553;
+        --code: #16213a;
+    }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.6 "Open Sans", system-ui, Arial, sans-serif; background: var(--bg); color: var(--text); }
+h1, h2, h3 { font-family: Oswald, "Arial Narrow", system-ui, sans-serif; font-weight: 500; line-height: 1.25; }
+a { color: var(--link); }
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+.skip { position: absolute; left: -999px; top: 0; }
+.skip:focus { left: 8px; top: 8px; background: var(--bg); padding: 4px 8px; z-index: 10; }
+
+.site-header { display: flex; gap: 24px; align-items: center; flex-wrap: wrap; padding: 12px 24px; background: var(--cyan); color: ivory; }
+.site-header a { color: ivory; }
+.site-header .home { font-family: Oswald, system-ui, sans-serif; font-size: 1.3rem; text-decoration: none; }
+.site-header nav { display: flex; gap: 16px; flex-wrap: wrap; }
+.site-footer { padding: 16px 24px; color: var(--muted); font-size: 14px; text-align: center; border-top: 1px solid var(--rule); }
+
+main { max-width: 72rem; margin: 0 auto; padding: 16px 24px 48px; }
+.breadcrumbs ol { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 8px 0; font-size: 14px; }
+.breadcrumbs li + li::before { content: "›"; margin-right: 6px; color: var(--muted); }
+
+.doc-layout { display: grid; grid-template-columns: minmax(0, 1fr) 15rem; gap: 32px; align-items: start; }
+.doc { min-width: 0; max-width: 52rem; }
+.on-this-page { position: sticky; top: 16px; font-size: 14px; border-left: 3px solid var(--cyan); padding-left: 12px; }
+.on-this-page summary { font-family: Oswald, system-ui, sans-serif; margin: 0 0 6px; cursor: pointer; }
+.on-this-page ul { list-style: none; padding: 0; margin: 0; }
+.on-this-page li { margin: 4px 0; }
+@media (max-width: 52rem) {
+    .doc-layout { grid-template-columns: minmax(0, 1fr); }
+    .on-this-page { position: static; order: -1; }
+}
+
+h2 { margin-top: 2.2em; }
+pre { background: var(--code); padding: 12px 14px; border-radius: 6px; overflow-x: auto; }
+code { font-family: ui-monospace, Consolas, monospace; font-size: 0.92em; }
+table { border-collapse: collapse; display: block; overflow-x: auto; max-width: 100%; }
+td, th { border: 1px solid var(--rule); padding: 4px 8px; }
+img { max-width: 100%; height: auto; }
+img.screen { display: block; margin: .5rem 0 1rem; border: 1px solid var(--rule); border-radius: 8px; }
+@media (min-width: 60rem) { img.screen { float: right; width: 60%; margin: .25rem 0 1rem 1.5rem; } article.doc h2 { clear: both; } }
+video.clip { display: block; width: 100%; max-width: 48rem; height: auto; aspect-ratio: 16 / 10; margin: .5rem 0; border-radius: 8px; background: #000; }
+a.try { display: inline-block; margin: .25rem 0 .75rem; font-weight: 600; }
+a.try::after { content: " →"; }
+
+.updated { color: var(--muted); font-size: 14px; margin-top: 2rem; }
+.prev-next { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; border-top: 1px solid var(--rule); padding-top: 12px; }
+
+.tiles { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 16px; }
+.tile { display: block; height: 100%; padding: 16px; border-radius: 8px; background: var(--panel); border-top: 4px solid var(--orange); text-decoration: none; color: var(--text); }
+.tile strong { display: block; font-family: Oswald, system-ui, sans-serif; font-weight: 500; font-size: 1.25rem; color: var(--link); }
+.tile span { display: block; margin-top: 4px; }
+
+.search-open { margin-left: auto; font: inherit; color: ivory; background: transparent; border: 1px solid ivory; border-radius: 6px; padding: 4px 10px; cursor: pointer; }
+.search-open kbd { font: 12px ui-monospace, Consolas, monospace; opacity: .8; margin-left: 6px; }
+dialog.search { width: min(44rem, calc(100vw - 24px)); max-height: 80vh; border: 0; border-radius: 10px; padding: 16px; background: var(--bg); color: var(--text); }
+dialog.search::backdrop { background: rgb(0 0 0 / .5); }
+.search-close { float: right; font: inherit; }
+#search-ui { --pagefind-ui-primary: var(--link); --pagefind-ui-text: var(--text); --pagefind-ui-background: var(--bg); --pagefind-ui-border: var(--muted); --pagefind-ui-tag: var(--panel); clear: both; }
+
+/* Cheat sheets (QUESTIONS §103 Q1): a guide page's examples under its headings, in columns; a page or two printed. */
+.cheat-link { margin: -.5rem 0 1.5rem; font-size: .9em; }
+.cheat-sheet { max-width: none; }
+.cheat-sheet .sheet { columns: 2 22rem; column-gap: 2rem; }
+.cheat-sheet .sheet h2 { font-size: 1rem; margin: .9rem 0 .3rem; break-after: avoid; }
+.cheat-sheet .sheet pre { font-size: .8rem; margin: 0 0 .5rem; padding: .4rem .6rem; break-inside: avoid; white-space: pre-wrap; }
+@media print {
+    .site-header, .site-footer, dialog.search, .breadcrumbs, .on-this-page, .prev-next, .cheat-link, .skip, a.try { display: none !important; }
+    body { font-size: 11pt; background: #fff; color: #000; }
+    .cheat-sheet h1 { font-size: 15pt; margin: 0 0 4pt; }
+    .cheat-sheet .sheet { columns: 3; column-gap: 5mm; }
+    .cheat-sheet .sheet h2 { font-size: 9pt; margin: 5pt 0 2pt; }
+    .cheat-sheet .sheet pre { font-size: 7pt; line-height: 1.2; padding: 2pt 3pt; margin: 0 0 3pt; background: #f3f3f3; color: #000; }
+    @page { margin: 10mm; }
+}

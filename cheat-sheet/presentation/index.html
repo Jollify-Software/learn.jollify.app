@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Every example from the Writing guide's Presentations page, to print.">
+    <title>Learn Jollify: Cheat sheet: Presentations · Learn Jollify</title>
+    <link href="../../pagefind/pagefind-ui.css" rel="stylesheet">
+    <link href="../../styles.css" rel="stylesheet">
+    <script defer="" src="../../pagefind/pagefind-ui.js"></script>
+    <script defer="" src="../../site.js"></script>
+</head>
+
+<body>
+    <a class="skip" href="#main">Skip to the page</a>
+    <header class="site-header">
+        <a class="home" href="../../">Learn Jollify</a>
+        <nav aria-label="Sections">
+            <a href="../../how-to/">How to…</a>
+            <a href="../../writing/">Writing guide</a>
+        </nav>
+        <button class="search-open" type="button" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K /">Search <kbd>Ctrl K</kbd></button>
+    </header>
+    <dialog class="search" aria-label="Search">
+        <form method="dialog"><button class="search-close" type="submit">Close</button></form>
+        <div id="search-ui"></div>
+    </dialog>
+
+    <main id="main" data-pagefind-body="">
+<nav class="breadcrumbs" aria-label="Breadcrumbs"><ol><li><a href="../../">Learn</a></li><li><a href="../">Cheat sheets</a></li><li aria-current="page">Cheat sheet: Presentations</li></ol></nav>
+<!-- A cheat sheet (QUESTIONS §103 Q1): one per Writing guide page, made by the build from the page's own examples under
+     its own headings, in two columns; printed, only the sheet shows. -->
+<article class="doc cheat-sheet">
+    <h1>Cheat sheet: Presentations</h1>
+    <div class="sheet">
+        <section class="section-1 section-cheat-sheet-presentations" data-level="H1">
+
+<section class="section-1 section-slides-and-sections" data-level="H2">
+<h2 id="slides-and-sections">Slides and sections</h2>
+<pre><code class="markdown"># Results
+
+## Ahead on visitors
+
+## Behind on volunteers
+</code></pre>
+</section>
+<section class="section-2 section-a-slide-without-a-heading" data-level="H2">
+<h2 id="a-slide-without-a-heading">A slide without a heading</h2>
+<pre><code class="markdown">## Our team
+
+Five of us, all volunteers.
+
+---
+
+A quiet slide with only this sentence on it.
+</code></pre>
+</section>
+<section class="section-3 section-the-cover" data-level="H2">
+<h2 id="the-cover">The cover</h2>
+<pre><code class="markdown"># Summer fair 2026 {.cover}
+
+## A day out for the whole village
+</code></pre>
+</section>
+<section class="section-4 section-a-zoom-slide" data-level="H2">
+<h2 id="a-zoom-slide">A zoom slide</h2>
+<pre><code class="markdown">## Where we're going
+
+::: zoom
+:::
+
+# Sales
+
+## Up 12% on last year
+
+# Product
+
+## Three launches
+</code></pre>
+</section>
+<section class="section-5 section-columns" data-level="H2">
+<h2 id="columns">Columns</h2>
+<pre><code class="markdown">## Before and after
+
+:::: columns
+::: column
+Paper forms, posted twice a year.
+:::
+::: column
+One online form, open all year.
+:::
+::::
+</code></pre>
+</section>
+<section class="section-6 section-big-numbers" data-level="H2">
+<h2 id="big-numbers">Big numbers</h2>
+<pre><code class="markdown">## The year in three numbers
+
+::: numbers
+- **£1.2m** Raised this year
+- **312** Customers, 41 of them new
+- **97%** Would recommend us
+:::
+</code></pre>
+</section>
+<section class="section-7 section-feature-cards" data-level="H2">
+<h2 id="feature-cards">Feature cards</h2>
+<pre><code class="markdown">## Three things it does
+
+:::::: columns
+:::: column
+::: shape circle {fill=#6366f1 size=30%}
+1
+:::
+### Works offline
+Everything you need on the train.
+::::
+:::: column
+::: shape circle {fill=#10b981 size=30%}
+2
+:::
+### Scans receipts
+Point the camera and the claim fills itself in.
+::::
+::::::
+</code></pre>
+</section>
+<section class="section-8 section-tables-at-slide-size" data-level="H2">
+<h2 id="tables-at-slide-size">Tables at slide size</h2>
+<pre><code class="markdown">## Where we are
+
+{.rag}
+| Project | Owner | Status |
+|---|---|---|
+| Website | Sam | Green |
+| Hiring | Priya | Amber: two roles open |
+| Launch | Jo | Red |
+</code></pre>
+</section>
+<section class="section-9 section-a-pull-quote" data-level="H2">
+<h2 id="a-pull-quote">A pull quote</h2>
+<pre><code class="markdown">## What a customer said
+
+&gt; It took us an afternoon to move the whole team over.
+&gt;
+&gt; — Dana Reyes, Head of Operations
+</code></pre>
+</section>
+<section class="section-10 section-fragments-and-builds" data-level="H2">
+<h2 id="fragments-and-builds">Fragments and builds</h2>
+<pre><code class="markdown">## Three steps
+
+::: fragments
+- We listen {in=fadeInUp}
+- We plan {in=fadeInUp}
+- We build {in=fadeInUp}
+:::
+</code></pre>
+</section>
+<section class="section-11 section-a-word-or-picture-that-arrives" data-level="H2">
+<h2 id="a-word-or-picture-that-arrives">A word or picture that arrives</h2>
+<pre><code class="markdown">## The answer is {in=fadeInDown}
+
+Forty-two. {in=zoomIn}
+</code></pre>
+</section>
+<section class="section-12 section-click-to-play" data-level="H2">
+<h2 id="click-to-play">Click to play</h2>
+<pre><code class="markdown">## Click the logo
+
+![Our logo](https://jollify.app/images/logo-100.png){#logo}
+
+Founded in 1998 by two engineers. {in=fadeInUp when=#logo}
+
+Click the logo to find out. {out=fadeOut when=#logo}
+</code></pre>
+</section>
+<section class="section-13 section-3d-models" data-level="H2">
+<h2 id="3d-models">3D models</h2>
+<pre><code class="markdown">![A wooden box with a hinged lid](models/box.glb)
+</code></pre>
+<pre><code class="markdown">![A wooden box with a hinged lid](models/box.glb){steps="Open, Close"}
+![A wooden box with a hinged lid](models/box.glb){#box play="Open, Close" when=#box}
+</code></pre>
+</section>
+<section class="section-14 section-a-model-behind-the-slide" data-level="H2">
+<h2 id="a-model-behind-the-slide">A model behind the slide</h2>
+<pre><code class="markdown">## Made to last
+
+![bg](models/box.glb)
+
+Every box is cut from one oak board.
+</code></pre>
+</section>
+<section class="section-15 section-charts" data-level="H2">
+<h2 id="charts">Charts</h2>
+<pre><code class="markdown">## Visitors
+
+::: chart bar {title="Garden visitors" y-label="Thousands"}
+| Year | Online | In person |
+|------|-------:|----------:|
+| 2024 | 12     | 30        |
+| 2025 | 18     | 26        |
+:::
+</code></pre>
+</section>
+<section class="section-16 section-diagrams" data-level="H2">
+<h2 id="diagrams">Diagrams</h2>
+<pre><code class="markdown">## How joining works
+
+::: diagram {title="Joining"}
+{ "type": "process", "nodes": [ { "id": "a", "text": "Fill in the form" }, { "id": "b", "text": "Meet the team" }, { "id": "c", "text": "First shift" } ] }
+:::
+</code></pre>
+</section>
+<section class="section-17 section-formulas-and-music-on-a-slide" data-level="H2">
+<h2 id="formulas-and-music-on-a-slide">Formulas and music on a slide</h2>
+<pre><code class="markdown">## The area of a circle
+
+$$
+A = \pi r^2
+$$
+</code></pre>
+</section>
+<section class="section-18 section-shapes-and-icons" data-level="H2">
+<h2 id="shapes-and-icons">Shapes and icons</h2>
+<pre><code class="markdown">## Our promise
+
+::: shape circle {fill=#f6c3cb size=46mm}
+Free to all, every weekend.
+:::
+</code></pre>
+</section>
+<section class="section-19 section-pictures-and-backgrounds" data-level="H2">
+<h2 id="pictures-and-backgrounds">Pictures and backgrounds</h2>
+<pre><code class="markdown">## Spring
+
+![bg](#2e7d32)
+
+The garden opens on the first of April.
+</code></pre>
+</section>
+<section class="section-20 section-picture-galleries" data-level="H2">
+<h2 id="picture-galleries">Picture galleries</h2>
+<pre><code class="markdown">## Made with Jollify
+
+::: gallery
+![A presentation](https://jollify.app/images/demo-deck.png)
+![A website](https://jollify.app/images/demo-site.png)
+![The editor](https://jollify.app/images/editor.png)
+:::
+</code></pre>
+</section>
+<section class="section-21 section-youtube-and-vimeo" data-level="H2">
+<h2 id="youtube-and-vimeo">YouTube and Vimeo</h2>
+<pre><code class="markdown">## Our film
+
+![video: The harbour walk](https://youtu.be/dQw4w9WgXcQ)
+</code></pre>
+</section>
+<section class="section-22 section-a-video-behind-the-slide" data-level="H2">
+<h2 id="a-video-behind-the-slide">A video behind the slide</h2>
+<pre><code class="markdown">## Welcome
+
+![bg](https://vimeo.com/1084537)
+</code></pre>
+</section>
+<section class="section-23 section-one-background-for-several-slides" data-level="H2">
+<h2 id="one-background-for-several-slides">One background for several slides</h2>
+<pre><code class="markdown">## Night sky {.background}
+
+![bg](#1e3a8a)
+
+## Arrivals
+
+The first coach gets in at six.
+
+## Departures
+
+The last one leaves at ten.
+</code></pre>
+</section>
+<section class="section-24 section-shapes-that-fill-as-you-go" data-level="H2">
+<h2 id="shapes-that-fill-as-you-go">Shapes that fill as you go</h2>
+<pre><code class="markdown">## Countdown {.background}
+
+::: progress-shape battery
+:::
+
+## Doors open
+
+## Speeches
+
+## Dancing
+</code></pre>
+</section>
+<section class="section-25 section-quizzes" data-level="H2">
+<h2 id="quizzes">Quizzes</h2>
+<pre><code class="markdown">## Planets
+
+::: quiz
+Which planet is the largest?
+- [ ] Mars
+- [x] Jupiter
+- [ ] Venus
+&gt; Jupiter is bigger than all the other planets put together.
+:::
+</code></pre>
+</section>
+<section class="section-26 section-particles" data-level="H2">
+<h2 id="particles">Particles</h2>
+<pre><code class="markdown">## Winter
+
+::: particles snow
+:::
+</code></pre>
+</section>
+<section class="section-27 section-make-a-video" data-level="H2">
+<h2 id="make-a-video">Make a video</h2>
+<pre><code class="markdown">## Our results {data-duration=20}
+</code></pre>
+</section>
+<section class="section-28 section-speaker-notes" data-level="H2">
+<h2 id="speaker-notes">Speaker notes</h2>
+<pre><code class="markdown">## Our results
+
+::: notes
+Thank everyone for coming. Mention the new volunteers.
+:::
+</code></pre>
+<pre><code class="markdown">## Thank you
+
+&lt;!-- notes: Remind everyone about the raffle. --&gt;
+</code></pre>
+</section>
+<section class="section-29 section-slide-transitions" data-level="H2">
+<h2 id="slide-transitions">Slide transitions</h2>
+<pre><code class="markdown">## Next year {data-transition="fade"}
+</code></pre>
+<pre><code class="markdown">---
+title: Parents' evening
+transition: fade
+---
+
+# Parents' evening {.cover}
+
+## Welcome
+</code></pre>
+</section>
+<section class="section-30 section-hide-a-slide" data-level="H2">
+<h2 id="hide-a-slide">Hide a slide</h2>
+<pre><code class="markdown">## Spare slide {.hidden}
+
+Only if there is time.
+</code></pre>
+</section>
+<section class="section-31 section-themes" data-level="H2">
+<h2 id="themes">Themes</h2>
+<pre><code class="markdown">---
+title: Summer fair
+theme: dusk
+---
+
+# Summer fair {.cover}
+</code></pre>
+<pre><code class="markdown">---
+title: Summer fair
+theme: dusk
+accent: "#e07a5f"
+---
+
+# Summer fair {.cover}
+</code></pre>
+</section>
+<section class="section-32 section-slide-size" data-level="H2">
+<h2 id="slide-size">Slide size</h2>
+<pre><code class="markdown">---
+title: Staff meeting
+aspect: 4:3
+---
+
+# Staff meeting {.cover}
+</code></pre>
+</section>
+<section class="section-33 section-page-numbers-and-progress" data-level="H2">
+<h2 id="page-numbers-and-progress">Page numbers and progress</h2>
+<pre><code class="markdown">---
+title: Staff meeting
+paginate: bottom
+---
+
+# Staff meeting {.cover}
+
+## Agenda
+</code></pre>
+</section>
+<section class="section-34 section-title-description-and-author" data-level="H2">
+<h2 id="title-description-and-author">Title, description and author</h2>
+<pre><code class="markdown">---
+title: Summer fair
+description: A day out for the whole village
+author: Parish council
+---
+
+# Summer fair {.cover}
+</code></pre>
+</section>
+</section>
+
+    </div>
+    <p class="updated">Updated 2026-12-17</p>
+</article>
+    </main>
+
+    <footer class="site-footer">© Jollify Software 2026</footer>
+
+
+</body></html>

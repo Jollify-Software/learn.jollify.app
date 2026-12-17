@@ -1,0 +1,60 @@
+[
+  {
+    "id": "index",
+    "name": "Learn Jollify: Writer",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/website/writer/index",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: Writer",
+      "description": "The page as words you type. Each heading under the title is a panel on the page."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "The page as words you type. Each heading under the title is a panel on the page.",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  },
+  {
+    "id": "type-a-page-instead",
+    "name": "Learn Jollify: Type a page instead",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/website/writer/type-a-page-instead",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: Type a page instead",
+      "description": "Press Write (or Split)."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "Press Write (or Split).",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  }
+]

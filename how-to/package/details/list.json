@@ -1,0 +1,60 @@
+[
+  {
+    "id": "change-an-items-title-or-picture",
+    "name": "Learn Jollify: Change an item\u2019s title or picture",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/package/details/change-an-items-title-or-picture",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: Change an item\u2019s title or picture",
+      "description": "Select it, and change them under Details."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "Select it, and change them under Details.",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  },
+  {
+    "id": "index",
+    "name": "Learn Jollify: Details",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/package/details/index",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: Details",
+      "description": "The chosen item\u2019s title and picture, or the package\u2019s own when nothing is chosen."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "The chosen item\u2019s title and picture, or the package\u2019s own when nothing is chosen.",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  }
+]

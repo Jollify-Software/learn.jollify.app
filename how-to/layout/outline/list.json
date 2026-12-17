@@ -1,0 +1,60 @@
+[
+  {
+    "id": "add-another-storey",
+    "name": "Learn Jollify: Add another storey",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/layout/outline/add-another-storey",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: Add another storey",
+      "description": "Press \u002B Storey in the Outline (or \u002B Storey below, for under the ground)."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "Press \u002B Storey in the Outline (or \u002B Storey below, for under the ground).",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  },
+  {
+    "id": "index",
+    "name": "Learn Jollify: Outline",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/layout/outline/index",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: Outline",
+      "description": "The storeys and the rooms on each. \u002B Storey adds a floor above; \u002B Storey below adds one under the ground."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "The storeys and the rooms on each. \u002B Storey adds a floor above; \u002B Storey below adds one under the ground.",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  }
+]

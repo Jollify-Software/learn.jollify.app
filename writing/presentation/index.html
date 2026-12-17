@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="How to write a presentation in Jollify, from the first slide to quizzes and charts.">
+    <title>Learn Jollify: Presentations · Learn Jollify</title>
+    <link href="../../pagefind/pagefind-ui.css" rel="stylesheet">
+    <link href="../../styles.css" rel="stylesheet">
+    <script defer="" src="../../pagefind/pagefind-ui.js"></script>
+    <script defer="" src="../../site.js"></script>
+</head>
+
+<body>
+    <a class="skip" href="#main">Skip to the page</a>
+    <header class="site-header">
+        <a class="home" href="../../">Learn Jollify</a>
+        <nav aria-label="Sections">
+            <a href="../../how-to/">How to…</a>
+            <a href="../">Writing guide</a>
+        </nav>
+        <button class="search-open" type="button" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K /">Search <kbd>Ctrl K</kbd></button>
+    </header>
+    <dialog class="search" aria-label="Search">
+        <form method="dialog"><button class="search-close" type="submit">Close</button></form>
+        <div id="search-ui"></div>
+    </dialog>
+
+    <main id="main" data-pagefind-body="">
+<nav class="breadcrumbs" aria-label="Breadcrumbs"><ol><li><a href="../../">Learn</a></li><li><a href="../">Writing guide</a></li><li aria-current="page">Presentations</li></ol></nav>
+<div class="doc-layout">
+    <article class="doc">
+        <h1>Presentations</h1>
+        <p class="cheat-link" data-pagefind-ignore=""><a href="../../cheat-sheet/presentation/">Cheat sheet, to print</a></p>
+        <section class="section-1 section-presentations" data-level="H1">
+
+<p>A presentation is one Markdown file: each slide starts with a heading, or after three dashes. Everything in
+<a href="../basics/">the basics</a> works here too. Each example below is real: in Jollify, Insert puts it in your deck at
+the cursor, and the preview beside it is drawn in your deck's theme.</p>
+<section class="section-1 section-slides-and-sections" data-level="H2">
+<h2 id="slides-and-sections">Slides and sections</h2>
+<p>A heading starts a new slide when it is the slides' own size. With both <code>#</code> and <code>##</code> headings, a <code>#</code>
+heading with no words of its own is a section, and the <code>##</code> slides under it show its name small above
+their own title. If a <code>#</code> heading has words under it, the <code>#</code> headings are the slides, and a <code>##</code> stays on
+the slide it is under: put three dashes before it (below) to start a new slide there.</p>
+<pre><code class="markdown"># Results
+
+## Ahead on visitors
+
+## Behind on volunteers
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#slides-and-sections-slides-and-sections" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get two slides, each with "Results" as a small label over its title.</p>
+</section>
+<section class="section-2 section-a-slide-without-a-heading" data-level="H2">
+<h2 id="a-slide-without-a-heading">A slide without a heading</h2>
+<p>Three dashes on a line of their own start a new slide where you don't want a heading.</p>
+<pre><code class="markdown">## Our team
+
+Five of us, all volunteers.
+
+---
+
+A quiet slide with only this sentence on it.
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#a-slide-without-a-heading-a-slide-without-a-heading" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get two slides; the second has no heading.</p>
+</section>
+<section class="section-3 section-the-cover" data-level="H2">
+<h2 id="the-cover">The cover</h2>
+<p>Put <code>{.cover}</code> after the first heading to draw that slide as the title page.</p>
+<pre><code class="markdown"># Summer fair 2026 {.cover}
+
+## A day out for the whole village
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#the-cover-the-cover" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get a cover slide, with the second line as its subtitle.</p>
+</section>
+<section class="section-4 section-a-zoom-slide" data-level="H2">
+<h2 id="a-zoom-slide">A zoom slide</h2>
+<p><strong>Insert &gt; Zoom slide</strong> adds a slide of pictures, one for each section of your deck (see Slides and sections). When
+you present, click a picture and the slide zooms into that section; at its last slide the deck zooms back out, and
+that section is ticked. So the room can choose the order. If you only press Next, it goes through every section in
+turn, coming back to the zoom slide between them, then on to the slides after them.</p>
+<pre><code class="markdown">## Where we're going
+
+::: zoom
+:::
+
+# Sales
+
+## Up 12% on last year
+
+# Product
+
+## Three launches
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#a-zoom-slide-a-zoom-slide" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get a slide with two pictures, Sales and Product. To show only some sections, or another order, list them:
+<code>- Product</code> and <code>- Sales</code> on the lines between <code>::: zoom</code> and <code>:::</code>.</p>
+</section>
+<section class="section-5 section-while-you-present" data-level="H2">
+<h2 id="while-you-present">While you present</h2>
+<p>These keys work while a presentation is on the screen. The <strong>⋯</strong> button in the corner has the same things, for a
+touch screen.</p>
+<ul>
+<li><strong>→</strong>, <strong>Space</strong> or <strong>Page Down</strong> goes on; <strong>←</strong> or <strong>Page Up</strong> goes back. A presentation clicker sends these.</li>
+<li><strong>O</strong> shows every slide at once: click one, or pick it with the arrows and press <strong>Enter</strong>, to go there. <strong>Esc</strong>
+or <strong>O</strong> puts them away.</li>
+<li><strong>L</strong> turns the laser pointer on and off: a red dot follows the mouse.</li>
+<li><strong>D</strong> turns the pen on and off: drag to draw on the slide. <strong>E</strong> rubs out this slide's drawing. Each slide keeps
+its drawing until the presentation is closed; nothing is saved into it. <strong>Esc</strong> stops the pen or the laser.</li>
+<li><strong>C</strong> turns live subtitles on and off: what you say appears as text along the bottom of the slides, for people
+who are hard of hearing or at the back of a noisy room. They work in Chrome, on your computer alone: nothing you
+say leaves it. They need a one-time download of about 240 MB first, so get it before your talk: <strong>Present ▾ ›
+Live subtitles…</strong> (or <strong>Preferences…</strong>).</li>
+<li><strong>B</strong> or <strong>.</strong> blacks out the screen; any key brings it back.</li>
+<li><strong>S</strong> opens the presenter view (your notes, the next slide and a timer) on a phone or tablet; on a computer it
+opens the <strong>⋯</strong> menu, where <strong>Open console window</strong> puts the presenter view in a window of its own. On a phone
+used as a remote, the presenter view's <strong>Laser</strong> button lets you drag a finger on the slide to move the dot on
+the big screen.</li>
+<li><strong>Read as one page</strong>, in the <strong>⋯</strong> menu, shows the whole presentation as one long page, to read on a phone.</li>
+</ul>
+</section>
+<section class="section-6 section-columns" data-level="H2">
+<h2 id="columns">Columns</h2>
+<p>Put things side by side with a <code>columns</code> block holding one <code>column</code> block for each.</p>
+<pre><code class="markdown">## Before and after
+
+:::: columns
+::: column
+Paper forms, posted twice a year.
+:::
+::: column
+One online form, open all year.
+:::
+::::
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#columns-columns" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get two columns side by side on the slide.</p>
+</section>
+<section class="section-7 section-big-numbers" data-level="H2">
+<h2 id="big-numbers">Big numbers</h2>
+<p>To make a few numbers the point of a slide, put a list in a <code>numbers</code> block and start each item
+with the number in <strong>bold</strong>. Two to four read best.</p>
+<pre><code class="markdown">## The year in three numbers
+
+::: numbers
+- **£1.2m** Raised this year
+- **312** Customers, 41 of them new
+- **97%** Would recommend us
+:::
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#big-numbers-big-numbers" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get the numbers side by side across the slide, each large in the theme's accent colour, with
+its caption small underneath.</p>
+</section>
+<section class="section-8 section-feature-cards" data-level="H2">
+<h2 id="feature-cards">Feature cards</h2>
+<p>To put a block inside another, such as a shape inside a column, give each outer block more colons
+than the one inside it. Insert ▸ Feature cards writes this for you.</p>
+<pre><code class="markdown">## Three things it does
+
+:::::: columns
+:::: column
+::: shape circle {fill=#6366f1 size=30%}
+1
+:::
+### Works offline
+Everything you need on the train.
+::::
+:::: column
+::: shape circle {fill=#10b981 size=30%}
+2
+:::
+### Scans receipts
+Point the camera and the claim fills itself in.
+::::
+::::::
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#feature-cards-feature-cards" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get two cards side by side, each with a numbered circle over its heading and sentence.</p>
+</section>
+<section class="section-9 section-tables-at-slide-size" data-level="H2">
+<h2 id="tables-at-slide-size">Tables at slide size</h2>
+<p>A table that is alone on its slide (only a heading with it) fills the slide's width in large type.
+To make any table large, put <code>{.large}</code> on the line just before it. To colour a status column, put
+<code>{.rag}</code> there instead: each cell that starts with Red, Amber or Green gets that colour.</p>
+<pre><code class="markdown">## Where we are
+
+{.rag}
+| Project | Owner | Status |
+|---|---|---|
+| Website | Sam | Green |
+| Hiring | Priya | Amber: two roles open |
+| Launch | Jo | Red |
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#tables-at-slide-size-tables-at-slide-size" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get the table across the slide, with a coloured dot and coloured words in each status cell.</p>
+</section>
+<section class="section-10 section-a-pull-quote" data-level="H2">
+<h2 id="a-pull-quote">A pull quote</h2>
+<p>A quote that is alone on its slide shows large, with a big opening mark. Put who said it in its
+own last paragraph, and it shows small underneath.</p>
+<pre><code class="markdown">## What a customer said
+
+&gt; It took us an afternoon to move the whole team over.
+&gt;
+&gt; — Dana Reyes, Head of Operations
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#a-pull-quote-a-pull-quote" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get the quote across the slide in large type, with the name small under it.</p>
+</section>
+<section class="section-11 section-fragments-and-builds" data-level="H2">
+<h2 id="fragments-and-builds">Fragments and builds</h2>
+<p>Points that appear one at a time, a press at a time: put the list in a <code>fragments</code> block. <code>in=</code>
+says how each one arrives.</p>
+<pre><code class="markdown">## Three steps
+
+::: fragments
+- We listen {in=fadeInUp}
+- We plan {in=fadeInUp}
+- We build {in=fadeInUp}
+:::
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#fragments-and-builds-fragments-and-builds" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get the heading first; each press brings in the next point, rising into place.</p>
+</section>
+<section class="section-12 section-a-word-or-picture-that-arrives" data-level="H2">
+<h2 id="a-word-or-picture-that-arrives">A word or picture that arrives</h2>
+<p><code>in=</code> works on any line: a heading, a paragraph or a picture arrives on a press of its own.</p>
+<pre><code class="markdown">## The answer is {in=fadeInDown}
+
+Forty-two. {in=zoomIn}
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#a-word-or-picture-that-arrives-a-word-or-picture-that-arrives" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get a slide that starts empty; the heading drops in, then the answer zooms in.</p>
+</section>
+<section class="section-13 section-click-to-play" data-level="H2">
+<h2 id="click-to-play">Click to play</h2>
+<p>A click on one thing can show, hide or play another, as PowerPoint's triggers do. Give the thing to
+click a name with <code>{#…}</code>, and put <code>when=</code> with that name on what it starts. Those wait for the click,
+not a press, and each click plays them again.</p>
+<pre><code class="markdown">## Click the logo
+
+![Our logo](https://jollify.app/images/logo-100.png){#logo}
+
+Founded in 1998 by two engineers. {in=fadeInUp when=#logo}
+
+Click the logo to find out. {out=fadeOut when=#logo}
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#click-to-play-click-to-play" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get the logo and the line under it; a click on the logo brings in the story and takes the hint
+away. A sound can wait for the click too: <code>![](chime.mp3){when=#logo}</code> has no player on the slide,
+and the click plays it. In the Designer, select the logo and use the Animate tab's <strong>When clicked</strong>
+(Play a sound…, Show, Hide, Animate): it writes the names for you. Choose what it acts on from
+the list, or with <strong>Pick on the slide…</strong> and a click on it in the preview. <strong>Try it</strong> plays what the
+click does, there in the preview. <strong>Animate</strong> plays an animation
+you recorded on the slide; on the animated thing, the Animate tab's <em>Plays</em> menu also offers
+"on a click of #logo".</p>
+</section>
+<section class="section-14 section-3d-models" data-level="H2">
+<h2 id="3d-models">3D models</h2>
+<p>Put a <code>.glb</code> or <code>.gltf</code> file on a slide with <strong>Insert › Media…</strong>, or write it as you would
+a picture:</p>
+<pre><code class="markdown">![A wooden box with a hinged lid](models/box.glb)
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#3d-models-3d-models" class="try" target="_blank">Try it in Jollify</a></p>
+<p>When you present, people can drag to turn it and pinch or Ctrl+wheel to zoom, and that doesn't move
+the slide on. In the Designer a click selects it instead, so you can size and place it with the Style
+tab. The words in the square brackets are read by screen readers and shown when a browser can't draw
+3D, so describe the model.</p>
+<p>A <code>.glb</code> keeps everything in one file. A <code>.gltf</code> often reads other files beside it, such as a <code>.bin</code> or its
+textures: put those in your files too, in the same folder, and the deck keeps them inside the model, in the
+preview and in what you export. Compressed models (Draco or meshopt) work too, and an exported deck carries
+what it needs to open them.</p>
+<p>Printing and PDFs show a still picture of it. Choose your own with <code>{poster=box.png}</code>. Other options:
+<code>{auto-rotate=20}</code> turns it slowly until someone touches it, and <code>{background=#f4f1ea}</code> gives it a
+colour behind it. A model can also be the slide's background: see <em>A model behind the slide</em> below.</p>
+<p>A model file can carry its own animations, such as a lid that opens. Click the model, then open the
+<strong>Animate</strong> tab: <strong>The model's animations</strong> lists the ones in the file. <strong>Try it</strong> plays one, and the list beside it
+says when it plays in the presentation: <strong>On a press</strong> or <strong>When it's clicked</strong>.</p>
+<p>In Markdown, <code>steps</code> plays them one for each press of Next, and going back undoes the last one before it goes back
+a slide. <code>play</code> with <code>when</code> plays them on a click, the next one each time. The names are the ones in the file, spelled
+the same way:</p>
+<pre><code class="markdown">![A wooden box with a hinged lid](models/box.glb){steps="Open, Close"}
+![A wooden box with a hinged lid](models/box.glb){#box play="Open, Close" when=#box}
+</code></pre>
+</section>
+<section class="section-15 section-a-model-behind-the-slide" data-level="H2">
+<h2 id="a-model-behind-the-slide">A model behind the slide</h2>
+<p><code>![bg]</code> with a <code>.glb</code> or <code>.gltf</code> file puts the model behind the whole slide, turning slowly behind the words.
+In <strong>Insert › Media…</strong>, choose the model and tick <strong>Use as the slide's background</strong>.</p>
+<pre><code class="markdown">## Made to last
+
+![bg](models/box.glb)
+
+Every box is cut from one oak board.
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#a-model-behind-the-slide-a-model-behind-the-slide" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get the model filling the slide behind the heading and the words, turning by itself. A click on a word
+still reaches the word, and a swipe still changes slide. Words you can add after <code>bg</code>, as for a picture:</p>
+<ul>
+<li><code>still</code>: the model doesn't turn by itself (<strong>Turning</strong> off in Insert › Media).</li>
+<li><code>interactive</code>: people can drag to turn it when you present (<strong>People can turn it</strong>).</li>
+<li><code>dim</code>: darkened, so light words on it read.</li>
+<li><code>hold</code>: it stays for the next slides, and keeps the way it was turned.</li>
+<li><code>left</code> / <code>right</code>: it fills only that half of the slide.</li>
+</ul>
+<p>Printing and PDFs show a still picture of it behind the words.</p>
+</section>
+<section class="section-16 section-charts" data-level="H2">
+<h2 id="charts">Charts</h2>
+<p>A chart is a table in a <code>chart</code> block. The first column is along the bottom; each other column is a
+set of bars, named by its heading. Insert › Chart… writes this for you, from a chart in your files
+or from rows you type or paste.</p>
+<pre><code class="markdown">## Visitors
+
+::: chart bar {title="Garden visitors" y-label="Thousands"}
+| Year | Online | In person |
+|------|-------:|----------:|
+| 2024 | 12     | 30        |
+| 2025 | 18     | 26        |
+:::
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#charts-charts" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get a bar chart in your theme's colours, with a key for Online and In person. The other kinds
+are <code>stacked</code>, <code>line</code>, <code>area</code>, <code>waterfall</code>, <code>pie</code>, <code>donut</code> and <code>scatter</code>. A <code>scatter</code> needs a number
+in the first column, because it places each dot to scale; add <code>joined</code> for a line through the dots.</p>
+</section>
+<section class="section-17 section-diagrams" data-level="H2">
+<h2 id="diagrams">Diagrams</h2>
+<p>A diagram is a process, an org chart, a timeline or a flowchart. Insert › Diagram… opens an editor
+where you add the boxes; it keeps the diagram in your files and writes the block for you. To change
+it later, pick it and choose <strong>Edit diagram…</strong>.</p>
+<pre><code class="markdown">## How joining works
+
+::: diagram {title="Joining"}
+{ "type": "process", "nodes": [ { "id": "a", "text": "Fill in the form" }, { "id": "b", "text": "Meet the team" }, { "id": "c", "text": "First shift" } ] }
+:::
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#diagrams-diagrams" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get three steps joined by arrows, drawn in your theme's colours.</p>
+</section>
+<section class="section-18 section-formulas-and-music-on-a-slide" data-level="H2">
+<h2 id="formulas-and-music-on-a-slide">Formulas and music on a slide</h2>
+<p>Insert › Formula… or Music… (with the graphics) puts one from your Assets tab on the slide you are
+on, or makes a new one. Formulas and music in the basics below says how to make them, keep them and
+type them.</p>
+<pre><code class="markdown">## The area of a circle
+
+$$
+A = \pi r^2
+$$
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#formulas-and-music-on-a-slide-formulas-and-music-on-a-slide" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get a slide with the formula on a line of its own.</p>
+</section>
+<section class="section-19 section-shapes-and-icons" data-level="H2">
+<h2 id="shapes-and-icons">Shapes and icons</h2>
+<p>A <code>shape</code> block puts your words on a shape: a circle, an arrow, a star, a speech bubble or an
+icon. Insert › Shape… lets you pick one.</p>
+<pre><code class="markdown">## Our promise
+
+::: shape circle {fill=#f6c3cb size=46mm}
+Free to all, every weekend.
+:::
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#shapes-and-icons-shapes-and-icons" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get a pink circle with the words in the middle.</p>
+<section class="section-20 section-shapes-that-come-with-jollify" data-level="H3">
+<h3 id="shapes-that-come-with-jollify">Shapes that come with Jollify</h3>
+<p>About 40 shapes come with Jollify: everyday shapes, arrows, speech bubbles, banners, stars and flowchart boxes.
+They're in Insert › Shape…, on the <strong>Built in</strong> tab: click one and it goes in as a picture, and a copy is kept with
+your own shapes. They're also on the Dashboard's Assets tab, under Shapes. A built-in shape can't be changed itself:
+to change one, pick ⋯ › Duplicate on its card, then click your copy to draw on it.</p>
+<p>The fonts that come with Jollify are on the Assets tab too, under Fonts, each one shown in itself. They're free to
+use, including in work you sell, and the link on each card has its licence.</p>
+</section>
+<section class="section-21 section-draw-your-own" data-level="H3">
+<h3 id="draw-your-own">Draw your own</h3>
+<p>To draw a shape of your own, as you would in Paint, use Draw a shape… in Insert › Shape…, or on the
+Dashboard's Assets tab, New › Draw a shape… under Shapes. Press and drag to make a mark. Each mark stays
+separate, so you can pick it later and move it, turn it or change its colour. Hover over a tool to see
+what it does and its key. Shapes you've saved are at the top of Insert › Shape…, under <strong>Your shapes</strong>: click one to use it again.</p>
+<p><strong>Ready-made shapes</strong> has a heart, a speech bubble, a cloud, arrows and more: choose one, then press and drag.
+<strong>Words</strong> turns what you type into a shape, so it looks the same everywhere: you can colour it, but not retype it.
+To make one shape out of several, pick them and press <strong>Join</strong>. <strong>Cut out</strong> takes the shapes on top out of the
+one underneath, so a circle on a square leaves a hole you can see through. The <strong>Eraser</strong> removes whole marks,
+or set Rub out to <strong>Part of a line</strong> and it takes only what you drag across.</p>
+<p>Save asks for a name and keeps the shape in your Assets. It goes on a slide as a picture, so it looks
+the same in Present, a PDF and an exported file. To change it later, click its card on the Assets tab:
+saving changes it everywhere it's used, or Save a copy keeps the one you had. You can open a shape you
+uploaded the same way. Anything in its file that could run code or fetch from the internet is left out,
+and the editor tells you what went. <strong>Download a picture</strong> gives you a PNG with a see-through background, to
+use somewhere else.</p>
+</section>
+</section>
+<section class="section-22 section-pictures-and-backgrounds" data-level="H2">
+<h2 id="pictures-and-backgrounds">Pictures and backgrounds</h2>
+<p><code>![bg]</code> puts a picture (or a colour) behind the whole slide; <code>![bg left]</code> fills the left half.</p>
+<pre><code class="markdown">## Spring
+
+![bg](#2e7d32)
+
+The garden opens on the first of April.
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#pictures-and-backgrounds-pictures-and-backgrounds" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get a slide with a green background behind the words.</p>
+<p>If the words are hard to read over a photo, as on a cover, write <code>![bg dim](photo.jpg)</code>: the picture
+is darkened and the words turn white. On a split, <code>![bg left dim]</code> darkens only the picture's half.</p>
+</section>
+<section class="section-23 section-picture-galleries" data-level="H2">
+<h2 id="picture-galleries">Picture galleries</h2>
+<p>To fill a slide with photos, put the pictures in a <code>gallery</code> block: they are packed edge to edge in
+rows, each cropped to fill its share.</p>
+<pre><code class="markdown">## Made with Jollify
+
+::: gallery
+![A presentation](https://jollify.app/images/demo-deck.png)
+![A website](https://jollify.app/images/demo-site.png)
+![The editor](https://jollify.app/images/editor.png)
+:::
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#picture-galleries-picture-galleries" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get a mosaic of the three pictures across the slide, with no gaps between them.</p>
+</section>
+<section class="section-24 section-youtube-and-vimeo" data-level="H2">
+<h2 id="youtube-and-vimeo">YouTube and Vimeo</h2>
+<p>Paste a YouTube or Vimeo link as a picture and you get the video's player. Insert › Media…
+(a picture, a sound or a video) takes the link and asks for a title.</p>
+<pre><code class="markdown">## Our film
+
+![video: The harbour walk](https://youtu.be/dQw4w9WgXcQ)
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#youtube-and-vimeo-youtube-and-vimeo" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get the video on the slide, ready to play when you present. With no internet it shows the
+video's picture with a play button instead.</p>
+</section>
+<section class="section-25 section-a-video-behind-the-slide" data-level="H2">
+<h2 id="a-video-behind-the-slide">A video behind the slide</h2>
+<p><code>![bg]</code> with a video link plays it silently behind the slide, over and over.</p>
+<pre><code class="markdown">## Welcome
+
+![bg](https://vimeo.com/1084537)
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#a-video-behind-the-slide-a-video-behind-the-slide" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get the video filling the slide, muted and looping, behind the heading.</p>
+</section>
+<section class="section-26 section-documents-on-a-slide" data-level="H2">
+<h2 id="documents-on-a-slide">Documents on a slide</h2>
+<p>A PDF, a Word document, a spreadsheet or a PowerPoint can sit on a slide, or open over the
+presentation when you click it. Insert › Document… picks the file and writes the line for you. It
+looks like a picture, with the document's file in place of the picture's:</p>
+<ul>
+<li><code>![Q3 sales report](q3-sales.pdf)</code> shows the PDF's first page on the slide. Add <code>{page=4}</code> to start
+on page 4, or <code>{pages="4-6"}</code> to turn one page with each Next. The whole page shows; <code>{fit=width}</code> fills
+the slide's width and scrolls instead, for a page too small to read whole.</li>
+<li><code>![Terms](terms.docx)</code> does the same for a Word document, with the same choices.</li>
+<li><code>![Sales by region](sales.xlsx)</code> shows the first sheet as a table. <code>{sheet="By region" range=A1:F20}</code>
+picks one sheet and its cells; <code>{sheets}</code> shows every sheet, with its tabs.</li>
+<li>A PowerPoint plays inside the slide. Insert › Document… brings it in as a presentation of its own, kept
+beside this one, and writes <code>![Last quarter's review](import/q2-review/deck.md)</code>. <code>{slides="3-5"}</code>
+keeps only those slides, one with each Next.</li>
+<li><code>{open}</code> on a PDF, a Word document or a PowerPoint shows a card instead: a click opens the document
+over the presentation, and Esc brings you back to the same slide. A spreadsheet always sits on the slide.</li>
+<li>A link, <code>see [the full report](q3-sales.pdf)</code>, opens it over the presentation too.</li>
+</ul>
+<p>The words in the square brackets are the document's title, and what a screen reader says.</p>
+</section>
+<section class="section-27 section-one-background-for-several-slides" data-level="H2">
+<h2 id="one-background-for-several-slides">One background for several slides</h2>
+<p>Add <code>{.background}</code> to a heading to make that slide a background: its picture (or colour) stays
+behind every slide after it, until the next background. Its heading is only a name and isn't shown,
+and you never step to it when you present.</p>
+<pre><code class="markdown">## Night sky {.background}
+
+![bg](#1e3a8a)
+
+## Arrivals
+
+The first coach gets in at six.
+
+## Departures
+
+The last one leaves at ten.
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#one-background-for-several-slides-one-background-for-several-slides" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get both slides drawn over the same dark blue, and no slide of its own for the background.</p>
+</section>
+<section class="section-28 section-shapes-that-fill-as-you-go" data-level="H2">
+<h2 id="shapes-that-fill-as-you-go">Shapes that fill as you go</h2>
+<p>A <code>progress-shape</code> block fills a little more on each slide, gliding there: <code>ring</code>, <code>pie</code>, <code>disc</code> (a disc that
+grows), <code>fill</code> (a square filling up), <code>outline</code>, <code>star</code>, <code>heart</code>, <code>battery</code>, <code>thermometer</code>, <code>box</code> (a line round a
+box) or <code>edge</code> (a line round the slide). On a background slide it stays on screen and counts through every slide
+after it.</p>
+<pre><code class="markdown">## Countdown {.background}
+
+::: progress-shape battery
+:::
+
+## Doors open
+
+## Speeches
+
+## Dancing
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#shapes-that-fill-as-you-go-shapes-that-fill-as-you-go" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get a battery that is a third full on the first slide, two thirds full on the next and full on the last.</p>
+<p>It counts like the progress ring: a part on the first slide, full on the last. Add <code>from-cover</code> to start it empty,
+or <code>backwards</code> to empty it instead (<code>::: progress-shape ring backwards</code>). Its colour is the text colour, your
+accent unless you change it. In Jollify, Insert ▸ Shape ▸ Progress puts one in, and Effects in the Style panel
+changes it. For one on every slide in place of the progress bar, write <code>paginate: battery top-left</code> at the top of
+the presentation (Theme ▸ Page numbers and progress ▸ Shape).</p>
+<p>Anything else can follow the progress too: click it, then Effects ▸ Follow the progress makes it move across, turn,
+grow, fade in, uncover or colour in a little more on each slide. Write <code>progress-moves: in steps</code> at the top (Theme ▸
+Progress moves) to make all of it change at once on each slide instead of gliding.</p>
+</section>
+<section class="section-29 section-quizzes" data-level="H2">
+<h2 id="quizzes">Quizzes</h2>
+<p>A question with choices: the first line is the question, <code>[x]</code> marks the right answer, and a line
+starting with <code>&gt;</code> explains it.</p>
+<pre><code class="markdown">## Planets
+
+::: quiz
+Which planet is the largest?
+- [ ] Mars
+- [x] Jupiter
+- [ ] Venus
+&gt; Jupiter is bigger than all the other planets put together.
+:::
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#quizzes-quizzes" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get the question with three choices; when you show the answer, Jupiter is marked right and the
+explanation appears.</p>
+</section>
+<section class="section-30 section-quizzes-with-a-class" data-level="H2">
+<h2 id="quizzes-with-a-class">Quizzes with a class</h2>
+<p>Students following the presentation on their own phones or tablets can answer a quiz themselves. They choose, add
+their name if they like, and press <strong>Send my answer</strong>, up until you show the answer. Then their own screen says
+whether they got it right. In the <strong>Presenter view</strong>, under the quiz, you see how many have answered and how many are
+right; the room's screen shows none of it. <strong>Results…</strong> there downloads every answer as a spreadsheet, and <strong>Try
+again</strong> clears that quiz's answers.</p>
+<p>When you're signed in, <strong>Present</strong>'s menu has <strong>To a class…</strong>: it shows a class code on the screen, and students open
+the address with that code from anywhere. <strong>Class results…</strong> lists the classes you've presented, with their answers
+as a spreadsheet. Answers are kept in your account for a year.</p>
+<p><strong>Export</strong>, then <strong>Share to Google Classroom…</strong> posts the presentation to a class in Google Classroom. You sign in
+with your school account and choose the class there. Students who open it can go through it and answer its quizzes.</p>
+</section>
+<section class="section-31 section-particles" data-level="H2">
+<h2 id="particles">Particles</h2>
+<p>Snow, rain, petals, feathers, confetti or bubbles falling over a slide.</p>
+<pre><code class="markdown">## Winter
+
+::: particles snow
+:::
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#particles-particles" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get snow falling gently over the slide while it is shown. On a light slide, the pale
+kinds (snow, rain, feathers, bubbles) turn darker so you can still see them.</p>
+<p>To choose the colour yourself or add a soft glow, use the <strong>Particles…</strong> dialog, or write
+them in: <code>::: particles snow {colour=#3366cc glow=1}</code>.</p>
+</section>
+<section class="section-32 section-make-a-video" data-level="H2">
+<h2 id="make-a-video">Make a video</h2>
+<p>Choose <strong>Export</strong>, then <strong>Video…</strong>. You get an MP4, or a WebM in a browser that can't record MP4. Your deck plays from start to finish in the tab and your browser records it. When it asks what to share, choose this tab, and leave its sound on if your deck has any. The video is the size of the window, so make the window large first, and stay on the tab until it's done. Tick <strong>Show speaker notes as subtitles</strong> to have them in the picture. Stop sharing at any time to cancel.</p>
+<p>To give slides their own time, choose <strong>Rehearse timings</strong> from the arrow beside Present, run through your talk, and close the window at the end. The app writes each slide's time on its heading, or you can type it:</p>
+<pre><code class="markdown">## Our results {data-duration=20}
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#make-a-video-make-a-video" class="try" target="_blank">Try it in Jollify</a></p>
+<p>The slide stays up for 20 seconds, shared between it and its builds. It changes how long a video or an animated picture shows the slide, and nothing when you present.</p>
+</section>
+<section class="section-33 section-record-yourself" data-level="H2">
+<h2 id="record-yourself">Record yourself</h2>
+<p>To put your own voice on a video, choose <strong>Record with my voice…</strong> from the arrow beside Present. Tick <strong>Show me in a circle in the corner</strong> to be seen too, then click <strong>Use my microphone</strong> and choose Allow when your browser asks. The dialog shows a bar that moves when you're heard (and you, if the camera's on). Click <strong>Start recording</strong>: your presentation opens in a window of its own with a red <strong>Recording</strong> badge at the top. Talk over each slide and move on as you would on stage, playing its builds as you go. Close the window at the end.</p>
+<p>Each slide keeps its own recording, as a file in the <strong>recordings</strong> folder of your files, and the app writes its name on the slide's heading, with how long you talked and when each build came. Ctrl+Z takes them out. To redo one slide, go to it and choose <strong>Record this slide…</strong>: only that slide is recorded, until you go on to the next, and its old recording is replaced.</p>
+<p><strong>Export</strong>, then <strong>Video…</strong>, then plays your recordings with the slides: your voice, you in a circle in the corner, each build when you played it, and each slide for as long as you talked. Untick <strong>Play my recordings with the slides</strong> for a video without them. When your browser asks what to share, leave <strong>Also share tab audio</strong> on, or the video will have no voice.</p>
+<p><strong>Insert</strong>, then <strong>Screen recording…</strong>, records a window, a tab or your whole screen (whichever you pick when your browser asks) until you click <strong>Stop recording</strong>, and puts the clip on the slide. It's kept in your <strong>recordings</strong> folder too.</p>
+</section>
+<section class="section-34 section-an-animated-picture-or-pictures-of-the-slides" data-level="H2">
+<h2 id="an-animated-picture-or-pictures-of-the-slides">An animated picture, or pictures of the slides</h2>
+<p><strong>Export</strong>, then <strong>Animated picture (GIF)…</strong>, makes a picture that plays your deck and starts again at the end: one you can drop into a chat, an email or a web page, where a video wouldn't play by itself. It's made the same way as a video (pick this tab when your browser asks), with each slide up long enough to read, 720 pixels wide and with no sound. Speaker notes can be subtitles here too.</p>
+<p><strong>Export</strong>, then <strong>Pictures of the slides…</strong>, saves a picture of each slide, with all its builds shown, in one zip file: <code>Slide 01.png</code>, <code>Slide 02.png</code> and so on, the size of the window. It goes through the deck quickly, without stopping to read. Both work in Chrome and Edge.</p>
+</section>
+<section class="section-35 section-speaker-notes" data-level="H2">
+<h2 id="speaker-notes">Speaker notes</h2>
+<p>Notes are for you, not the audience: they show in the presenter view, and nowhere else.
+The easiest way is to type them in the <strong>Notes</strong> box under the slide in the Designer: the app
+writes them into the slide as a <code>::: notes</code> block, like this one.</p>
+<pre><code class="markdown">## Our results
+
+::: notes
+Thank everyone for coming. Mention the new volunteers.
+:::
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#speaker-notes-speaker-notes" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get a slide with the heading only; the notes wait in the presenter view. A short note can
+also go in a comment:</p>
+<pre><code class="markdown">## Thank you
+
+&lt;!-- notes: Remind everyone about the raffle. --&gt;
+</code></pre>
+<p>You get a slide with "Thank you"; the note waits in the presenter view.</p>
+</section>
+<section class="section-36 section-slide-transitions" data-level="H2">
+<h2 id="slide-transitions">Slide transitions</h2>
+<p><code>data-transition</code> on a heading says how that slide comes in. Theme on the top bar sets one for every
+slide.</p>
+<pre><code class="markdown">## Next year {data-transition="fade"}
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#slide-transitions-slide-transitions" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get a slide that fades in instead of sliding. <code>transition</code> at the top of the deck does the same
+for every slide:</p>
+<pre><code class="markdown">---
+title: Parents' evening
+transition: fade
+---
+
+# Parents' evening {.cover}
+
+## Welcome
+</code></pre>
+<p>You get a deck whose slides fade into one another.</p>
+</section>
+<section class="section-37 section-hide-a-slide" data-level="H2">
+<h2 id="hide-a-slide">Hide a slide</h2>
+<p>Add <code>{.hidden}</code> to a slide's heading to skip it when you present, without deleting it.</p>
+<pre><code class="markdown">## Spare slide {.hidden}
+
+Only if there is time.
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#hide-a-slide-hide-a-slide" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get a slide that stays in your document but is stepped over in the show.</p>
+</section>
+<section class="section-38 section-themes" data-level="H2">
+<h2 id="themes">Themes</h2>
+<p>The <code>theme</code> at the top of the deck picks its look: <code>plain</code>, <code>dusk</code>, <code>report</code>, <code>dark</code> or <code>cinema</code>,
+or one of your own. Theme on the top bar changes it.</p>
+<pre><code class="markdown">---
+title: Summer fair
+theme: dusk
+---
+
+# Summer fair {.cover}
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#themes-themes" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get the whole deck drawn in the dusk theme. <code>accent</code> changes the theme's accent colour:</p>
+<pre><code class="markdown">---
+title: Summer fair
+theme: dusk
+accent: "#e07a5f"
+---
+
+# Summer fair {.cover}
+</code></pre>
+<p>You get the dusk theme with an orange accent.</p>
+</section>
+<section class="section-39 section-slide-size" data-level="H2">
+<h2 id="slide-size">Slide size</h2>
+<p>The <code>aspect</code> at the top of the deck sets the shape of every slide: <code>16:9</code> (wide, the default), <code>4:3</code>
+(squarer, for older projectors) or <code>16:10</code>. Theme on the top bar changes it.</p>
+<pre><code class="markdown">---
+title: Staff meeting
+aspect: 4:3
+---
+
+# Staff meeting {.cover}
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#slide-size-slide-size" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get slides four wide to three high.</p>
+</section>
+<section class="section-40 section-page-numbers-and-progress" data-level="H2">
+<h2 id="page-numbers-and-progress">Page numbers and progress</h2>
+<p><code>paginate</code> at the top of the deck shows how far through you are: <code>true</code> puts a progress bar along
+the top and the slide number in the corner, <code>bottom</code> puts the bar along the bottom instead, and
+<code>circle</code> shows a ring in the corner with the slide number in it (<code>circle logo</code> puts the deck's logo in
+the ring instead). The cover has no number. Theme on the top bar changes it.</p>
+<pre><code class="markdown">---
+title: Staff meeting
+paginate: bottom
+---
+
+# Staff meeting {.cover}
+
+## Agenda
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#page-numbers-and-progress-page-numbers-and-progress" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get a progress bar along the bottom of every slide, and the slide's number in the corner after the cover.</p>
+</section>
+<section class="section-41 section-title-description-and-author" data-level="H2">
+<h2 id="title-description-and-author">Title, description and author</h2>
+<p>The first time you <strong>Save as</strong>, Jollify asks for the deck's details. On <strong>This item</strong>: its title, a
+description (Jollify shows it under the title when the package is opened), the author, a version and
+a language, and its thumbnail, which is the largest picture on the first slide unless you pick another
+picture from the deck or one from disk. On <strong>Package</strong>: the same for the <code>.jollify</code> file as a whole.
+<strong>Details…</strong> in the logo menu changes them later. The title, description and author can also sit at
+the top of the deck, and the dialog offers to write them there for you:</p>
+<pre><code class="markdown">---
+title: Summer fair
+description: A day out for the whole village
+author: Parish council
+---
+
+# Summer fair {.cover}
+</code></pre>
+<p><a href="https://jollify.app/app/#/edit?example=presentation#title-description-and-author-title-description-and-author" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get the description and author in the page's own details, and filled in when the dialog asks.</p>
+</section>
+<section class="section-42 section-put-several-decks-in-one-package" data-level="H2">
+<h2 id="put-several-decks-in-one-package">Put several decks in one package</h2>
+<p>A <strong>package</strong> is one <code>.jollify</code> file holding several decks, grouped if you like, as the Jollify
+app shows them. On Documents, open a deck's <strong>⋯</strong> menu and choose <strong>Add to package…</strong>: pick a
+package (or <strong>A new package</strong>, and give it a title), the group to put it in (or <strong>A new group…</strong>),
+and the deck's title and description in the package. The package keeps its own <strong>copy</strong> of the
+deck, so changing the deck afterwards doesn't change the package until you choose <strong>Update in
+"…"</strong> on the deck's ⋯ menu; <strong>Remove from "…"</strong> takes the copy out. Neither touches the deck itself.
+When you change a deck after copying it, its card says, for example, <strong>In Pitches · out of date</strong>, and its Update
+in "…" is in bold; the package editor shows <strong>The original has changed</strong> on that item, with an
+<strong>Update</strong> button. If the package's copy has been edited too, Update asks before replacing it.
+You can also start an empty one: <strong>New</strong> (+), then <strong>Package</strong>, and give it a title.
+A package can hold reports, websites and venue layouts as well as decks: their ⋯ menus have
+<strong>Add to package…</strong> too, and everything below works for them the same way.</p>
+<p>A package has a card of its own on Documents, with its title and how many items it holds. Its
+picture moves through its items' thumbnails (it stops while your pointer is on it). If none of them
+has a picture, it shows its first deck's first slide instead. Its <strong>⋯</strong> menu
+has <strong>Rename…</strong>, <strong>Duplicate</strong> (a second package with its own copies), <strong>Download</strong>, which makes the
+<code>.jollify</code> file, and <strong>Delete…</strong>, which deletes the
+package and the copies in it, never the decks they were copied from.</p>
+<p>Click a package's card to open it. On the left is what it holds, in the order the Jollify app shows it;
+click the package, a group or a deck to see and change its title, description and other details on
+the right. They're kept as you type. <strong>New group</strong> makes a group (inside the one you've picked);
+drag a deck or a group onto a group to put it inside, onto a deck to put it just before that deck, or
+onto the package at the top to bring it out of every group (<strong>Up</strong>, <strong>Down</strong> and <strong>In</strong> do the same
+from the keyboard); <strong>Ungroup</strong> takes a group away and keeps what was
+in it; <strong>Remove</strong> takes a deck out of the package (or an empty group). <strong>Edit</strong> opens the package's
+copy of a deck in the deck editor, with <strong>‹</strong> and the package's name at the top to go back: what you
+change there is in the package, and the deck it was copied from stays as it was. <strong>Play</strong> presents
+the package's copy of a deck in a new window; for a report it shows the laid-out pages, for a website
+the site, and for a venue the scene to walk round, each as the package will hold it. A deck's <strong>Thumbnail</strong> is its cover picture (the largest
+on its first slide) unless you pick another picture it uses, or one from your computer with <strong>A picture from
+disk…</strong>; the package and each group can have a
+<strong>Thumbnail</strong> too, picked from any of its decks' pictures or, with <strong>A picture from disk…</strong>, from your
+computer (it goes into your files, and into the <code>.jollify</code> when you download); Jollify shows a group's description
+under its heading and its thumbnail among the pictures beside the list. <strong>Download</strong> at the top makes the
+<code>.jollify</code> file; it reuses each deck it made last time unless that deck, its details or a picture
+it uses has changed since, so a second Download is quicker. Decks that use the same version of
+Jetty and the same theme share one copy of each in the file, so five decks don't carry Jetty five
+times.</p>
+<p>In the Jollify app, a package in your library has <strong>Edit</strong> on its card on Home, and on each deck,
+report, website or venue when you open it there. Edit on the card opens the whole package; Edit on one of
+its items opens that item in its own editor. <strong>Save</strong> in the package editor, Ctrl+S in an item, and
+going back to Home all keep your changes in the package in your library. <strong>Present</strong> on one of its
+decks plays it in the app, and Esc brings you back to the editor.</p>
+<p>On an Android phone or tablet, the Jollify app asks before anything you export or download is kept (a
+package, a web page, the plain text): <strong>Save to a file…</strong> saves it on the device, and <strong>Share…</strong> sends it
+to another app, such as email, Drive or a message. A PDF goes through the print screen instead, which has
+its own <strong>Save as PDF</strong>.</p>
+<p>Once you've clicked a row, the list has keys of its own: <strong>↑</strong> and <strong>↓</strong> pick the row above or
+below, <strong>Home</strong> the package and <strong>End</strong> the last row; <strong>Alt</strong> with <strong>↑</strong> or <strong>↓</strong> moves the picked
+row up or down in its group; <strong>Enter</strong> edits a deck, and <strong>Delete</strong> removes it (after asking) or an
+empty group. <strong>?</strong> at the top lists them, and has a short <strong>Tour of this page</strong>.</p>
+<p>Opening a <code>.jollify</code> file that holds several decks (<strong>New</strong>, then <strong>Open file…</strong>; or dropping it on Documents) makes
+a package of it and opens it here, with its groups and details. Its pictures go into Files, in a
+folder named after the package (<strong>Pitches</strong>, or <strong>Pitches 2</strong> if that's taken), so two packages
+never overwrite each other's pictures. A deck that was saved only to play, without its
+Markdown, is kept as it is, in that folder: you can move it, change its details, <strong>Play</strong> it as
+it was saved and download it again with the package, but not edit it here. The package's and its groups' own
+pictures come along too, into the same folder, and so does a deck's thumbnail that isn't one of its slides' pictures. A file with one deck opens as that deck. In Files, a
+picture a package's deck uses says so: <strong>used by Pitches ▸ Q3 review</strong> (its thumbnail too, even one
+from disk that no slide shows), and one the package or a group shows as its thumbnail says <strong>used by Pitches</strong>.</p>
+</section>
+<section class="section-43 section-bring-in-a-powerpoint" data-level="H2">
+<h2 id="bring-in-a-powerpoint">Bring in a PowerPoint</h2>
+<p>On Documents choose <strong>New</strong>, then <strong>Import PowerPoint or Google Slides</strong>, and pick a <code>.pptx</code> file, or drop the
+file on Documents. From Google Slides, choose File → Download → Microsoft PowerPoint (.pptx) first;
+from Keynote, File → Export To → PowerPoint. Then choose how it looks:</p>
+<ul>
+<li><strong>Keep the look</strong>: the deck's own colours, fonts and layout, as close as a web page gets. Each
+slide's place for its words and pictures comes with it, and stays with the slide when you add,
+move or delete slides around it.</li>
+<li><strong>Use a Jollify theme</strong>: your words, pictures and notes, laid out by the theme you pick.</li>
+</ul>
+<p>Either way you get a Markdown deck you can change like any other. The <strong>import report</strong> under it
+lists anything that didn't come across exactly; click a line to go to its slide, and <strong>Close</strong> when
+you've read it. Under a Jollify theme, a slide with more words than the theme's layout holds is
+listed as <em>words run off the slide</em>: shorten them, split the slide, or press <strong>Import again,
+keeping the look</strong>, which makes a second deck from the same file and leaves this one in Documents.</p>
+</section>
+<section class="section-44 section-bring-in-a-publisher-file" data-level="H2">
+<h2 id="bring-in-a-publisher-file">Bring in a Publisher file</h2>
+<p>A poster, sign or notice made in Microsoft Publisher can be a presentation: choose <strong>New</strong>, then <strong>Open a file…</strong>, pick
+the <code>.pub</code> and choose <strong>Presentation</strong>. Each Publisher page becomes a slide, the slides the shape of the pages.
+<strong>Keep the look</strong> places each box and picture where it was; <strong>Use a Jollify theme</strong> gives each page's words and
+pictures to the theme you pick. The import report lists anything that didn't come across, as for a PowerPoint.</p>
+</section>
+</section>
+
+        <p class="updated">Updated 2026-12-17</p>
+        <nav class="prev-next" aria-label="Previous and next">
+            <a class="prev" rel="prev" href="../basics/">← The basics</a>
+            <a class="next" rel="next" href="../report/">Reports →</a>
+        </nav>
+    </article>
+    <details class="on-this-page" open="" data-pagefind-ignore="">
+        <summary>On this page</summary>
+        <ul>
+            <li><a href="#slides-and-sections">Slides and sections</a></li>
+            <li><a href="#a-slide-without-a-heading">A slide without a heading</a></li>
+            <li><a href="#the-cover">The cover</a></li>
+            <li><a href="#a-zoom-slide">A zoom slide</a></li>
+            <li><a href="#while-you-present">While you present</a></li>
+            <li><a href="#columns">Columns</a></li>
+            <li><a href="#big-numbers">Big numbers</a></li>
+            <li><a href="#feature-cards">Feature cards</a></li>
+            <li><a href="#tables-at-slide-size">Tables at slide size</a></li>
+            <li><a href="#a-pull-quote">A pull quote</a></li>
+            <li><a href="#fragments-and-builds">Fragments and builds</a></li>
+            <li><a href="#a-word-or-picture-that-arrives">A word or picture that arrives</a></li>
+            <li><a href="#click-to-play">Click to play</a></li>
+            <li><a href="#3d-models">3D models</a></li>
+            <li><a href="#a-model-behind-the-slide">A model behind the slide</a></li>
+            <li><a href="#charts">Charts</a></li>
+            <li><a href="#diagrams">Diagrams</a></li>
+            <li><a href="#formulas-and-music-on-a-slide">Formulas and music on a slide</a></li>
+            <li><a href="#shapes-and-icons">Shapes and icons</a></li>
+            <li><a href="#pictures-and-backgrounds">Pictures and backgrounds</a></li>
+            <li><a href="#picture-galleries">Picture galleries</a></li>
+            <li><a href="#youtube-and-vimeo">YouTube and Vimeo</a></li>
+            <li><a href="#a-video-behind-the-slide">A video behind the slide</a></li>
+            <li><a href="#documents-on-a-slide">Documents on a slide</a></li>
+            <li><a href="#one-background-for-several-slides">One background for several slides</a></li>
+            <li><a href="#shapes-that-fill-as-you-go">Shapes that fill as you go</a></li>
+            <li><a href="#quizzes">Quizzes</a></li>
+            <li><a href="#quizzes-with-a-class">Quizzes with a class</a></li>
+            <li><a href="#particles">Particles</a></li>
+            <li><a href="#make-a-video">Make a video</a></li>
+            <li><a href="#record-yourself">Record yourself</a></li>
+            <li><a href="#an-animated-picture-or-pictures-of-the-slides">An animated picture, or pictures of the slides</a></li>
+            <li><a href="#speaker-notes">Speaker notes</a></li>
+            <li><a href="#slide-transitions">Slide transitions</a></li>
+            <li><a href="#hide-a-slide">Hide a slide</a></li>
+            <li><a href="#themes">Themes</a></li>
+            <li><a href="#slide-size">Slide size</a></li>
+            <li><a href="#page-numbers-and-progress">Page numbers and progress</a></li>
+            <li><a href="#title-description-and-author">Title, description and author</a></li>
+            <li><a href="#put-several-decks-in-one-package">Put several decks in one package</a></li>
+            <li><a href="#bring-in-a-powerpoint">Bring in a PowerPoint</a></li>
+            <li><a href="#bring-in-a-publisher-file">Bring in a Publisher file</a></li>
+        </ul>
+    </details>
+</div>
+    </main>
+
+    <footer class="site-footer">© Jollify Software 2026</footer>
+
+
+</body></html>

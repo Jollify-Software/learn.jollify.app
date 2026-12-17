@@ -1,0 +1,31 @@
+[
+  {
+    "id": "index",
+    "name": "Learn Jollify: Presentations",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/presentation/index",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: Presentations",
+      "description": "How to\u2026 on the presentations screen."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "How to\u2026 on the presentations screen.",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  }
+]

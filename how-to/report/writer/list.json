@@ -1,0 +1,60 @@
+[
+  {
+    "id": "index",
+    "name": "Learn Jollify: Writer",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/report/writer/index",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: Writer",
+      "description": "The report as words you type. Each main heading starts a chapter."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "The report as words you type. Each main heading starts a chapter.",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  },
+  {
+    "id": "write-a-chapter",
+    "name": "Learn Jollify: Write a chapter",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/report/writer/write-a-chapter",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: Write a chapter",
+      "description": "Click the chapter in the Outline and type in the Writer."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "Click the chapter in the Outline and type in the Writer.",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  }
+]

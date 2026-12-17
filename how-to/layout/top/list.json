@@ -1,0 +1,60 @@
+[
+  {
+    "id": "index",
+    "name": "Learn Jollify: Top bar",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/layout/top/index",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: Top bar",
+      "description": "Things for the whole layout: Insert, Undo and Redo, Help, Walk through and Export."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "Things for the whole layout: Insert, Undo and Redo, Help, Walk through and Export.",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  },
+  {
+    "id": "show-it-to-visitors",
+    "name": "Learn Jollify: Show it to visitors",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/layout/top/show-it-to-visitors",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: Show it to visitors",
+      "description": "Press Walk through to visit it full screen, or Export to send it."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "Press Walk through to visit it full screen, or Export to send it.",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  }
+]

@@ -1,0 +1,60 @@
+[
+  {
+    "id": "change-words-on-a-page",
+    "name": "Learn Jollify: Change words on a page",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/report/pages/change-words-on-a-page",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: Change words on a page",
+      "description": "Double-click them on the Pages and type."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "Double-click them on the Pages and type.",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  },
+  {
+    "id": "index",
+    "name": "Learn Jollify: Pages",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/report/pages/index",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: Pages",
+      "description": "The report laid out as printed pages, as you write. Click something on them to style it; double-click words to change them."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "The report laid out as printed pages, as you write. Click something on them to style it; double-click words to change them.",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  }
+]

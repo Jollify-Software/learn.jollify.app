@@ -1,0 +1,60 @@
+[
+  {
+    "id": "index",
+    "name": "Learn Jollify: Outline",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/vr/outline/index",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: Outline",
+      "description": "The storeys and what stands on each. Plan\u2026 opens the floor plan, where the platforms are placed."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "The storeys and what stands on each. Plan\u2026 opens the floor plan, where the platforms are placed.",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  },
+  {
+    "id": "move-a-platform",
+    "name": "Learn Jollify: Move a platform",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/vr/outline/move-a-platform",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: Move a platform",
+      "description": "Press Plan\u2026 in the Outline, and drag the platform on the floor plan."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "Press Plan\u2026 in the Outline, and drag the platform on the floor plan.",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  }
+]

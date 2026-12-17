@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="How to write a presentation you stand inside, one platform per slide, in Jollify.">
+    <title>Learn Jollify: VR presentations · Learn Jollify</title>
+    <link href="../../pagefind/pagefind-ui.css" rel="stylesheet">
+    <link href="../../styles.css" rel="stylesheet">
+    <script defer="" src="../../pagefind/pagefind-ui.js"></script>
+    <script defer="" src="../../site.js"></script>
+</head>
+
+<body>
+    <a class="skip" href="#main">Skip to the page</a>
+    <header class="site-header">
+        <a class="home" href="../../">Learn Jollify</a>
+        <nav aria-label="Sections">
+            <a href="../../how-to/">How to…</a>
+            <a href="../">Writing guide</a>
+        </nav>
+        <button class="search-open" type="button" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K /">Search <kbd>Ctrl K</kbd></button>
+    </header>
+    <dialog class="search" aria-label="Search">
+        <form method="dialog"><button class="search-close" type="submit">Close</button></form>
+        <div id="search-ui"></div>
+    </dialog>
+
+    <main id="main" data-pagefind-body="">
+<nav class="breadcrumbs" aria-label="Breadcrumbs"><ol><li><a href="../../">Learn</a></li><li><a href="../">Writing guide</a></li><li aria-current="page">VR presentations</li></ol></nav>
+<div class="doc-layout">
+    <article class="doc">
+        <h1>VR presentations</h1>
+        <p class="cheat-link" data-pagefind-ignore=""><a href="../../cheat-sheet/vr/">Cheat sheet, to print</a></p>
+        <section class="section-1 section-vr-presentations" data-level="H1">
+
+<p>A VR presentation is a walk through a 3D space: each slide is a round platform with its words on a
+card, and the viewer moves from one platform to the next. You write the slides as Markdown, and
+draw the platforms on the plan (or leave the plan empty and they are laid out for you). Each example below is real: in Jollify, Insert puts it in the script you are writing, at the cursor.</p>
+<section class="section-1 section-slides-are-headings" data-level="H2">
+<h2 id="slides-are-headings">Slides are headings</h2>
+<p>Each <code>#</code> heading is a slide: its own platform, with the heading and the lines under it on its card.
+The slides are visited in the order they are written.</p>
+<pre><code class="markdown"># Welcome
+
+This tour takes five minutes.
+
+# The collection
+
+Three rooms, one for each century.
+</code></pre>
+<p><a href="https://jollify.app/app/#/vr?example=vr#slides-are-headings-slides-are-headings" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get two platforms, "Welcome" first, with a card on each.</p>
+</section>
+<section class="section-2 section-sub-slides" data-level="H2">
+<h2 id="sub-slides">Sub-slides</h2>
+<p>A <code>##</code> heading under a <code>#</code> is a sub-slide: its own platform, placed near its parent's and a little
+higher, visited straight after it. Sub-slides of the same slide stand side by side.</p>
+<pre><code class="markdown"># The planets
+
+Four rocky ones close to the Sun.
+
+## Mercury
+
+The smallest planet.
+
+## Venus
+
+The hottest planet.
+</code></pre>
+<p><a href="https://jollify.app/app/#/vr?example=vr#sub-slides-sub-slides" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get "The planets", then Mercury and Venus beside each other just past it.</p>
+</section>
+<section class="section-3 section-choose-a-height" data-level="H2">
+<h2 id="choose-a-height">Choose a height</h2>
+<p>Add <code>{level=…}</code> to a heading to set how high its platform stands: <code>0</code> is the ground, and each step
+up is one level higher.</p>
+<pre><code class="markdown"># Down on the forest floor {level=0}
+
+Hardly any sunlight reaches down here.
+
+# Up in the treetops {level=2}
+
+This is where most of the animals live.
+</code></pre>
+<p><a href="https://jollify.app/app/#/vr?example=vr#choose-a-height-choose-a-height" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get the first platform on the ground and the second two levels up. The <code>{level=2}</code> does not show
+on the card.</p>
+</section>
+<section class="section-4 section-what-goes-on-a-card" data-level="H2">
+<h2 id="what-goes-on-a-card">What goes on a card</h2>
+<p>A card takes the same Markdown as a deck's slide: <strong>bold</strong>, <em>italic</em>, lists and links. Keep it
+short: it is read standing up, from a metre away.</p>
+<pre><code class="markdown"># Opening times
+
+- **Weekdays:** 10am to 5pm
+- **Weekends:** 10am to 6pm
+
+Entry is *free*.
+</code></pre>
+<p><a href="https://jollify.app/app/#/vr?example=vr#what-goes-on-a-card-what-goes-on-a-card" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get a card with a two-line list and a sentence under it.</p>
+</section>
+<section class="section-5 section-a-scene-for-a-slide" data-level="H2">
+<h2 id="a-scene-for-a-slide">A scene for a slide</h2>
+<p>A line <code>![scene](presets/…)</code> under a heading puts a ready-made scene round that slide's platform.
+There are five: <code>basic</code> (nothing added: the card is the slide), <code>solar-system</code> (the Sun and four
+planets ahead of you), <code>gallery-room</code> (a room round the platform, open towards the next stop),
+<code>classroom</code> (desks either side and a whiteboard beyond the card) and <code>forest-clearing</code> (a clearing
+with trees round it, open towards the next stop). Insert › Scene adds the line for the slide under
+the cursor.</p>
+<pre><code class="markdown"># The Solar System
+![scene](presets/solar-system)
+
+The Sun holds nearly all of the Solar System's mass.
+
+# The gallery
+![scene](presets/gallery-room)
+
+Our newest room.
+</code></pre>
+<p><a href="https://jollify.app/app/#/vr?example=vr#a-scene-for-a-slide-a-scene-for-a-slide" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get the Sun and planets round the first platform, and a room round the second.</p>
+</section>
+<section class="section-6 section-a-360-photo-round-a-slide" data-level="H2">
+<h2 id="a-360-photo-round-a-slide">A 360° photo round a slide</h2>
+<p>A slide's scene can be a 360° photo from your files: one taken all the way round, twice as wide as
+it is high. While the viewer stands on that platform, the photo is all round them. Insert › Scene ›
+<strong>360° photo…</strong> picks it and writes the line.</p>
+<pre><code class="markdown"># On the beach
+![scene](photos/beach.jpg)
+
+Listen to the waves.
+</code></pre>
+<p><a href="https://jollify.app/app/#/vr?example=vr#a-360-photo-round-a-slide-a-360-photo-round-a-slide" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get a platform with the beach all round it. The photo travels with the presentation when you
+export it.</p>
+<p>A slide can stand in a plan of your own too. In Insert › Scene, choose <strong>Draw a new plan…</strong> and draw
+rooms, walls, trees and the rest with the same tools as a Virtual layout. <strong>Change a plan</strong> opens it
+again later, and <strong>Rename a plan</strong> gives it another name (the slides that use it follow). Or pick one of your Virtual layouts, or Plan from a file… for an annotated <code>.svg</code>. Plans
+you draw here stay in this presentation and travel with its package. The plan is drawn with its middle on the slide's platform,
+so leave room for the platform and its card there. If a building or anything else solid stands
+over the platform, a door doesn't get through its wall, or the plan reaches another platform, a warning at the foot of the page says so. A layout is found by its name: rename it, and the slide's line needs changing too.</p>
+</section>
+<section class="section-7 section-moving-round" data-level="H2">
+<h2 id="moving-round">Moving round</h2>
+<p>The viewer moves by looking at the next platform's ring and holding still for a moment, by
+clicking it, or with Previous and Next over the scene. There is nothing to write for this: every
+VR presentation has it.</p>
+</section>
+<section class="section-8 section-put-it-online" data-level="H2">
+<h2 id="put-it-online">Put it online</h2>
+<p>Export › <strong>Put it online…</strong> downloads the presentation as a website, with the steps for three hosts
+that put a website online. Paste the address the host gives you and you get a QR code for it: scan it
+with a phone or a headset to open the presentation, or Download the code to print it for a class.
+On a headset, choose <strong>Enter VR</strong> in the scene. Headsets need an address that starts <code>https://</code>
+(all three hosts give one).</p>
+</section>
+<section class="section-9 section-platforms-on-the-plan" data-level="H2">
+<h2 id="platforms-on-the-plan">Platforms on the plan</h2>
+<p>Draw a <strong>Platform</strong> on the plan to place a slide yourself; its <strong>Slide</strong> field in the inspector says
+which slide it shows. Slides with no platform drawn carry on along a path past the drawn ones, so a
+plan can place only the slides that matter and leave the rest.</p>
+</section>
+</section>
+
+        <p class="updated">Updated 2026-12-16</p>
+        <nav class="prev-next" aria-label="Previous and next">
+            <a class="prev" rel="prev" href="../website/">← Websites</a>
+            <a class="next" rel="next" href="../venues/">Venues →</a>
+        </nav>
+    </article>
+    <details class="on-this-page" open="" data-pagefind-ignore="">
+        <summary>On this page</summary>
+        <ul>
+            <li><a href="#slides-are-headings">Slides are headings</a></li>
+            <li><a href="#sub-slides">Sub-slides</a></li>
+            <li><a href="#choose-a-height">Choose a height</a></li>
+            <li><a href="#what-goes-on-a-card">What goes on a card</a></li>
+            <li><a href="#a-scene-for-a-slide">A scene for a slide</a></li>
+            <li><a href="#a-360-photo-round-a-slide">A 360° photo round a slide</a></li>
+            <li><a href="#moving-round">Moving round</a></li>
+            <li><a href="#put-it-online">Put it online</a></li>
+            <li><a href="#platforms-on-the-plan">Platforms on the plan</a></li>
+        </ul>
+    </details>
+</div>
+    </main>
+
+    <footer class="site-footer">© Jollify Software 2026</footer>
+
+
+</body></html>

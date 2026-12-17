@@ -1,0 +1,31 @@
+[
+  {
+    "id": "index",
+    "name": "Learn Jollify: Websites",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/website/index",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: Websites",
+      "description": "How to\u2026 on the websites screen."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "How to\u2026 on the websites screen.",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  }
+]

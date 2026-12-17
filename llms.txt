@@ -1,0 +1,167 @@
+# Learn Jollify
+
+> Help for Jollify: how to write presentations, reports, websites and VR walk-throughs, with an example for each thing.
+
+## Pages
+
+- [Learn Jollify](https://learn.jollify.app/): Help for Jollify, with an example for each thing you can write.
+- [Cheat sheets](https://learn.jollify.app/cheat-sheet/): Every example from the Writing guide, one sheet per kind of document, to print.
+- [Cheat sheet: The basics](https://learn.jollify.app/cheat-sheet/basics/): Every example from the Writing guide's The basics page, to print.
+- [Cheat sheet: Presentations](https://learn.jollify.app/cheat-sheet/presentation/): Every example from the Writing guide's Presentations page, to print.
+- [Cheat sheet: Reports](https://learn.jollify.app/cheat-sheet/report/): Every example from the Writing guide's Reports page, to print.
+- [Cheat sheet: Websites](https://learn.jollify.app/cheat-sheet/website/): Every example from the Writing guide's Websites page, to print.
+- [Cheat sheet: VR presentations](https://learn.jollify.app/cheat-sheet/vr/): Every example from the Writing guide's VR presentations page, to print.
+- [Cheat sheet: Venues](https://learn.jollify.app/cheat-sheet/venues/): Every example from the Writing guide's Venues page, to print.
+- [How to…](https://learn.jollify.app/how-to/): Answers to what people ask, screen by screen, in plain words.
+- [Dashboard](https://learn.jollify.app/how-to/dashboard/): How to… on the Dashboard.
+- [Assets](https://learn.jollify.app/how-to/dashboard/assets-panel/): Things you use again and again: brands (your logo, colours and fonts), charts, diagrams, shapes, pictures, formulas, music and kinds of list for websites.
+- [Keep my logo, colours and fonts together](https://learn.jollify.app/how-to/dashboard/assets-panel/keep-my-logo-colours-and-fonts-together/): On the Assets tab, press New (+) ▸ Brand.
+- [Documents](https://learn.jollify.app/how-to/dashboard/documents/): Everything you have made, newest first. Click a card to open it; ⋯ on a card copies, renames, deletes it or adds it to a package.
+- [Open something I made before](https://learn.jollify.app/how-to/dashboard/documents/open-something-i-made-before/): Everything you have made is on the Documents tab.
+- [Copy, rename or delete a document](https://learn.jollify.app/how-to/dashboard/documents/copy-rename-or-delete-a-document/): Press ⋯ on its card.
+- [Put several documents in one file](https://learn.jollify.app/how-to/dashboard/documents/put-several-documents-in-one-file/): Press ⋯ on a document’s card ▸ Add to package…, choose a package or A new package, and press Add: a copy goes in.
+- [New (+)](https://learn.jollify.app/how-to/dashboard/new/): Starts something: a presentation, report, website, virtual layout, VR presentation or note, empty or from a template. It also opens files you were sent.
+- [Start something new](https://learn.jollify.app/how-to/dashboard/new/start-something-new/): Press New (+) and choose a presentation, poster, report, website, virtual layout, VR presentation or note.
+- [Make a poster or flyer](https://learn.jollify.app/how-to/dashboard/new/make-a-poster-or-flyer/): Press New (+) ▸ Poster or flyer, choose a start and a paper size (A5, A4 or A3), then Make poster.
+- [Open a file someone sent me](https://learn.jollify.app/how-to/dashboard/new/open-a-file-someone-sent-me/): Press Open a file… next to New (or New ▸ Open a file…), and choose the file.
+- [Use my brand for something new](https://learn.jollify.app/how-to/dashboard/new/use-my-brand-for-something-new/): Press New (+), choose a presentation, report or website and a start, then choose your brand beside Look: it starts in your colours and fonts.
+- [In every editor](https://learn.jollify.app/how-to/everywhere/): How to… that works the same in several editors.
+- [Find the keyboard shortcuts](https://learn.jollify.app/how-to/everywhere/find-the-keyboard-shortcuts/): Help ▸ Keyboard shortcuts, or press ? when you are not typing.
+- [Save my work](https://learn.jollify.app/how-to/everywhere/save-my-work/): Your work is kept in this browser as you go: the bottom bar says Saved.
+- [Add a formula, such as a fraction](https://learn.jollify.app/how-to/everywhere/add-a-formula-such-as-a-fraction/): Press Insert on the top bar ▸ Formula…, choose In the sentence or On its own line, then pick one of your formulas or press New formula….
+- [Add sheet music](https://learn.jollify.app/how-to/everywhere/add-sheet-music/): Press Insert on the top bar ▸ Music…, then pick one of your tunes or press New music….
+- [Make a title in Word art](https://learn.jollify.app/how-to/everywhere/make-a-title-in-word-art/): Press Insert on the top bar ▸ Word art…, then pick one of yours or press New Word art….
+- [Undo a change](https://learn.jollify.app/how-to/everywhere/undo-a-change/): Press Undo on the top bar (or Ctrl+Z).
+- [Virtual layouts](https://learn.jollify.app/how-to/layout/): How to… on the virtual layouts screen.
+- [Outline](https://learn.jollify.app/how-to/layout/outline/): The storeys and the rooms on each. + Storey adds a floor above; + Storey below adds one under the ground.
+- [Add another storey](https://learn.jollify.app/how-to/layout/outline/add-another-storey/): Press + Storey in the Outline (or + Storey below, for under the ground).
+- [Plan](https://learn.jollify.app/how-to/layout/plan/): The floor plan, seen from above. Draw rooms, doors and walls on it with the tools along its top.
+- [Draw a room](https://learn.jollify.app/how-to/layout/plan/draw-a-room/): Press Insert on the plan’s tools, choose Room, and drag it out on the plan.
+- [Put in a door](https://learn.jollify.app/how-to/layout/plan/put-in-a-door/): Press Insert on the plan’s tools, choose Door, and drag it across a room’s side (or the side between two rooms).
+- [Hang a picture on a wall](https://learn.jollify.app/how-to/layout/plan/hang-a-picture-on-a-wall/): Press Insert on the plan’s tools ▸ Picture on a wall, and draw it just inside a room’s wall: it snaps along the wall, 1 m wide, facing into the room.
+- [Put up a sign in solid letters, from my Word art](https://learn.jollify.app/how-to/layout/plan/put-up-a-sign-in-solid-letters-from-my-word-art/): Press Insert on the plan’s tools, choose Furniture ▸ Word art, and drag along where the words should stand.
+- [Properties](https://learn.jollify.app/how-to/layout/properties/): The room, door or wall you chose: its name, size, colours and what is in it.
+- [Cover a room’s walls with brick, plaster or a picture](https://learn.jollify.app/how-to/layout/properties/cover-a-rooms-walls-with-brick-plaster-or-a-picture/): Click the room on the plan, then in its Properties, under Walls, press Picture…: choose one that comes with Jollify (brick, plaster, stone…) or From your files… for your own, and press Use it.
+- [Change a room’s name, size or colours](https://learn.jollify.app/how-to/layout/properties/change-a-rooms-name-size-or-colours/): Click the room on the plan (or in the Outline): its Properties show beside it.
+- [Scene](https://learn.jollify.app/how-to/layout/scene/): The place in 3D, built as you draw. Overview looks from above; Walk walks round at eye height.
+- [See it in 3D](https://learn.jollify.app/how-to/layout/scene/see-it-in-3d/): The scene beside the plan is built as you draw.
+- [Top bar](https://learn.jollify.app/how-to/layout/top/): Things for the whole layout: Insert, Undo and Redo, Help, Walk through and Export.
+- [Show it to visitors](https://learn.jollify.app/how-to/layout/top/show-it-to-visitors/): Press Walk through to visit it full screen, or Export to send it.
+- [Packages](https://learn.jollify.app/how-to/package/): How to… on the packages screen.
+- [Details](https://learn.jollify.app/how-to/package/details/): The chosen item’s title and picture, or the package’s own when nothing is chosen.
+- [Change an item’s title or picture](https://learn.jollify.app/how-to/package/details/change-an-items-title-or-picture/): Select it, and change them under Details.
+- [Items](https://learn.jollify.app/how-to/package/items/): What is in the package, in the order the Jollify app shows it. Drag to change the order; New group puts items under a heading.
+- [Add something to the package](https://learn.jollify.app/how-to/package/items/add-something-to-the-package/): On the Dashboard, press ⋯ on a document’s card ▸ Add to package….
+- [Put items under a heading](https://learn.jollify.app/how-to/package/items/put-items-under-a-heading/): Press New group, then drag items into it.
+- [Top bar](https://learn.jollify.app/how-to/package/top/): Download makes the file to send; it opens in the Jollify app.
+- [Make the file to send](https://learn.jollify.app/how-to/package/top/make-the-file-to-send/): Press Download.
+- [Presentations](https://learn.jollify.app/how-to/presentation/): How to… on the presentations screen.
+- [Animate (in the Style panel)](https://learn.jollify.app/how-to/presentation/animate/): How the thing you chose arrives on a press, its letters one by one if you like, and what a click on it does when you present.
+- [Make something appear on a click](https://learn.jollify.app/how-to/presentation/animate/make-something-appear-on-a-click/): Click it, then in the Style panel open Animate and choose how it comes in.
+- [Change the order things appear](https://learn.jollify.app/how-to/presentation/animate/change-the-order-things-appear/): Click anything on the slide, then in the Style panel open Animate: it lists what arrives on a press, in order.
+- [Make a title or Word art arrive a letter at a time](https://learn.jollify.app/how-to/presentation/animate/make-a-title-or-word-art-arrive-a-letter-at-a-time/): Click it on the slide, then in the Style panel open Animate and choose how it comes in with Reveal.
+- [Change each letter of a heading on its own](https://learn.jollify.app/how-to/presentation/animate/change-each-letter-of-a-heading-on-its-own/): Click the heading, then in the Style panel open Animate and choose Split into ▸ Letters.
+- [Make one thing show another when it is clicked](https://learn.jollify.app/how-to/presentation/animate/make-one-thing-show-another-when-it-is-clicked/): Click the thing people will click (a picture, say), then in the Style panel choose When clicked ▸ Show ▸ Pick on the slide…, and click what it should show.
+- [Make a 3D model play its own animation](https://learn.jollify.app/how-to/presentation/animate/make-a-3d-model-play-its-own-animation/): Click the model on the slide, then in the Style panel open Animate.
+- [Record your own animation](https://learn.jollify.app/how-to/presentation/animate/record-your-own-animation/): Click it, then in the Style panel open Animate and press Record.
+- [Make one slide flow into the next](https://learn.jollify.app/how-to/presentation/animate/make-one-slide-flow-into-the-next/): Give both slides the same heading, then click the first slide’s heading and press Auto-animate on the Style panel’s title bar.
+- [Designer](https://learn.jollify.app/how-to/presentation/designer/): Your slide as people will see it. Click anything on it to choose it, drag its handles to move or turn it, and double-click words to change them.
+- [Change the words on a slide](https://learn.jollify.app/how-to/presentation/designer/change-the-words-on-a-slide/): Double-click the words on the slide and type.
+- [Move, turn or resize something on a slide](https://learn.jollify.app/how-to/presentation/designer/move-turn-or-resize-something-on-a-slide/): Click it on the slide.
+- [Editor](https://learn.jollify.app/how-to/presentation/editor/): The same presentation as words you type. A line of three dashes, ---, starts a new slide, as between the slides already there; change either side and the other follows.
+- [Type the slides instead](https://learn.jollify.app/how-to/presentation/editor/type-the-slides-instead/): Press Write (or Split, to see the slides beside it).
+- [Keep lines apart: song words, addresses, poems](https://learn.jollify.app/how-to/presentation/editor/keep-lines-apart-song-words-addresses-poems/): Lines typed one under the other run together on the slide.
+- [Writing guide](https://learn.jollify.app/how-to/presentation/guide/): What you can write in the Editor, each with an example you can put in with one press.
+- [Find out what I can write](https://learn.jollify.app/how-to/presentation/guide/find-out-what-i-can-write/): Help ▸ Writing guide opens it beside the Editor.
+- [Notes](https://learn.jollify.app/how-to/presentation/notes/): What you want to say on each slide. Only you see them, in Present ▸ Presenter view.
+- [Add speaker notes](https://learn.jollify.app/how-to/presentation/notes/add-speaker-notes/): Open Notes under the slide and type.
+- [Outline](https://learn.jollify.app/how-to/presentation/outline/): Every slide, in order. Click one to show it, drag one to move it, and press ⋯ beside it to copy, delete or hide it.
+- [Add a slide](https://learn.jollify.app/how-to/presentation/outline/add-a-slide/): Press New slide at the bottom of the Outline.
+- [Delete several slides at once](https://learn.jollify.app/how-to/presentation/outline/delete-several-slides-at-once/): In the Outline, hold Ctrl and click each slide (or click the first and Shift-click the last; from the keys, Shift+↑ or ↓), then press Delete, or ⋯ ▸ Delete.
+- [Style panel](https://learn.jollify.app/how-to/presentation/style/): How the thing you chose on the slide looks. Style has its colours, fonts and sizes; Effects has see-through, shadows and turning. Advanced styles… at the bottom shows every style written out.
+- [Change colours, fonts or sizes](https://learn.jollify.app/how-to/presentation/style/change-colours-fonts-or-sizes/): Click the thing on the slide, then choose in the Style panel.
+- [Give something a shadow](https://learn.jollify.app/how-to/presentation/style/give-something-a-shadow/): Click it on the slide, then in the Style panel open Style ▸ Shadows and press Add text shadow (for words) or Add shadow (for the box round it).
+- [Cut a picture to a shape](https://learn.jollify.app/how-to/presentation/style/cut-a-picture-to-a-shape/): Click the picture on the slide, then in the Style panel open Style ▸ Spacing & size.
+- [Make something move, turn or fill in as the presentation goes on](https://learn.jollify.app/how-to/presentation/style/make-something-move-turn-or-fill-in-as-the-presentation-goes-on/): Click it on the slide, then Effects in the Style panel ▸ Follow the progress: Move across, Turn, Grow, Fade in, Uncover or Colour in, and which way.
+- [Top bar](https://learn.jollify.app/how-to/presentation/top/): Things for the whole presentation: Insert, Theme, Undo and Redo, Help, Present and Export.
+- [Add a picture, chart, table, video or quiz](https://learn.jollify.app/how-to/presentation/top/add-a-picture-chart-table-video-or-quiz/): Press Insert on the top bar and choose it.
+- [Start a video part-way through](https://learn.jollify.app/how-to/presentation/top/start-a-video-part-way-through/): Press Insert on the top bar ▸ Graphics ▸ Media…, press Cancel in your library, and paste a YouTube or Vimeo link with a time at its end: ?t=90 starts it 90 seconds in (YouTube’s Share ▸ Start at gives you one).
+- [Lay a slide out in columns](https://learn.jollify.app/how-to/presentation/top/lay-a-slide-out-in-columns/): Press Insert on the top bar and choose a layout under Slides: Two columns, Big numbers, Feature cards or Section, then press Insert.
+- [Put a quiz on a slide](https://learn.jollify.app/how-to/presentation/top/put-a-quiz-on-a-slide/): Press Insert on the top bar ▸ Interactive ▸ Quiz….
+- [Put a chart on a slide](https://learn.jollify.app/how-to/presentation/top/put-a-chart-on-a-slide/): Press Insert on the top bar ▸ Graphics ▸ Chart…, and press Insert.
+- [Show a shape that fills up as the presentation goes on](https://learn.jollify.app/how-to/presentation/top/show-a-shape-that-fills-up-as-the-presentation-goes-on/): Insert ▸ Shape ▸ Progress: a ring, pie, battery, thermometer, a line round the slide and more.
+- [Make things that follow the progress jump instead of glide](https://learn.jollify.app/how-to/presentation/top/make-things-that-follow-the-progress-jump-instead-of-glide/): Press Theme on the top bar ▸ Progress moves ▸ In steps.
+- [Change the look of every slide at once](https://learn.jollify.app/how-to/presentation/top/change-the-look-of-every-slide-at-once/): Press Theme on the top bar and choose a theme, an accent colour and fonts.
+- [Bring in a poster or sign from Publisher](https://learn.jollify.app/how-to/presentation/top/bring-in-a-poster-or-sign-from-publisher/): On the Dashboard, press New, then Open a file…, pick the Publisher file and choose Presentation.
+- [Stop the slides moving](https://learn.jollify.app/how-to/presentation/top/stop-the-slides-moving/): Press Theme on the top bar and tick Calm (no movement).
+- [Show or hide "3 of 9" on a tablet](https://learn.jollify.app/how-to/presentation/top/show-or-hide-3-of-9-on-a-tablet/): On a tablet or phone the slides show Back and Next at the sides and where you are, "3 of 9", at the foot.
+- [Show it to people](https://learn.jollify.app/how-to/presentation/top/show-it-to-people/): Press Present.
+- [Let my recorded talk play by itself](https://learn.jollify.app/how-to/presentation/top/let-my-recorded-talk-play-by-itself/): Record it first: More ways to present (beside Present) ▸ Record with my voice….
+- [Send it to someone or keep a copy](https://learn.jollify.app/how-to/presentation/top/send-it-to-someone-or-keep-a-copy/): Press Export: a PDF, a web page, a video, plain text, or a Jollify package to open in the Jollify app.
+- [Reports](https://learn.jollify.app/how-to/report/): How to… on the reports screen.
+- [Outline](https://learn.jollify.app/how-to/report/outline/): The report’s chapters, in order. Click one to go to it. The ⚙ at the top has the report’s settings: title, cover and paper.
+- [Go to a chapter](https://learn.jollify.app/how-to/report/outline/go-to-a-chapter/): Click it in the Outline: the Writer and the Pages both go to it.
+- [Set the title, cover and paper size](https://learn.jollify.app/how-to/report/outline/set-the-title-cover-and-paper-size/): Press ⚙ at the top of the Outline.
+- [Pages](https://learn.jollify.app/how-to/report/pages/): The report laid out as printed pages, as you write. Click something on them to style it; double-click words to change them.
+- [Change words on a page](https://learn.jollify.app/how-to/report/pages/change-words-on-a-page/): Double-click them on the Pages and type.
+- [Style panel](https://learn.jollify.app/how-to/report/style/): How the thing you chose on the page looks. Style has its colours, fonts and sizes; Effects has see-through, shadows and turning. Advanced styles… at the bottom shows every style written out.
+- [Change colours, fonts or sizes](https://learn.jollify.app/how-to/report/style/change-colours-fonts-or-sizes/): Click the thing on the Pages, then choose in the Style panel.
+- [Top bar](https://learn.jollify.app/how-to/report/top/): Things for the whole report: Insert, Theme, Undo and Redo, Help, and making a PDF.
+- [Add a callout, columns, a picture or a QR code](https://learn.jollify.app/how-to/report/top/add-a-callout-columns-a-picture-or-a-qr-code/): Press Insert on the top bar and choose it.
+- [Put a chart in a chapter](https://learn.jollify.app/how-to/report/top/put-a-chart-in-a-chapter/): Press Insert on the top bar ▸ Chart.
+- [Start a new page (a page break)](https://learn.jollify.app/how-to/report/top/start-a-new-page-a-page-break/): Press Insert on the top bar ▸ Heading on a new page: the printed pages start a new page at that heading.
+- [Make a PDF or print it](https://learn.jollify.app/how-to/report/top/make-a-pdf-or-print-it/): Press the arrow beside Print preview ▸ Print or save as PDF…, and choose Save as PDF as the printer.
+- [Bring in a report from Word](https://learn.jollify.app/how-to/report/top/bring-in-a-report-from-word/): On the Dashboard, press New, then Open a file…, and pick the Word document.
+- [Bring in a newsletter or leaflet from Publisher](https://learn.jollify.app/how-to/report/top/bring-in-a-newsletter-or-leaflet-from-publisher/): On the Dashboard, press New, then Open a file…, pick the Publisher file and choose Report.
+- [Writer](https://learn.jollify.app/how-to/report/writer/): The report as words you type. Each main heading starts a chapter.
+- [Write a chapter](https://learn.jollify.app/how-to/report/writer/write-a-chapter/): Click the chapter in the Outline and type in the Writer.
+- [VR presentations](https://learn.jollify.app/how-to/vr/): How to… on the vr presentations screen.
+- [Editor](https://learn.jollify.app/how-to/vr/editor/): The slides as words you type. Each heading starts a slide, and each slide is a platform you stand on.
+- [Add a platform](https://learn.jollify.app/how-to/vr/editor/add-a-platform/): Each slide is a platform in the scene: a new heading in the Editor is a new slide, and a platform appears for it.
+- [Keep lines apart on a card: song words, poems](https://learn.jollify.app/how-to/vr/editor/keep-lines-apart-on-a-card-song-words-poems/): Lines typed one under the other run together on the card.
+- [Add speaker notes or a quiz](https://learn.jollify.app/how-to/vr/editor/add-speaker-notes-or-a-quiz/): Speaker notes stay in the Editor for you: they aren’t shown in VR.
+- [Outline](https://learn.jollify.app/how-to/vr/outline/): The storeys and what stands on each. Plan… opens the floor plan, where the platforms are placed.
+- [Move a platform](https://learn.jollify.app/how-to/vr/outline/move-a-platform/): Press Plan… in the Outline, and drag the platform on the floor plan.
+- [Scene](https://learn.jollify.app/how-to/vr/scene/): The world round your slides, in 3D. Look round it as people will in a headset.
+- [Look round the scene](https://learn.jollify.app/how-to/vr/scene/look-round-the-scene/): Drag in the Scene to look round, as people will in a headset.
+- [Style panel](https://learn.jollify.app/how-to/vr/style/): How the thing you chose on a slide’s card looks. Style has its colours, fonts and sizes; Effects has see-through, shadows and turning. Advanced styles… at the bottom shows every style written out.
+- [Change the look of the cards](https://learn.jollify.app/how-to/vr/style/change-the-look-of-the-cards/): Each slide shows on a card on its platform: choose their colours, fonts and sizes in the Style panel.
+- [Top bar](https://learn.jollify.app/how-to/vr/top/): Things for the whole presentation: Insert (scenes too), Undo and Redo, Help and Export.
+- [Put a scene round the slides](https://learn.jollify.app/how-to/vr/top/put-a-scene-round-the-slides/): Insert ▸ Scene, and choose a ready-made scene.
+- [Make a 360° photo the scene](https://learn.jollify.app/how-to/vr/top/make-a-360-photo-the-scene/): Put the cursor in the slide, then Insert ▸ Scene ▸ 360° photo… and choose a photo from your files: one twice as wide as it is high, from a 360° camera or a phone’s panorama.
+- [Make the ## slides stand higher (or lower)](https://learn.jollify.app/how-to/vr/top/make-the-slides-stand-higher-or-lower/): A ## slide stands on a platform above its # slide.
+- [Show it in a headset](https://learn.jollify.app/how-to/vr/top/show-it-in-a-headset/): Use Export ▸ Put it online…, then open its address in the headset’s browser.
+- [Websites](https://learn.jollify.app/how-to/website/): How to… on the websites screen.
+- [Outline](https://learn.jollify.app/how-to/website/outline/): The website’s pages and what is on each. + Page adds a page; the ⚙ at the top has the site’s settings, the shop’s too.
+- [Add a page](https://learn.jollify.app/how-to/website/outline/add-a-page/): Press + Page in the Outline and give the page a name.
+- [Change the order of the menu](https://learn.jollify.app/how-to/website/outline/change-the-order-of-the-menu/): The menu lists the pages in the Outline’s order.
+- [Make a list of cards (your team, events, opening hours)](https://learn.jollify.app/how-to/website/outline/make-a-list-of-cards-your-team-events-opening-hours/): Press + List under Lists in the Outline, choose Team, Events, Opening hours or one of your own, and name it.
+- [Use the same kind of list in another website](https://learn.jollify.app/how-to/website/outline/use-the-same-kind-of-list-in-another-website/): Open the list under Lists in the Outline and press Save as an asset….
+- [Bring a list’s rows in from a spreadsheet (Excel or a .csv)](https://learn.jollify.app/how-to/website/outline/bring-a-lists-rows-in-from-a-spreadsheet-excel-or-a-csv/): Open the list under Lists in the Outline, then press Rows from a spreadsheet… and choose the file, or copy the rows in your spreadsheet and press Paste rows.
+- [Preview](https://learn.jollify.app/how-to/website/preview/): The page as visitors will see it. Click something to style it; double-click words to change them.
+- [Change words on a page](https://learn.jollify.app/how-to/website/preview/change-words-on-a-page/): Double-click them in the Preview and type.
+- [Style panel](https://learn.jollify.app/how-to/website/style/): How the thing you chose in the Preview looks. Style has its colours, fonts and sizes; Effects has see-through, shadows and turning. Advanced styles… at the bottom shows every style written out.
+- [Change colours, fonts or sizes](https://learn.jollify.app/how-to/website/style/change-colours-fonts-or-sizes/): Click the thing in the Preview, then choose in the Style panel.
+- [Top bar](https://learn.jollify.app/how-to/website/top/): Things for the whole website: Insert, Theme, Undo and Redo, Help, and Export to put it online.
+- [Add a picture or a 3D model](https://learn.jollify.app/how-to/website/top/add-a-picture-or-a-3d-model/): Press Insert on the top bar and choose it.
+- [Show a list’s cards on a page (your team, opening hours)](https://learn.jollify.app/how-to/website/top/show-a-lists-cards-on-a-page-your-team-opening-hours/): Put the cursor where they go, then press Insert on the top bar ▸ Cards from a list ▸ and choose the list: a card for each row.
+- [Sell something or take donations](https://learn.jollify.app/how-to/website/top/sell-something-or-take-donations/): In a shop website, Insert ▸ Something for sale… or Donation….
+- [Make a website from a Publisher newsletter](https://learn.jollify.app/how-to/website/top/make-a-website-from-a-publisher-newsletter/): On the Dashboard, press New, then Open a file…, pick the Publisher file and choose Website.
+- [Put the website online](https://learn.jollify.app/how-to/website/top/put-the-website-online/): Press Export ▸ Put it online…, or save it ready to upload to your own web host.
+- [Writer](https://learn.jollify.app/how-to/website/writer/): The page as words you type. Each heading under the title is a panel on the page.
+- [Type a page instead](https://learn.jollify.app/how-to/website/writer/type-a-page-instead/): Press Write (or Split).
+- [Tour of the screen](https://learn.jollify.app/screens/): What each part of each screen is for.
+- [The Dashboard](https://learn.jollify.app/screens/dashboard/): What each part of the Dashboard is for, and its tour.
+- [The presentation screen](https://learn.jollify.app/screens/presentation/): What each part of the presentation screen is for, and its tour.
+- [The report screen](https://learn.jollify.app/screens/report/): What each part of the report screen is for, and its tour.
+- [The website screen](https://learn.jollify.app/screens/website/): What each part of the website screen is for, and its tour.
+- [The virtual layout screen](https://learn.jollify.app/screens/layout/): What each part of the virtual layout screen is for, and its tour.
+- [The VR presentation screen](https://learn.jollify.app/screens/vr/): What each part of the VR presentation screen is for, and its tour.
+- [The package screen](https://learn.jollify.app/screens/package/): What each part of the package screen is for, and its tour.
+- [Writing guide](https://learn.jollify.app/writing/): What you can write in Jollify, with an example for each thing.
+- [The basics](https://learn.jollify.app/writing/basics/): The Markdown that works in every Jollify document, from headings and lists to blocks and shapes.
+- [Presentations](https://learn.jollify.app/writing/presentation/): How to write a presentation in Jollify, from the first slide to quizzes and charts.
+- [Reports](https://learn.jollify.app/writing/report/): How to write a printable report in Jollify, with chapters, callouts, footnotes and charts.
+- [Websites](https://learn.jollify.app/writing/website/): How to write the pages of a website in Jollify, and how the menu is made from them.
+- [VR presentations](https://learn.jollify.app/writing/vr/): How to write a presentation you stand inside, one platform per slide, in Jollify.
+- [Venues](https://learn.jollify.app/writing/venues/): How Jollify turns a floor plan into a 3D walk-through of a building.

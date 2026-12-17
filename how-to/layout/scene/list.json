@@ -1,0 +1,60 @@
+[
+  {
+    "id": "index",
+    "name": "Learn Jollify: Scene",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/layout/scene/index",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: Scene",
+      "description": "The place in 3D, built as you draw. Overview looks from above; Walk walks round at eye height."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "The place in 3D, built as you draw. Overview looks from above; Walk walks round at eye height.",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  },
+  {
+    "id": "see-it-in-3d",
+    "name": "Learn Jollify: See it in 3D",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/layout/scene/see-it-in-3d",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: See it in 3D",
+      "description": "The scene beside the plan is built as you draw."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "The scene beside the plan is built as you draw.",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  }
+]

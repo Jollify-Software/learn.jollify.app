@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="How to write a printable report in Jollify, with chapters, callouts, footnotes and charts.">
+    <title>Learn Jollify: Reports · Learn Jollify</title>
+    <link href="../../pagefind/pagefind-ui.css" rel="stylesheet">
+    <link href="../../styles.css" rel="stylesheet">
+    <script defer="" src="../../pagefind/pagefind-ui.js"></script>
+    <script defer="" src="../../site.js"></script>
+</head>
+
+<body>
+    <a class="skip" href="#main">Skip to the page</a>
+    <header class="site-header">
+        <a class="home" href="../../">Learn Jollify</a>
+        <nav aria-label="Sections">
+            <a href="../../how-to/">How to…</a>
+            <a href="../">Writing guide</a>
+        </nav>
+        <button class="search-open" type="button" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K /">Search <kbd>Ctrl K</kbd></button>
+    </header>
+    <dialog class="search" aria-label="Search">
+        <form method="dialog"><button class="search-close" type="submit">Close</button></form>
+        <div id="search-ui"></div>
+    </dialog>
+
+    <main id="main" data-pagefind-body="">
+<nav class="breadcrumbs" aria-label="Breadcrumbs"><ol><li><a href="../../">Learn</a></li><li><a href="../">Writing guide</a></li><li aria-current="page">Reports</li></ol></nav>
+<div class="doc-layout">
+    <article class="doc">
+        <h1>Reports</h1>
+        <p class="cheat-link" data-pagefind-ignore=""><a href="../../cheat-sheet/report/">Cheat sheet, to print</a></p>
+        <section class="section-1 section-reports" data-level="H1">
+
+<p>A report is a set of chapters, one Markdown file each, laid out as printed pages. Everything in
+<a href="../basics/">the basics</a> works here too. Each example below is real: in Jollify, Insert puts it in the chapter
+you are writing, at the cursor, and the Pages move to it.</p>
+<section class="section-1 section-chapters" data-level="H2">
+<h2 id="chapters">Chapters</h2>
+<p>Each <code>#</code> heading starts a chapter. Chapters run on, one after another, so short ones share a page.
+<code>##</code> and <code>###</code> headings go in the contents under it.</p>
+<pre><code class="markdown"># Our year
+
+## Highlights
+
+The harbour walks ran every weekend from April.
+</code></pre>
+<p><a href="https://jollify.app/app/#/report?example=report#chapters-chapters" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get a chapter, listed in the contents with "Highlights" under it. To start a chapter on a new page,
+choose Start on a new page in its ⋯ menu in the chapter list, or put <code>{.new-page}</code> on its <code>#</code> heading.</p>
+</section>
+<section class="section-2 section-a-page-that-isn-t-counted" data-level="H2">
+<h2 id="a-page-that-isn-t-counted">A page that isn't counted</h2>
+<p><code>{.uncounted}</code> on a chapter's heading puts it before the contents, with no page number: a welcome
+or a foreword.</p>
+<pre><code class="markdown"># Welcome {.uncounted}
+
+Thank you for reading our plan.
+</code></pre>
+<p><a href="https://jollify.app/app/#/report?example=report#a-page-that-isn-t-counted-a-page-that-isn-t-counted" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get a page before the contents, without a page number.</p>
+</section>
+<section class="section-3 section-a-kicker-and-a-lead" data-level="H2">
+<h2 id="a-kicker-and-a-lead">A kicker and a lead</h2>
+<p>A short line with <code>{.kicker}</code> above a heading is printed small and in capitals; a paragraph with
+<code>{.lead}</code> is printed larger, to open a chapter.</p>
+<pre><code class="markdown">Our promise {.kicker}
+
+# Free for everyone
+
+Every walk is free, and always will be. {.lead}
+</code></pre>
+<p><a href="https://jollify.app/app/#/report?example=report#a-kicker-and-a-lead-a-kicker-and-a-lead" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get a small capital line over the heading, and a larger first paragraph.</p>
+</section>
+<section class="section-4 section-a-callout" data-level="H2">
+<h2 id="a-callout">A callout</h2>
+<p>A <code>callout</code> block is a box that stands out from the text round it, for a key fact or a warning.</p>
+<pre><code class="markdown"># Safety
+
+::: callout
+Wear boots: the cliff path is muddy after rain.
+:::
+</code></pre>
+<p><a href="https://jollify.app/app/#/report?example=report#a-callout-a-callout" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get the sentence in a coloured box. A <code>banner</code> is a strip across the page, and a <code>card</code> a
+rounded panel:</p>
+<pre><code class="markdown">::: banner
+Summer camp is back: 4 to 8 August
+:::
+
+::: card
+**Volunteer of the year:** Sam, who ran the tuck shop every Saturday.
+:::
+</code></pre>
+<p>You get a coloured banner and a card, each styled by the report's theme. <code>::: card dark</code> gives a
+dark card.</p>
+</section>
+<section class="section-5 section-pictures-to-the-edge" data-level="H2">
+<h2 id="pictures-to-the-edge">Pictures to the edge</h2>
+<p>Add <code>{.bleed}</code> to a picture to run it out to the edges of the paper.</p>
+<pre><code class="markdown">![The team at the summer camp](https://jollify.app/images/logo.svg){.bleed}
+</code></pre>
+<p><a href="https://jollify.app/app/#/report?example=report#pictures-to-the-edge-pictures-to-the-edge" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get the picture across the full width of the page, with no white margin either side.</p>
+</section>
+<section class="section-6 section-text-in-columns" data-level="H2">
+<h2 id="text-in-columns">Text in columns</h2>
+<p>A <code>columns</code> block flows its text in columns across the page, as in a newsletter.</p>
+<pre><code class="markdown"># News
+
+:::: columns
+The new benches went in at the start of May, paid for by the summer fair.
+
+Volunteers painted them in the harbour's colours, and the school chose the names.
+::::
+</code></pre>
+<p><a href="https://jollify.app/app/#/report?example=report#text-in-columns-text-in-columns" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get the paragraphs set in two columns.</p>
+</section>
+<section class="section-7 section-numbered-promises" data-level="H2">
+<h2 id="numbered-promises">Numbered promises</h2>
+<p>A <code>pledges</code> block around a numbered list prints each item as a big numbered box; a <strong>bold</strong> start
+is the box's heading.</p>
+<pre><code class="markdown"># Our plan
+
+::: pledges
+1. **More walks.** Two a weekend from June.
+2. **Better paths.** The cliff path resurfaced.
+:::
+</code></pre>
+<p><a href="https://jollify.app/app/#/report?example=report#numbered-promises-numbered-promises" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get two large numbered boxes, each with a bold heading.</p>
+</section>
+<section class="section-8 section-shapes" data-level="H2">
+<h2 id="shapes">Shapes</h2>
+<p>Insert › Shape… puts your words on a shape, in a <code>shape</code> block. On its <strong>Built in</strong> tab, about 40 that come with
+Jollify go in with one click, as a picture.</p>
+</section>
+<section class="section-9 section-a-table-of-figures" data-level="H2">
+<h2 id="a-table-of-figures">A table of figures</h2>
+<p>A <code>figures</code> block around a table prints it as a table of figures: no grid, the numbers lined up on
+the right, the units above them.</p>
+<pre><code class="markdown"># Money
+
+::: figures units="£"
+| | 2025 | 2026 |
+|---|---:|---:|
+| Donations | 4,200 | 5,100 |
+| Grants | 2,000 | 2,500 |
+| **Total** | **6,200** | **7,600** |
+:::
+</code></pre>
+<p><a href="https://jollify.app/app/#/report?example=report#a-table-of-figures-a-table-of-figures" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get a clean table of figures with a total row under a double rule.</p>
+</section>
+<section class="section-10 section-charts" data-level="H2">
+<h2 id="charts">Charts</h2>
+<p>A chart is a table in a <code>chart</code> block, drawn when the report is built, so it prints sharply.
+Type it as below, or Insert the example here and change the rows.</p>
+<pre><code class="markdown"># Visitors
+
+::: chart line {title="Walkers each month"}
+| Month | Walkers |
+|-------|--------:|
+| April | 120 |
+| May   | 180 |
+| June  | 240 |
+:::
+</code></pre>
+<p><a href="https://jollify.app/app/#/report?example=report#charts-charts" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get a line chart in the report's colours.</p>
+</section>
+<section class="section-11 section-diagrams" data-level="H2">
+<h2 id="diagrams">Diagrams</h2>
+<p>A diagram is a process, an org chart, a timeline or a flowchart. Put its boxes in a <code>diagram</code>
+block, or keep them in a file and name it with <code>src=</code>, as in <code>::: diagram {src=assets/diagrams/team.json}</code>.</p>
+<pre><code class="markdown"># How joining works
+
+::: diagram {title="Joining"}
+{ "type": "process", "nodes": [ { "id": "a", "text": "Fill in the form" }, { "id": "b", "text": "Meet the team" }, { "id": "c", "text": "First shift" } ] }
+:::
+</code></pre>
+<p><a href="https://jollify.app/app/#/report?example=report#diagrams-diagrams" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get three steps joined by arrows, drawn in the report's colours and kept to a modest height on
+the page.</p>
+</section>
+<section class="section-12 section-formulas-and-music-in-a-report" data-level="H2">
+<h2 id="formulas-and-music-in-a-report">Formulas and music in a report</h2>
+<p>Insert › Formula… or Music… on the top bar puts one from your Assets tab where the cursor is, or
+makes a new one. Formulas and music in the basics below says how to make them, keep them and type
+them.</p>
+<pre><code class="markdown"># Our results
+
+Each bed is a circle, so its area is $\pi r^2$ where $r$ is half its width.
+</code></pre>
+<p><a href="https://jollify.app/app/#/report?example=report#formulas-and-music-in-a-report-formulas-and-music-in-a-report" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get the formulas drawn in the sentence, on the page and in the PDF.</p>
+</section>
+<section class="section-13 section-footnotes" data-level="H2">
+<h2 id="footnotes">Footnotes</h2>
+<p>Put <code>[^1]</code> where the note is called and <code>[^1]:</code> with its text anywhere in the chapter, as long as it's outside any <code>:::</code> block. The call can be inside one. <strong>Insert &gt; Footnote</strong> does this for you, and gives each footnote its own number.</p>
+<pre><code class="markdown"># Our year
+
+Walkers rose by half.[^1]
+
+[^1]: From the counts at the harbour gate.
+</code></pre>
+<p><a href="https://jollify.app/app/#/report?example=report#footnotes-footnotes" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get a small number after "half", and the note at the foot of that page.</p>
+</section>
+<section class="section-14 section-references" data-level="H2">
+<h2 id="references">References</h2>
+<p>Keep the report's sources in its <strong>References list</strong> (in the Outline): <strong>Import…</strong> a file from Zotero, Mendeley, EndNote or Google Scholar, or <strong>Type one in…</strong>. Then <strong>Insert &gt; For a paper &gt; Reference…</strong> finds one and puts it at the cursor, with a page if you give one. You can also type it: <code>[@smith2020]</code>, <code>[@smith2020, p. 12]</code> with a page, <code>[@smith2020; @jones2019]</code> for two, <code>@smith2020</code> for "Smith (2020) says", and <code>[-@smith2020]</code> for the year only.</p>
+<pre><code class="markdown"># Our year
+
+Walkers rose by half [@smith2020, p. 12].
+</code></pre>
+<p><a href="https://jollify.app/app/#/report?example=report#references-references" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get (Smith, 2020, p. 12), linked to its entry in the list of references at the end of the report. <strong>Report settings &gt; References</strong> chooses how they show (in the text, as footnotes, or numbered [1]), the style, and the list's heading, and whether it lists everything or only what's cited. <strong>Insert &gt; For a paper &gt; Bibliography here</strong> puts the list at the cursor instead of at the end.</p>
+</section>
+<section class="section-15 section-numbered-tables-and-pictures" data-level="H2">
+<h2 id="numbered-tables-and-pictures">Numbered tables and pictures</h2>
+<p>Give a table a caption and it is numbered: <strong>Insert &gt; Table</strong> asks for one and writes it under the table with a label. A picture with a caption gets one too. <strong>Insert &gt; For a paper &gt; Refer to…</strong> then finds it by its caption and writes <code>@tbl:</code> and the label where you're writing.</p>
+<pre><code class="markdown"># Visitors
+
+| Month | Walkers |
+| ----- | ------- |
+| May   | 1,200   |
+
+Table: Walkers by month {#tbl:walkers-by-month}
+
+Most came in May (@tbl:walkers-by-month).
+</code></pre>
+<p><a href="https://jollify.app/app/#/report?example=report#numbered-tables-and-pictures-numbered-tables-and-pictures" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get "<strong>Table 1.</strong> Walkers by month" with the table, and "Table 1" in the sentence, linked to the table. Move tables around and the numbers follow.</p>
+</section>
+<section class="section-16 section-a-paper-title-authors-abstract-and-numbered-headings" data-level="H2">
+<h2 id="a-paper-title-authors-abstract-and-numbered-headings">A paper: title, authors, abstract and numbered headings</h2>
+<p>In <strong>Report settings</strong>, add the authors (a name, where they work and an email; put <code>;</code> between two places), the date
+and keywords. Choose <strong>Cover layout &gt; No cover: the title, authors and date at the top of page 1</strong>, and tick <strong>Number the
+headings</strong>. <strong>Insert &gt; For a paper &gt; Abstract</strong> writes the abstract: put it first in the first chapter, above its heading, and it sits
+under the title. <strong>Insert &gt; For a paper &gt; Appendix</strong> starts a chapter lettered A, B and so on.</p>
+<pre><code class="markdown">::: abstract
+We asked forty walkers how often they walk, and what changed.
+:::
+
+# Introduction
+
+The method is in @sec:method.
+
+## Method {#sec:method}
+
+## Thanks {.unnumbered}
+</code></pre>
+<p><a href="https://jollify.app/app/#/report?example=report#a-paper-title-authors-abstract-and-numbered-headings-a-paper-title-authors-abstract-and-numbered-headings" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get "1 Introduction" and "1.1 Method", and "Section 1.1" in the sentence. <code>{.unnumbered}</code> leaves a heading without
+a number. The contents shows the numbers too.</p>
+<p><strong>New &gt; Report &gt; From a template &gt; Scientific paper</strong> starts you with all of this, in two columns, with a figure, a
+table, an equation and three example references to replace with your own.</p>
+</section>
+<section class="section-17 section-two-columns" data-level="H2">
+<h2 id="two-columns">Two columns</h2>
+<p>In <strong>Report settings</strong>, choose <strong>Columns &gt; Two columns</strong>. The chapters flow on down the columns and across the pages;
+the title, the abstract and anything wide go across both. <strong>Insert &gt; Picture…</strong> and <strong>Insert &gt; Table</strong> then offer
+<strong>Across both columns</strong>, which writes <code>.wide</code>:</p>
+<pre><code class="markdown">![A map of the routes](https://jollify.app/images/logo.svg){#fig:routes .wide}
+
+The routes along the seafront and the cliff path. {.caption}
+</code></pre>
+<p><a href="https://jollify.app/app/#/report?example=report#two-columns-two-columns" class="try" target="_blank">Try it in Jollify</a></p>
+<p>An equation with a label shows its number at the right, "(1)":</p>
+<pre><code class="markdown">$$
+\Delta r = r_{\text{end}} - r_{\text{start}}
+$$ {#eq:change}
+</code></pre>
+</section>
+<section class="section-18 section-an-index" data-level="H2">
+<h2 id="an-index">An index</h2>
+<p>Choose words in the Writer, then <strong>Insert &gt; For a paper &gt; Add to index…</strong>. They go in the index as they are, or under
+the entry you type: write <code>routes &gt; cliff path</code> to put them under "routes". On the pages they look the same as before.
+<strong>Insert &gt; For a paper &gt; Index here</strong> puts the index where you're writing, on a page of its own: the entries in
+alphabetical order under their letters, in two columns, each with the pages its words are on ("12, 14–16"), and each
+page a link. "See" and "see also" entries are typed for now:</p>
+<pre><code class="markdown">The [seafront]{.ix} is the most walked route, and [the cliff path]{ix="routes!cliff path"} the least.
+The [promenade]{ix="promenade" ix-see="seafront"} is the same walk.
+
+# Index {.unnumbered .new-page}
+
+::: index
+:::
+</code></pre>
+<p><a href="https://jollify.app/app/#/report?example=report#an-index-an-index" class="try" target="_blank">Try it in Jollify</a></p>
+</section>
+<section class="section-19 section-a-form-to-fill-in" data-level="H2">
+<h2 id="a-form-to-fill-in">A form to fill in</h2>
+<p><strong>Insert &gt; Form field…</strong> puts a box to write in where you're writing: give it the words beside it and choose what kind
+it is: a line of words, several lines, an email address, a phone number, a number, a date, a tick box, a choice (a tick
+box for each answer: type the answers with a comma between them) or a signature. On paper each is a box sized for
+handwriting; on screen it can be typed into.</p>
+<pre><code class="markdown">Full name: [ ]{.field name=full-name}
+
+[ ]{.field type=check name=consent} I agree to take part.
+
+Town [ ]{.field type=choice name=town choices="Felixstowe, Southwold"}
+</code></pre>
+<p><a href="https://jollify.app/app/#/report?example=report#a-form-to-fill-in-a-form-to-fill-in" class="try" target="_blank">Try it in Jollify</a></p>
+</section>
+<section class="section-20 section-a-new-page" data-level="H2">
+<h2 id="a-new-page">A new page</h2>
+<p><code>{.new-page}</code> on a heading starts it on a new page: on a <code>#</code> heading, the chapter; on a <code>##</code> or <code>###</code>, inside the
+same chapter.</p>
+<pre><code class="markdown"># Costs
+
+The summary comes first.
+
+## The details {.new-page}
+
+Line by line.
+</code></pre>
+<p><a href="https://jollify.app/app/#/report?example=report#a-new-page-a-new-page" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get "The details" at the top of a new page.</p>
+</section>
+<section class="section-21 section-a-coloured-page" data-level="H2">
+<h2 id="a-coloured-page">A coloured page</h2>
+<p><code>page-background=</code> on a chapter's <code>#</code> heading colours its pages from edge to edge, and <code>page-color=</code> colours its
+words. Give a colour's name or its code. A chapter in colour starts on a page of its own.</p>
+<pre><code class="markdown"># Welcome {page-background=#1f3a5f page-color=white}
+
+Thank you for reading our plan.
+</code></pre>
+<p><a href="https://jollify.app/app/#/report?example=report#a-coloured-page-a-coloured-page" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get a navy page with white words, and the chapter after it starts on a new page.</p>
+</section>
+<section class="section-22 section-a-video" data-level="H2">
+<h2 id="a-video">A video</h2>
+<p>Paper can't play a video, so a YouTube or Vimeo link prints as its title, with its address in a footnote at
+the foot of the page. Both are links in a PDF or on screen. With no title it prints the address alone, on the line.</p>
+<pre><code class="markdown">![video: The lake walk](https://youtu.be/dQw4w9WgXcQ)
+</code></pre>
+<p><a href="https://jollify.app/app/#/report?example=report#a-video-a-video" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get "The lake walk", and the video's address at the foot of the page. To let people scan it from the
+page, turn on <strong>A QR code beside each video</strong> in Report settings: every video gets one, and it's off until
+you do. It's the <code>VideoQr: true</code> line in the settings file.</p>
+<p>For one video to differ from the rest, put <code>{.qr}</code> or <code>{.no-qr}</code> straight after its line:</p>
+<pre><code class="markdown">![video: The lake walk](https://youtu.be/dQw4w9WgXcQ){.qr}
+</code></pre>
+</section>
+<section class="section-23 section-a-qr-code" data-level="H2">
+<h2 id="a-qr-code">A QR code</h2>
+<p>A <code>qr</code> block with a web address prints a QR code people can scan with a phone.</p>
+<pre><code class="markdown"># Join us
+
+::: qr https://jollify.app
+:::
+</code></pre>
+<p><a href="https://jollify.app/app/#/report?example=report#a-qr-code-a-qr-code" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get a QR code that opens the address.</p>
+</section>
+<section class="section-24 section-moving-between-pages-on-a-phone" data-level="H2">
+<h2 id="moving-between-pages-on-a-phone">Moving between pages on a phone</h2>
+<p>On a narrow screen the Pages give up the row of small pages, so each page gets the whole width. Use the
+arrows above the page to go to the page before or after, or choose a page from the list between them.</p>
+</section>
+<section class="section-25 section-styling-something-on-the-page" data-level="H2">
+<h2 id="styling-something-on-the-page">Styling something on the page</h2>
+<p>Click anything on the Pages to get its tools, then Style for its colours, font, size and border. Your
+Markdown stays as you wrote it: the style is kept beside it, and stays with that block when you add
+or remove text around it. If you delete the block, its style waits under Unattached styles in case you
+bring the block back.</p>
+<p>You can also move and turn a block with the handles on its toolbar. <strong>A moved block still leaves its
+gap</strong>: the text around it stays where it was, so a moved block can sit on top of other words. It stops
+at the edge of the page, so it can always be clicked again. Reset puts it back.</p>
+<p>A paragraph that runs across two pages can be styled and moved here, but its words change in the Writer.</p>
+<p>A report is for paper, so a 3D model, a quiz or falling particles copied in from a presentation won't work
+here: the model and the particles show as nothing, and a quiz is a plain list with its answer ticked. Click
+one and its tool takes you to it in the Writer. A video prints as its title and a link: see "A video".</p>
+</section>
+<section class="section-26 section-a-theme-for-the-whole-report" data-level="H2">
+<h2 id="a-theme-for-the-whole-report">A theme for the whole report</h2>
+<p><strong>Report settings</strong> has a <strong>Theme</strong> gallery: <strong>None</strong> keeps the report's plain look, then come the built-in themes
+(Harbour, Meadow, Ember and Slate) and any you've made. In the Outline, <strong>Theme</strong> under <strong>Look</strong> opens the same place,
+and <strong>Brand</strong> puts your organisation's colours, fonts and logo on top. To make your own theme, go to the <strong>Assets</strong> tab
+on the home page and choose <strong>New</strong> under Themes. The same theme works on presentations and websites too.</p>
+</section>
+<section class="section-27 section-from-a-word-document" data-level="H2">
+<h2 id="from-a-word-document">From a Word document</h2>
+<p>A report you already have in Word comes in as it is: on the Dashboard, choose <strong>New</strong>, then <strong>Open a file…</strong> and pick
+the <code>.docx</code> (or drop it on the Dashboard). Each Heading 1 becomes a chapter, and its words, lists, tables, pictures,
+links and footnotes come with it. The report's theme decides the look. A list of things to check opens beside the
+report, naming anything that didn't come across exactly, such as a text box or a comment. An older Word file (<code>.doc</code>)
+has to be saved as a <code>.docx</code> in Word first.</p>
+</section>
+<section class="section-28 section-from-a-publisher-file" data-level="H2">
+<h2 id="from-a-publisher-file">From a Publisher file</h2>
+<p>A newsletter, bulletin, leaflet or flyer made in Microsoft Publisher comes in too: choose <strong>New</strong>, then <strong>Open a
+file…</strong> and pick the <code>.pub</code> (or drop it on the Dashboard), then <strong>Report</strong>. Each Publisher page becomes a page of the
+report. <strong>Keep the look</strong> keeps each page as it was laid out, with its boxes, pictures, colours and fonts in place;
+<strong>Use a Jollify theme</strong> keeps the words and pictures in reading order and lets the theme lay them out. The list of
+things to check names anything that didn't come across, such as WordArt or a font this computer hasn't got.</p>
+</section>
+<section class="section-29 section-title-description-and-author-in-a-package" data-level="H2">
+<h2 id="title-description-and-author-in-a-package">Title, description and author in a package</h2>
+<p>The first time you choose <strong>Export</strong>, then <strong>Jollify package…</strong>, Jollify asks for the report's details. On
+<strong>This item</strong>: its title, a description (Jollify shows it under the title when the package is opened), the
+author, a version and a language, and a thumbnail: a picture the report uses, or one from disk. On
+<strong>Package</strong>: the same for the <code>.jollify</code> file as a whole. <strong>Details…</strong> in the logo menu changes them later.
+The title and author are the report's settings too, and the dialog offers to write them there; the
+description stays in the package.</p>
+<p>To put the report in a package with other documents, open its <strong>⋯</strong> menu on Documents and choose <strong>Add to
+package…</strong> (see "Put several decks in one package" in the presentation guide: a package takes reports,
+websites and venues too). The package keeps its own copy; <strong>Play</strong> in the package editor shows it.</p>
+</section>
+</section>
+
+        <p class="updated">Updated 2026-12-16</p>
+        <nav class="prev-next" aria-label="Previous and next">
+            <a class="prev" rel="prev" href="../presentation/">← Presentations</a>
+            <a class="next" rel="next" href="../website/">Websites →</a>
+        </nav>
+    </article>
+    <details class="on-this-page" open="" data-pagefind-ignore="">
+        <summary>On this page</summary>
+        <ul>
+            <li><a href="#chapters">Chapters</a></li>
+            <li><a href="#a-page-that-isn-t-counted">A page that isn't counted</a></li>
+            <li><a href="#a-kicker-and-a-lead">A kicker and a lead</a></li>
+            <li><a href="#a-callout">A callout</a></li>
+            <li><a href="#pictures-to-the-edge">Pictures to the edge</a></li>
+            <li><a href="#text-in-columns">Text in columns</a></li>
+            <li><a href="#numbered-promises">Numbered promises</a></li>
+            <li><a href="#shapes">Shapes</a></li>
+            <li><a href="#a-table-of-figures">A table of figures</a></li>
+            <li><a href="#charts">Charts</a></li>
+            <li><a href="#diagrams">Diagrams</a></li>
+            <li><a href="#formulas-and-music-in-a-report">Formulas and music in a report</a></li>
+            <li><a href="#footnotes">Footnotes</a></li>
+            <li><a href="#references">References</a></li>
+            <li><a href="#numbered-tables-and-pictures">Numbered tables and pictures</a></li>
+            <li><a href="#a-paper-title-authors-abstract-and-numbered-headings">A paper: title, authors, abstract and numbered headings</a></li>
+            <li><a href="#two-columns">Two columns</a></li>
+            <li><a href="#an-index">An index</a></li>
+            <li><a href="#a-form-to-fill-in">A form to fill in</a></li>
+            <li><a href="#a-new-page">A new page</a></li>
+            <li><a href="#a-coloured-page">A coloured page</a></li>
+            <li><a href="#a-video">A video</a></li>
+            <li><a href="#a-qr-code">A QR code</a></li>
+            <li><a href="#moving-between-pages-on-a-phone">Moving between pages on a phone</a></li>
+            <li><a href="#styling-something-on-the-page">Styling something on the page</a></li>
+            <li><a href="#a-theme-for-the-whole-report">A theme for the whole report</a></li>
+            <li><a href="#from-a-word-document">From a Word document</a></li>
+            <li><a href="#from-a-publisher-file">From a Publisher file</a></li>
+            <li><a href="#title-description-and-author-in-a-package">Title, description and author in a package</a></li>
+        </ul>
+    </details>
+</div>
+    </main>
+
+    <footer class="site-footer">© Jollify Software 2026</footer>
+
+
+</body></html>

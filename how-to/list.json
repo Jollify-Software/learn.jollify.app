@@ -1,0 +1,31 @@
+[
+  {
+    "id": "index",
+    "name": "Learn Jollify: How to\u2026",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/index",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: How to\u2026",
+      "description": "Answers to what people ask, screen by screen, in plain words."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "Answers to what people ask, screen by screen, in plain words.",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  }
+]

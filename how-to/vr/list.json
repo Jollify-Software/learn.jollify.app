@@ -1,0 +1,31 @@
+[
+  {
+    "id": "index",
+    "name": "Learn Jollify: VR presentations",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/vr/index",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: VR presentations",
+      "description": "How to\u2026 on the vr presentations screen."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "How to\u2026 on the vr presentations screen.",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  }
+]

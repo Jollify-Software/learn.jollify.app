@@ -1,0 +1,60 @@
+[
+  {
+    "id": "add-speaker-notes",
+    "name": "Learn Jollify: Add speaker notes",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/presentation/notes/add-speaker-notes",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: Add speaker notes",
+      "description": "Open Notes under the slide and type."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "Open Notes under the slide and type.",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  },
+  {
+    "id": "index",
+    "name": "Learn Jollify: Notes",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/presentation/notes/index",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: Notes",
+      "description": "What you want to say on each slide. Only you see them, in Present \u25B8 Presenter view."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "What you want to say on each slide. Only you see them, in Present \u25B8 Presenter view.",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  }
+]
