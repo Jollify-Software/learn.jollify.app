@@ -36,6 +36,12 @@ a { color: var(--link); }
 .site-header a { color: ivory; }
 .site-header .home { font-family: Oswald, system-ui, sans-serif; font-size: 1.3rem; text-decoration: none; }
 .site-header nav { display: flex; gap: 16px; flex-wrap: wrap; }
+.site-header .site-links { display: flex; gap: 16px; align-items: center; margin-left: auto; }
+.site-header .open-app { padding: 6px 14px; border-radius: 6px; background: ivory; color: var(--cyan); font-weight: 600; text-decoration: none; }
+.site-header .open-app:hover, .site-header .open-app:focus-visible { background: #fff; }
+.site-links + .search-open { margin-left: 0; }
+@media (max-width: 600px) { .site-header .site-links a:not(.open-app) { display: none; } }
+.site-footer { display: flex; gap: 8px 20px; flex-wrap: wrap; justify-content: center; }
 .site-footer { padding: 16px 24px; color: var(--muted); font-size: 14px; text-align: center; border-top: 1px solid var(--rule); }
 
 main { max-width: 72rem; margin: 0 auto; padding: 16px 24px 48px; }
