@@ -27,8 +27,8 @@ How the thing you chose arrives on a press, its letters one by one if you like, 
 
 ## Related
 
-- [Make a title or Word art arrive a letter at a time](how-to/presentation/animate/make-a-title-or-word-art-arrive-a-letter-at-a-time/)
 - [Change each letter of a heading on its own](how-to/presentation/animate/change-each-letter-of-a-heading-on-its-own/)
 - [Make one thing show another when it is clicked](how-to/presentation/animate/make-one-thing-show-another-when-it-is-clicked/)
 - [Make a 3D model play its own animation](how-to/presentation/animate/make-a-3d-model-play-its-own-animation/)
 - [Record your own animation](how-to/presentation/animate/record-your-own-animation/)
+- [Move something along a path](how-to/presentation/animate/move-something-along-a-path/)

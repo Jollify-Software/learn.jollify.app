@@ -44,6 +44,7 @@ How the thing you chose arrives on a press, its letters one by one if you like, 
 - [Make a 3D model play its own animation](how-to/presentation/animate/make-a-3d-model-play-its-own-animation/)
 - [Record your own animation](how-to/presentation/animate/record-your-own-animation/)
 - [Make one slide flow into the next](how-to/presentation/animate/make-one-slide-flow-into-the-next/)
+- [Move something along a path](how-to/presentation/animate/move-something-along-a-path/)
 
 ## Notes
 

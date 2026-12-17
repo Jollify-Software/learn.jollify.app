@@ -65,6 +65,7 @@
 - [Make a 3D model play its own animation](https://learn.jollify.app/how-to/presentation/animate/make-a-3d-model-play-its-own-animation/): Click the model on the slide, then in the Style panel open Animate.
 - [Record your own animation](https://learn.jollify.app/how-to/presentation/animate/record-your-own-animation/): Click it, then in the Style panel open Animate and press Record.
 - [Make one slide flow into the next](https://learn.jollify.app/how-to/presentation/animate/make-one-slide-flow-into-the-next/): Give both slides the same heading, then click the first slide’s heading and press Auto-animate on the Style panel’s title bar.
+- [Move something along a path](https://learn.jollify.app/how-to/presentation/animate/move-something-along-a-path/): Click it, then in the Style panel open Animate and press Move along a path.
 - [Designer](https://learn.jollify.app/how-to/presentation/designer/): Your slide as people will see it. Click anything on it to choose it, drag its handles to move or turn it, and double-click words to change them.
 - [Change the words on a slide](https://learn.jollify.app/how-to/presentation/designer/change-the-words-on-a-slide/): Double-click the words on the slide and type.
 - [Move, turn or resize something on a slide](https://learn.jollify.app/how-to/presentation/designer/move-turn-or-resize-something-on-a-slide/): Click it on the slide.

@@ -232,6 +232,35 @@
     "onPage": false
   },
   {
+    "id": "move-something-along-a-path",
+    "name": "Learn Jollify: Move something along a path",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/presentation/animate/move-something-along-a-path",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: Move something along a path",
+      "description": "Click it, then in the Style panel open Animate and press Move along a path."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "Click it, then in the Style panel open Animate and press Move along a path.",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  },
+  {
     "id": "record-your-own-animation",
     "name": "Learn Jollify: Record your own animation",
     "image": null,
