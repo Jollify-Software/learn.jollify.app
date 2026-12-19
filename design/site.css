@@ -231,6 +231,7 @@ figcaption { font-size: .88rem; color: var(--muted); margin-top: 8px; }
     --juel-primary: var(--primary); --juel-primary-text: var(--on-primary); --juel-font: var(--font); --juel-radius: 10px; --juel-radius-md: 10px;
     --juel-raised: var(--surface); --juel-surface: var(--surface); --juel-text: var(--text); --juel-text-muted: var(--muted); --juel-border: var(--line);
     --juel-focus: var(--focus); --juel-image-map-ring: var(--accent); --juel-image-map-label-bg: var(--plum); --juel-image-map-label-text: #fff;
+    --juel-image-map-number-bg: var(--accent); --juel-image-map-number-text: #2b2433;
 }
 juel-image-map:not(:defined) { display: none; }
 juel-image-map:defined + img.map-fallback, .stepper-frame.has-map > img { display: none; }

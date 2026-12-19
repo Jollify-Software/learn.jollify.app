@@ -31,7 +31,7 @@ This tour takes five minutes.
 Three rooms, one for each century.
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/vr?example=vr#slides-are-headings-slides-are-headings){.try}
+[Try it in Jollify](https://jollify.app/app/#/vr?example=vr#slides-are-headings){.try}
 
 
 You get two platforms, "Welcome" first, with a card on each.
@@ -55,7 +55,7 @@ The smallest planet.
 The hottest planet.
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/vr?example=vr#sub-slides-sub-slides){.try}
+[Try it in Jollify](https://jollify.app/app/#/vr?example=vr#sub-slides){.try}
 
 
 You get "The planets", then Mercury and Venus beside each other just past it.
@@ -75,7 +75,7 @@ Hardly any sunlight reaches down here.
 This is where most of the animals live.
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/vr?example=vr#choose-a-height-choose-a-height){.try}
+[Try it in Jollify](https://jollify.app/app/#/vr?example=vr#choose-a-height){.try}
 
 
 You get the first platform on the ground and the second two levels up. The `{level=2}` does not show
@@ -95,7 +95,7 @@ short: it is read standing up, from a metre away.
 Entry is *free*.
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/vr?example=vr#what-goes-on-a-card-what-goes-on-a-card){.try}
+[Try it in Jollify](https://jollify.app/app/#/vr?example=vr#what-goes-on-a-card){.try}
 
 
 You get a card with a two-line list and a sentence under it.
@@ -121,7 +121,7 @@ The Sun holds nearly all of the Solar System's mass.
 Our newest room.
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/vr?example=vr#a-scene-for-a-slide-a-scene-for-a-slide){.try}
+[Try it in Jollify](https://jollify.app/app/#/vr?example=vr#a-scene-for-a-slide){.try}
 
 
 You get the Sun and planets round the first platform, and a room round the second.
@@ -139,7 +139,7 @@ it is high. While the viewer stands on that platform, the photo is all round the
 Listen to the waves.
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/vr?example=vr#a-360-photo-round-a-slide-a-360-photo-round-a-slide){.try}
+[Try it in Jollify](https://jollify.app/app/#/vr?example=vr#a-360-photo-round-a-slide){.try}
 
 
 You get a platform with the beach all round it. The photo travels with the presentation when you

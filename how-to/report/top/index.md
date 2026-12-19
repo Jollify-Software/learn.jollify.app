@@ -3,13 +3,13 @@ pagetitle: "Top bar"
 pageurl: "https://learn.jollify.app/how-to/report/top/"
 pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "Top bar"
-description: "Things for the whole report: Insert, Theme, Undo and Redo, Help, and making a PDF."
+description: "Things for the whole report: Insert, Undo and Redo, Help, and making a PDF."
 template: writing
 ---
 
 # Top bar
 
-Things for the whole report: Insert, Theme, Undo and Redo, Help, and making a PDF.
+Things for the whole report: Insert, Undo and Redo, Help, and making a PDF.
 
 <div class="card-grid small"><a class="card" href="../../../how-to/report/top/add-a-callout-columns-a-picture-or-a-qr-code/"><img loading="lazy" src="../../../steps/report-insert/step-1-800.webp" alt="Press Insert on the top bar and choose a callout." width="1200" height="750"><div class="card-body"><h3>Add a callout, columns, a picture or a QR code</h3></div></a><a class="card" href="../../../how-to/report/top/put-a-chart-in-a-chapter/"><img loading="lazy" src="../../../steps/report-chart/step-1-800.webp" alt="Press Insert on the top bar…" width="1200" height="750"><div class="card-body"><h3>Put a chart in a chapter</h3></div></a><a class="card" href="../../../how-to/report/top/start-a-new-page-a-page-break/"><img loading="lazy" src="../../../steps/report-new-page/step-1-800.webp" alt="Press Insert on the top bar…" width="1200" height="750"><div class="card-body"><h3>Start a new page (a page break)</h3></div></a><a class="card card-text" href="../../../how-to/everywhere/add-a-formula-such-as-a-fraction/"><div class="card-body"><h3>Add a formula, such as a fraction</h3></div></a><a class="card card-text" href="../../../how-to/everywhere/add-sheet-music/"><div class="card-body"><h3>Add sheet music</h3></div></a><a class="card" href="../../../how-to/everywhere/make-a-title-in-word-art/"><img loading="lazy" src="../../../steps/word-art/step-1-800.webp" alt="Press Insert on the top bar." width="1200" height="750"><div class="card-body"><h3>Make a title in Word art</h3></div></a><a class="card" href="../../../how-to/report/top/make-a-pdf-or-print-it/"><img loading="lazy" src="../../../steps/report-pdf/step-1-800.webp" alt="Print preview shows it page by page, in a new window." width="1200" height="750"><div class="card-body"><h3>Make a PDF or print it</h3></div></a><a class="card card-text" href="../../../how-to/report/top/bring-in-a-report-from-word/"><div class="card-body"><h3>Bring in a report from Word</h3></div></a><a class="card card-text" href="../../../how-to/report/top/bring-in-a-newsletter-or-leaflet-from-publisher/"><div class="card-body"><h3>Bring in a newsletter or leaflet from Publisher</h3></div></a><a class="card" href="../../../how-to/everywhere/undo-a-change/"><img loading="lazy" src="../../../steps/undo/step-1-800.webp" alt="Say you change something…" width="1200" height="750"><div class="card-body"><h3>Undo a change</h3></div></a></div>
 

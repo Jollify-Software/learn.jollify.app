@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-16"
+updated: "2026-12-18"
 pagetitle: "Save my work"
 pageurl: "https://learn.jollify.app/how-to/everywhere/save-my-work/"
 pageimage: "https://learn.jollify.app/media/saved.png"
@@ -10,13 +10,13 @@ order: 0
 orders: { presentation: 0, report: 0, website: 0, layout: 0, vr: 0 }
 demos: { presentation: saved, report: report-saved, website: website-saved, layout: layout-saved, vr: vr-saved }
 applies: [browser, windows, android]
-description: "Your work is kept in this browser as you go: the bottom bar says Saved."
+description: "Your work is kept in this browser as you go: you don’t need to press anything."
 template: writing
 ---
 
 # Save my work
 
-Your work is kept in this browser as you go: the bottom bar says Saved. To keep a copy somewhere else, or send it to someone, use Export.
+Your work is kept in this browser as you go: you don’t need to press anything. To keep a copy somewhere else, or send it to someone, use Export.
 
 ## In a presentation
 

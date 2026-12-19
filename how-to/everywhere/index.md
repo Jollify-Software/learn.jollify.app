@@ -5,7 +5,7 @@ pageimage: "https://learn.jollify.app/images/share-card.png"
 title: "In every editor"
 description: "How to… that works the same in several editors."
 template: writing
-order: 7
+order: 8
 ---
 
 # In every editor

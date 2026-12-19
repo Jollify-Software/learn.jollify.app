@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-16"
+updated: "2026-12-18"
 pagetitle: "Websites"
 pageurl: "https://learn.jollify.app/writing/website/"
 pageimage: "https://learn.jollify.app/images/share-card.png"
@@ -37,7 +37,7 @@ order: 2
 We are a small team in the village.
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/site?example=website#a-page-s-title-and-order-a-page-s-title-and-order){.try}
+[Try it in Jollify](https://jollify.app/app/#/site?example=website#a-page-s-title-and-order){.try}
 
 
 You get a page called "About us", second in the site's menu. The page's file name becomes its web
@@ -58,7 +58,7 @@ parent: Our menu
 # Cakes
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/site?example=website#menus-menus){.try}
+[Try it in Jollify](https://jollify.app/app/#/site?example=website#menus){.try}
 
 
 You get a "Cakes" item grouped under "Our menu". A page with `menu: false` is still built and can be
@@ -81,7 +81,7 @@ Walks, talks and a summer fair.
 Saturdays, ten till four.
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/site?example=website#panels-panels){.try}
+[Try it in Jollify](https://jollify.app/app/#/site?example=website#panels){.try}
 
 
 You get two panels; a link to `#times` jumps to the second.
@@ -96,7 +96,7 @@ Link to another page by its file name, without the `.md`. A web address links ou
 See [who we are](about/) or email [hello@example.com](mailto:hello@example.com).
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/site?example=website#links-to-your-other-pages-links-to-your-other-pages){.try}
+[Try it in Jollify](https://jollify.app/app/#/site?example=website#links-to-your-other-pages){.try}
 
 
 You get a link to the About page, and one that opens an email to you. Jollify writes the email
@@ -114,7 +114,7 @@ All our cakes are made on site.[^1]
 [^1]: Apart from the gluten-free brownies, which come from a local bakery.
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/site?example=website#footnotes-footnotes){.try}
+[Try it in Jollify](https://jollify.app/app/#/site?example=website#footnotes){.try}
 
 
 You get a small number after "on site", and the note at the bottom of the page with a link back.
@@ -130,7 +130,7 @@ path for you.
 ![The garden in June](https://jollify.app/images/logo.svg)
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/site?example=website#pictures-on-a-page-pictures-on-a-page){.try}
+[Try it in Jollify](https://jollify.app/app/#/site?example=website#pictures-on-a-page){.try}
 
 
 You get the picture on the page, with its description for screen readers.
@@ -148,7 +148,7 @@ Open **now**
 :::
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/site?example=website#shapes-shapes){.try}
+[Try it in Jollify](https://jollify.app/app/#/site?example=website#shapes){.try}
 
 
 You get a pink eight-pointed star with "Open now" in the middle.
@@ -165,7 +165,7 @@ them. The website carries each one itself, so it needs nothing else when it is o
 This week: why $a^2 + b^2 = c^2$ works for every right-angled triangle.
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/site?example=website#formulas-and-music-on-a-page-formulas-and-music-on-a-page){.try}
+[Try it in Jollify](https://jollify.app/app/#/site?example=website#formulas-and-music-on-a-page){.try}
 
 
 You get the formula drawn in the sentence.
@@ -183,7 +183,7 @@ A table is written as in the basics, and the theme draws it to match the site.
 | Child  | Free  |
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/site?example=website#tables-on-a-page-tables-on-a-page){.try}
+[Try it in Jollify](https://jollify.app/app/#/site?example=website#tables-on-a-page){.try}
 
 
 You get a table of prices, the prices lined up on the right.
@@ -314,6 +314,10 @@ Stripe…**. Stripe's own pages ask for your details and your bank. The money go
 your sales, refunds and payouts there. When you come back, Site settings says whether buyers can pay. **Put it online…**
 then sends your things for sale to Jollify before you download the website, so the basket knows the real prices and
 how many are left. Until then, the website still works, and its basket says it isn't taking payments yet.
+
+If you delete your Jollify account, your shop stops selling when the account goes. Your website stays online wherever you
+put it, so take it down or remove the things for sale. Jollify keeps a record of what the shop sold, for its own accounts,
+with none of your buyers' details. Your Stripe account stays yours.
 
 ## From a Publisher newsletter {#from-a-publisher-newsletter}
 

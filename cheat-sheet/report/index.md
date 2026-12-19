@@ -2,7 +2,7 @@
 pagetitle: "Cheat sheet: Reports"
 pageurl: "https://learn.jollify.app/cheat-sheet/report/"
 pageimage: "https://learn.jollify.app/images/share-card.png"
-updated: "2026-12-16"
+updated: "2026-12-18"
 title: "Cheat sheet: Reports"
 description: "Every example from the Writing guide's Reports page, to print."
 template: cheat-sheet
@@ -241,11 +241,11 @@ Thank you for reading our plan.
 ## A video {#a-video}
 
 ```markdown
-![video: The lake walk](https://youtu.be/dQw4w9WgXcQ)
+![video: The lake walk](https://youtu.be/aqz-KE-bpKQ)
 ```
 
 ```markdown
-![video: The lake walk](https://youtu.be/dQw4w9WgXcQ){.qr}
+![video: The lake walk](https://youtu.be/aqz-KE-bpKQ){.qr}
 ```
 
 ## A QR code {#a-qr-code}

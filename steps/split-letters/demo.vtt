@@ -1,49 +1,69 @@
 WEBVTT
 
 1
-00:00:00.019 --> 00:00:06.753
+00:00:00.024 --> 00:00:06.747
 Split into lets you change each letter of a heading on its own. Let’s split this one.
 
 2
-00:00:06.753 --> 00:00:09.377
+00:00:06.747 --> 00:00:09.270
 Click the heading on the slide.
 
 3
-00:00:09.377 --> 00:00:11.878
+00:00:09.270 --> 00:00:11.649
 Open Animate in the Style panel.
 
 4
-00:00:11.878 --> 00:00:13.785
+00:00:11.649 --> 00:00:13.420
 Choose Split into ▸ Letters.
 
 5
-00:00:13.789 --> 00:00:20.131
+00:00:13.426 --> 00:00:19.401
 Each letter is a piece of its own now. Click one: only that letter is chosen.
 
 6
-00:00:20.135 --> 00:00:23.286
-Drag the move handle to lift the letter…
+00:00:19.408 --> 00:00:22.838
+Drag the move handle to bring the letter down…
 
 7
-00:00:23.286 --> 00:00:26.125
+00:00:22.838 --> 00:00:25.403
 …and the turn handle to tilt it.
 
 8
-00:00:26.125 --> 00:00:29.835
+00:00:25.403 --> 00:00:28.833
 Give it a colour of its own, in Style.
 
 9
-00:00:32.252 --> 00:00:34.726
-Now choose the whole heading again.
+00:00:28.833 --> 00:00:30.755
+Press the square beside Colour…
 
 10
-00:00:36.344 --> 00:00:40.146
-Choose a Reveal, and the letters arrive one after another.
+00:00:30.755 --> 00:00:32.339
+…and choose a colour.
 
 11
-00:00:40.146 --> 00:00:41.927
-Preview plays them here.
+00:00:33.252 --> 00:00:38.913
+That letter has moved, turned and changed colour. The others are as they were.
 
 12
-00:00:44.719 --> 00:00:52.161
+00:00:38.913 --> 00:00:41.223
+Now choose the whole heading again.
+
+13
+00:00:41.223 --> 00:00:43.546
+Open Animate in the Style panel.
+
+14
+00:00:43.546 --> 00:00:47.309
+Choose a Reveal, such as Fade in, for the whole heading…
+
+15
+00:00:47.309 --> 00:00:52.065
+…and Comes in ▸ Letter by letter, so the letters arrive one after another.
+
+16
+00:00:52.065 --> 00:00:53.567
+Preview plays them here.
+
+17
+00:00:56.256 --> 00:01:03.342
 To make it one piece again, choose Split into ▸ Not split. Your presentation goes back as it was now.

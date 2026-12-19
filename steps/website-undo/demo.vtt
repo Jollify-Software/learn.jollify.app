@@ -1,13 +1,17 @@
 WEBVTT
 
 1
-00:00:00.031 --> 00:00:02.763
+00:00:00.024 --> 00:00:02.759
 Say you change something on a page…
 
 2
-00:00:05.101 --> 00:00:08.610
-…Undo on the top bar takes it back (Ctrl+Z).
+00:00:02.759 --> 00:00:06.540
+Type your words, then press Enter to keep them.
 
 3
-00:00:09.967 --> 00:00:12.940
+00:00:07.771 --> 00:00:11.388
+…Undo on the top bar takes it back (Ctrl+Z).
+
+4
+00:00:12.704 --> 00:00:15.849
 Redo puts it back again (Ctrl+Y).

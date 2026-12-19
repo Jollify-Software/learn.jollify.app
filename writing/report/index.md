@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-16"
+updated: "2026-12-18"
 pagetitle: "Reports"
 pageurl: "https://learn.jollify.app/writing/report/"
 pageimage: "https://learn.jollify.app/images/share-card.png"
@@ -19,7 +19,7 @@ you are writing, at the cursor, and the Pages move to it.
 ## Chapters {#chapters}
 
 Each `#` heading starts a chapter. Chapters run on, one after another, so short ones share a page.
-`##` and `###` headings go in the contents under it.
+The contents lists the chapters; `##` and `###` headings are the parts inside one.
 
 ```markdown
 # Our year
@@ -29,10 +29,10 @@ Each `#` heading starts a chapter. Chapters run on, one after another, so short 
 The harbour walks ran every weekend from April.
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/report?example=report#chapters-chapters){.try}
+[Try it in Jollify](https://jollify.app/app/#/report?example=report#chapters){.try}
 
 
-You get a chapter, listed in the contents with "Highlights" under it. To start a chapter on a new page,
+You get a chapter called "Our year", listed in the contents, with a part called "Highlights" in it. To start a chapter on a new page,
 choose Start on a new page in its ⋯ menu in the chapter list, or put `{.new-page}` on its `#` heading.
 
 ## A page that isn't counted {#a-page-that-isn-t-counted}
@@ -46,7 +46,7 @@ or a foreword.
 Thank you for reading our plan.
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/report?example=report#a-page-that-isn-t-counted-a-page-that-isn-t-counted){.try}
+[Try it in Jollify](https://jollify.app/app/#/report?example=report#a-page-that-isn-t-counted){.try}
 
 
 You get a page before the contents, without a page number.
@@ -64,7 +64,7 @@ Our promise {.kicker}
 Every walk is free, and always will be. {.lead}
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/report?example=report#a-kicker-and-a-lead-a-kicker-and-a-lead){.try}
+[Try it in Jollify](https://jollify.app/app/#/report?example=report#a-kicker-and-a-lead){.try}
 
 
 You get a small capital line over the heading, and a larger first paragraph.
@@ -81,7 +81,7 @@ Wear boots: the cliff path is muddy after rain.
 :::
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/report?example=report#a-callout-a-callout){.try}
+[Try it in Jollify](https://jollify.app/app/#/report?example=report#a-callout){.try}
 
 
 You get the sentence in a coloured box. A `banner` is a strip across the page, and a `card` a
@@ -108,7 +108,7 @@ Add `{.bleed}` to a picture to run it out to the edges of the paper.
 ![The team at the summer camp](https://jollify.app/images/logo.svg){.bleed}
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/report?example=report#pictures-to-the-edge-pictures-to-the-edge){.try}
+[Try it in Jollify](https://jollify.app/app/#/report?example=report#pictures-to-the-edge){.try}
 
 
 You get the picture across the full width of the page, with no white margin either side.
@@ -127,7 +127,7 @@ Volunteers painted them in the harbour's colours, and the school chose the names
 :::
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/report?example=report#text-in-columns-text-in-columns){.try}
+[Try it in Jollify](https://jollify.app/app/#/report?example=report#text-in-columns){.try}
 
 
 You get the paragraphs set in two columns.
@@ -146,7 +146,7 @@ is the box's heading.
 :::
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/report?example=report#numbered-promises-numbered-promises){.try}
+[Try it in Jollify](https://jollify.app/app/#/report?example=report#numbered-promises){.try}
 
 
 You get two large numbered boxes, each with a bold heading.
@@ -173,7 +173,7 @@ the right, the units above them.
 :::
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/report?example=report#a-table-of-figures-a-table-of-figures){.try}
+[Try it in Jollify](https://jollify.app/app/#/report?example=report#a-table-of-figures){.try}
 
 
 You get a clean table of figures with a total row under a double rule.
@@ -195,7 +195,7 @@ Type it as below, or Insert the example here and change the rows.
 :::
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/report?example=report#charts-charts){.try}
+[Try it in Jollify](https://jollify.app/app/#/report?example=report#charts){.try}
 
 
 You get a line chart in the report's colours.
@@ -213,7 +213,7 @@ block, or keep them in a file and name it with `src=`, as in `::: diagram {src=a
 :::
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/report?example=report#diagrams-diagrams){.try}
+[Try it in Jollify](https://jollify.app/app/#/report?example=report#diagrams){.try}
 
 
 You get three steps joined by arrows, drawn in the report's colours and kept to a modest height on
@@ -231,7 +231,7 @@ them.
 Each bed is a circle, so its area is $\pi r^2$ where $r$ is half its width.
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/report?example=report#formulas-and-music-in-a-report-formulas-and-music-in-a-report){.try}
+[Try it in Jollify](https://jollify.app/app/#/report?example=report#formulas-and-music-in-a-report){.try}
 
 
 You get the formulas drawn in the sentence, on the page and in the PDF.
@@ -248,7 +248,7 @@ Walkers rose by half.[^1]
 [^1]: From the counts at the harbour gate.
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/report?example=report#footnotes-footnotes){.try}
+[Try it in Jollify](https://jollify.app/app/#/report?example=report#footnotes){.try}
 
 
 You get a small number after "half", and the note at the foot of that page.
@@ -263,7 +263,7 @@ Keep the report's sources in its **References list** (in the Outline): **Import�
 Walkers rose by half [@smith2020, p. 12].
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/report?example=report#references-references){.try}
+[Try it in Jollify](https://jollify.app/app/#/report?example=report#references){.try}
 
 
 You get (Smith, 2020, p. 12), linked to its entry in the list of references at the end of the report. **Report settings > References** chooses how they show (in the text, as footnotes, or numbered [1]), the style, and the list's heading, and whether it lists everything or only what's cited. **Insert > For a paper > Bibliography here** puts the list at the cursor instead of at the end.
@@ -284,7 +284,7 @@ Table: Walkers by month {#tbl:walkers-by-month}
 Most came in May (@tbl:walkers-by-month).
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/report?example=report#numbered-tables-and-pictures-numbered-tables-and-pictures){.try}
+[Try it in Jollify](https://jollify.app/app/#/report?example=report#numbered-tables-and-pictures){.try}
 
 
 You get "**Table 1.** Walkers by month" with the table, and "Table 1" in the sentence, linked to the table. Move tables around and the numbers follow.
@@ -310,7 +310,7 @@ The method is in @sec:method.
 ## Thanks {.unnumbered}
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/report?example=report#a-paper-title-authors-abstract-and-numbered-headings-a-paper-title-authors-abstract-and-numbered-headings){.try}
+[Try it in Jollify](https://jollify.app/app/#/report?example=report#a-paper-title-authors-abstract-and-numbered-headings){.try}
 
 
 You get "1 Introduction" and "1.1 Method", and "Section 1.1" in the sentence. `{.unnumbered}` leaves a heading without
@@ -331,7 +331,7 @@ the title, the abstract and anything wide go across both. **Insert > Picture…*
 The routes along the seafront and the cliff path. {.caption}
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/report?example=report#two-columns-two-columns){.try}
+[Try it in Jollify](https://jollify.app/app/#/report?example=report#two-columns){.try}
 
 
 An equation with a label shows its number at the right, "(1)":
@@ -360,7 +360,7 @@ The [promenade]{ix="promenade" ix-see="seafront"} is the same walk.
 :::
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/report?example=report#an-index-an-index){.try}
+[Try it in Jollify](https://jollify.app/app/#/report?example=report#an-index){.try}
 
 
 ## A form to fill in {#a-form-to-fill-in}
@@ -378,7 +378,7 @@ Full name: [ ]{.field name=full-name}
 Town [ ]{.field type=choice name=town choices="Felixstowe, Southwold"}
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/report?example=report#a-form-to-fill-in-a-form-to-fill-in){.try}
+[Try it in Jollify](https://jollify.app/app/#/report?example=report#a-form-to-fill-in){.try}
 
 
 ## A new page {#a-new-page}
@@ -396,7 +396,7 @@ The summary comes first.
 Line by line.
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/report?example=report#a-new-page-a-new-page){.try}
+[Try it in Jollify](https://jollify.app/app/#/report?example=report#a-new-page){.try}
 
 
 You get "The details" at the top of a new page.
@@ -412,7 +412,7 @@ words. Give a colour's name or its code. A chapter in colour starts on a page of
 Thank you for reading our plan.
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/report?example=report#a-coloured-page-a-coloured-page){.try}
+[Try it in Jollify](https://jollify.app/app/#/report?example=report#a-coloured-page){.try}
 
 
 You get a navy page with white words, and the chapter after it starts on a new page.
@@ -423,10 +423,10 @@ Paper can't play a video, so a YouTube or Vimeo link prints as its title, with i
 the foot of the page. Both are links in a PDF or on screen. With no title it prints the address alone, on the line.
 
 ```markdown
-![video: The lake walk](https://youtu.be/dQw4w9WgXcQ)
+![video: The lake walk](https://youtu.be/aqz-KE-bpKQ)
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/report?example=report#a-video-a-video){.try}
+[Try it in Jollify](https://jollify.app/app/#/report?example=report#a-video){.try}
 
 
 You get "The lake walk", and the video's address at the foot of the page. To let people scan it from the
@@ -436,7 +436,7 @@ you do. It's the `VideoQr: true` line in the settings file.
 For one video to differ from the rest, put `{.qr}` or `{.no-qr}` straight after its line:
 
 ```markdown
-![video: The lake walk](https://youtu.be/dQw4w9WgXcQ){.qr}
+![video: The lake walk](https://youtu.be/aqz-KE-bpKQ){.qr}
 ```
 
 ## A QR code {#a-qr-code}
@@ -450,7 +450,7 @@ A `qr` block with a web address prints a QR code people can scan with a phone.
 :::
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/report?example=report#a-qr-code-a-qr-code){.try}
+[Try it in Jollify](https://jollify.app/app/#/report?example=report#a-qr-code){.try}
 
 
 You get a QR code that opens the address.

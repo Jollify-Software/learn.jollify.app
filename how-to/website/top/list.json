@@ -38,12 +38,12 @@
     "isCollection": false,
     "info": {
       "name": "Learn Jollify: Top bar",
-      "description": "Things for the whole website: Insert, Theme, Undo and Redo, Help, and Export to put it online."
+      "description": "Things for the whole website: Insert, Undo and Redo, Help, and Export to put it online."
     },
     "items": [],
     "level": 0,
     "isActive": false,
-    "description": "Things for the whole website: Insert, Theme, Undo and Redo, Help, and Export to put it online.",
+    "description": "Things for the whole website: Insert, Undo and Redo, Help, and Export to put it online.",
     "date": null,
     "showItems": false,
     "order": null,
@@ -96,12 +96,12 @@
     "isCollection": false,
     "info": {
       "name": "Learn Jollify: Put the website online",
-      "description": "Press Export \u25B8 Put it online\u2026, or save it ready to upload to your own web host."
+      "description": "Press Export \u25B8 Put it online\u2026 \u25B8 Download the website, and unzip the file."
     },
     "items": [],
     "level": 0,
     "isActive": false,
-    "description": "Press Export \u25B8 Put it online\u2026, or save it ready to upload to your own web host.",
+    "description": "Press Export \u25B8 Put it online\u2026 \u25B8 Download the website, and unzip the file.",
     "date": null,
     "showItems": false,
     "order": null,
@@ -125,12 +125,12 @@
     "isCollection": false,
     "info": {
       "name": "Learn Jollify: Sell something or take donations",
-      "description": "In a shop website, Insert \u25B8 Something for sale\u2026 or Donation\u2026."
+      "description": "In a website made from the Shop template, press Insert \u25B8 Something for sale\u2026 or Donation\u2026."
     },
     "items": [],
     "level": 0,
     "isActive": false,
-    "description": "In a shop website, Insert \u25B8 Something for sale\u2026 or Donation\u2026.",
+    "description": "In a website made from the Shop template, press Insert \u25B8 Something for sale\u2026 or Donation\u2026.",
     "date": null,
     "showItems": false,
     "order": null,

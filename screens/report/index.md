@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-16"
+updated: "2026-12-18"
 pagetitle: "The report screen"
 pageurl: "https://learn.jollify.app/screens/report/"
 pageimage: "https://learn.jollify.app/media/screens/report.png"
@@ -22,7 +22,7 @@ panels:
     what: "How the thing you chose on the page looks. Style has its colours, fonts and sizes; Effects has see-through, shadows and turning. Advanced styles… at the bottom shows every style written out."
   - id: top
     title: "Top bar"
-    what: "Things for the whole report: Insert, Theme, Undo and Redo, Help, and making a PDF."
+    what: "Things for the whole report: Insert, Undo and Redo, Help, and making a PDF."
   - id: everywhere
     title: "Everywhere"
     what: "Things that work wherever you are on the page."
@@ -40,7 +40,7 @@ panels:
 
 4. **Style panel**: How the thing you chose on the page looks. Style has its colours, fonts and sizes; Effects has see-through, shadows and turning. Advanced styles… at the bottom shows every style written out.
 
-5. **Top bar**: Things for the whole report: Insert, Theme, Undo and Redo, Help, and making a PDF.
+5. **Top bar**: Things for the whole report: Insert, Undo and Redo, Help, and making a PDF.
 
 6. **Everywhere**: Things that work wherever you are on the page.
 

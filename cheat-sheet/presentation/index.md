@@ -2,7 +2,7 @@
 pagetitle: "Cheat sheet: Presentations"
 pageurl: "https://learn.jollify.app/cheat-sheet/presentation/"
 pageimage: "https://learn.jollify.app/images/share-card.png"
-updated: "2026-12-17"
+updated: "2026-12-18"
 title: "Cheat sheet: Presentations"
 description: "Every example from the Writing guide's Presentations page, to print."
 template: cheat-sheet
@@ -254,7 +254,7 @@ The garden opens on the first of April.
 ```markdown
 ## Our film
 
-![video: The harbour walk](https://youtu.be/dQw4w9WgXcQ)
+![video: The harbour walk](https://youtu.be/aqz-KE-bpKQ)
 ```
 
 ## A video behind the slide {#a-video-behind-the-slide}

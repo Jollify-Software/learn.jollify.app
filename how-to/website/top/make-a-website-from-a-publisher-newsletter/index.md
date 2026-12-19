@@ -18,7 +18,7 @@ On the Dashboard, press New, then Open a file…, pick the Publisher file and ch
 
 ## Top bar
 
-Things for the whole website: Insert, Theme, Undo and Redo, Help, and Export to put it online.
+Things for the whole website: Insert, Undo and Redo, Help, and Export to put it online.
 
 ## Related
 

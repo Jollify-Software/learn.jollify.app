@@ -125,12 +125,12 @@
     "isCollection": false,
     "info": {
       "name": "Learn Jollify: Show it in a headset",
-      "description": "Use Export \u25B8 Put it online\u2026, then open its address in the headset\u2019s browser."
+      "description": "Press Export \u25B8 Put it online\u2026 \u25B8 Download it as a website, and unzip the file."
     },
     "items": [],
     "level": 0,
     "isActive": false,
-    "description": "Use Export \u25B8 Put it online\u2026, then open its address in the headset\u2019s browser.",
+    "description": "Press Export \u25B8 Put it online\u2026 \u25B8 Download it as a website, and unzip the file.",
     "date": null,
     "showItems": false,
     "order": null,

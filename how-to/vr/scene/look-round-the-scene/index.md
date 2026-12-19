@@ -34,7 +34,7 @@ Drag in the Scene to look round, as people will in a headset. Each slide stands 
 
 ## Steps
 
-<ol class="steps"><li><p>The Scene is what people see in a headset. Drag in it to look round.</p><figure class="shot"><img loading="lazy" src="../../../../steps/vr-look/step-1-800.webp" srcset="../../../../steps/vr-look/step-1-800.webp 800w, ../../../../steps/vr-look/step-1.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="The Scene is what people see in a headset. Drag in it to look round." width="1200" height="750"></figure></li><li><p>Then drag it.</p><figure class="shot"><img loading="lazy" src="../../../../steps/vr-look/step-2-800.webp" srcset="../../../../steps/vr-look/step-2-800.webp 800w, ../../../../steps/vr-look/step-2.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Then drag it." width="1200" height="750"></figure></li></ol>
+<ol class="steps"><li><p>The Scene is what people see in a headset. Drag in it to look round.</p><figure class="shot"><img loading="lazy" src="../../../../steps/vr-look/step-1-800.webp" srcset="../../../../steps/vr-look/step-1-800.webp 800w, ../../../../steps/vr-look/step-1.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="The Scene is what people see in a headset. Drag in it to look round." width="1200" height="750"></figure></li><li><p>Drag left or right, as you would turn your head.</p><figure class="shot"><img loading="lazy" src="../../../../steps/vr-look/step-2-800.webp" srcset="../../../../steps/vr-look/step-2-800.webp 800w, ../../../../steps/vr-look/step-2.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Drag left or right, as you would turn your head." width="1200" height="750"></figure></li></ol>
 
 [Try it in Jollify](https://jollify.app/app/#/vr?demo=vr-look){.try}
 

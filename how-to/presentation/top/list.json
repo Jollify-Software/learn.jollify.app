@@ -9,12 +9,12 @@
     "isCollection": false,
     "info": {
       "name": "Learn Jollify: Add a picture, chart, table, video or quiz",
-      "description": "Press Insert on the top bar and choose it."
+      "description": "Press Insert on the top bar and choose it: Table, Quiz and the rest, with pictures and video under Graphics \u25B8 Media\u2026, and charts under Graphics \u25B8 Chart\u2026."
     },
     "items": [],
     "level": 0,
     "isActive": false,
-    "description": "Press Insert on the top bar and choose it.",
+    "description": "Press Insert on the top bar and choose it: Table, Quiz and the rest, with pictures and video under Graphics \u25B8 Media\u2026, and charts under Graphics \u25B8 Chart\u2026.",
     "date": null,
     "showItems": false,
     "order": null,
@@ -67,12 +67,12 @@
     "isCollection": false,
     "info": {
       "name": "Learn Jollify: Change the look of every slide at once",
-      "description": "Press Theme on the top bar and choose a theme, an accent colour and fonts."
+      "description": "Press Theme on the top bar and choose a theme, an accent colour and fonts, then press Save."
     },
     "items": [],
     "level": 0,
     "isActive": false,
-    "description": "Press Theme on the top bar and choose a theme, an accent colour and fonts.",
+    "description": "Press Theme on the top bar and choose a theme, an accent colour and fonts, then press Save.",
     "date": null,
     "showItems": false,
     "order": null,
@@ -261,6 +261,35 @@
     "onPage": false
   },
   {
+    "id": "see-what-the-buttons-along-the-top-do",
+    "name": "Learn Jollify: See what the buttons along the top do",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/presentation/top/see-what-the-buttons-along-the-top-do",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: See what the buttons along the top do",
+      "description": "From the left: Jollify\u0027s logo (your documents, files and preferences), the name, Insert, Theme, Undo and Redo, Help, the view (Write, Design or Split), Export and Present."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "From the left: Jollify\u0027s logo (your documents, files and preferences), the name, Insert, Theme, Undo and Redo, Help, the view (Write, Design or Split), Export and Present.",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  },
+  {
     "id": "send-it-to-someone-or-keep-a-copy",
     "name": "Learn Jollify: Send it to someone or keep a copy",
     "image": null,
@@ -421,6 +450,35 @@
     "level": 0,
     "isActive": false,
     "description": "Press Theme on the top bar and tick Calm (no movement).",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  },
+  {
+    "id": "use-a-file-from-my-library",
+    "name": "Learn Jollify: Use a file from my Library",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/presentation/top/use-a-file-from-my-library",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: Use a file from my Library",
+      "description": "Press Jollify\u0027s logo, then Files\u2026."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "Press Jollify\u0027s logo, then Files\u2026.",
     "date": null,
     "showItems": false,
     "order": null,

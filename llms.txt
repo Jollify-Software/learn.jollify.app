@@ -15,19 +15,28 @@
 - [How to…](https://learn.jollify.app/how-to/): Answers to what people ask, screen by screen, in plain words.
 - [Dashboard](https://learn.jollify.app/how-to/dashboard/): How to… on the Dashboard.
 - [Assets](https://learn.jollify.app/how-to/dashboard/assets-panel/): Things you use again and again: brands (your logo, colours and fonts), charts, diagrams, shapes, pictures, formulas, music and kinds of list for websites.
-- [Keep my logo, colours and fonts together](https://learn.jollify.app/how-to/dashboard/assets-panel/keep-my-logo-colours-and-fonts-together/): On the Assets tab, press New (+) ▸ Brand.
+- [Keep my logo, colours and fonts together](https://learn.jollify.app/how-to/dashboard/assets-panel/keep-my-logo-colours-and-fonts-together/): On the Assets tab, press New beside Brands.
+- [Make a theme of my own](https://learn.jollify.app/how-to/dashboard/assets-panel/make-a-theme-of-my-own/): On the Assets tab, press New beside Themes, give it a name and choose the theme to start from.
+- [Draw my own shape](https://learn.jollify.app/how-to/dashboard/assets-panel/draw-my-own-shape/): On the Assets tab, press Draw beside Shapes, draw it, then press Save and give it a name.
+- [Make a diagram](https://learn.jollify.app/how-to/dashboard/assets-panel/make-a-diagram/): On the Assets tab, press New under Diagrams and choose a process, an org chart, a timeline or a flowchart.
+- [Keep one list of references for several reports](https://learn.jollify.app/how-to/dashboard/assets-panel/keep-one-list-of-references-for-several-reports/): On the Assets tab, press New under References lists and give it a name.
 - [Documents](https://learn.jollify.app/how-to/dashboard/documents/): Everything you have made, newest first. Click a card to open it; ⋯ on a card copies, renames, deletes it or adds it to a package.
 - [Open something I made before](https://learn.jollify.app/how-to/dashboard/documents/open-something-i-made-before/): Everything you have made is on the Documents tab.
 - [Copy, rename or delete a document](https://learn.jollify.app/how-to/dashboard/documents/copy-rename-or-delete-a-document/): Press ⋯ on its card.
 - [Put several documents in one file](https://learn.jollify.app/how-to/dashboard/documents/put-several-documents-in-one-file/): Press ⋯ on a document’s card ▸ Add to package…, choose a package or A new package, and press Add: a copy goes in.
+- [Files](https://learn.jollify.app/how-to/dashboard/files/): Your Library: the pictures, videos, sounds and other files your documents use. Bring files in, find them, and rename, move or delete them.
+- [Bring in my pictures and files](https://learn.jollify.app/how-to/dashboard/files/bring-in-my-pictures-and-files/): On the Dashboard’s Files tab, press Upload and choose files, a whole folder, or a zip to unpack.
+- [Find a file, and see what it is](https://learn.jollify.app/how-to/dashboard/files/find-a-file-and-see-what-it-is/): On the Files tab, type part of its name in Search: it looks in the folder you’re in and every folder inside it.
+- [Rename, move or delete a file](https://learn.jollify.app/how-to/dashboard/files/rename-move-or-delete-a-file/): Press ⋯ on the file, then Rename, Move to, Copy to or Delete.
 - [New (+)](https://learn.jollify.app/how-to/dashboard/new/): Starts something: a presentation, report, website, virtual layout, VR presentation or note, empty or from a template. It also opens files you were sent.
 - [Start something new](https://learn.jollify.app/how-to/dashboard/new/start-something-new/): Press New (+) and choose a presentation, poster, report, website, virtual layout, VR presentation or note.
-- [Make a poster or flyer](https://learn.jollify.app/how-to/dashboard/new/make-a-poster-or-flyer/): Press New (+) ▸ Poster or flyer, choose a start and a paper size (A5, A4 or A3), then Make poster.
+- [Make a poster or flyer](https://learn.jollify.app/how-to/dashboard/new/make-a-poster-or-flyer/): Press New (+) ▸ Poster, choose a start and a paper size (from A5, a flyer, to A0), then Make poster.
 - [Open a file someone sent me](https://learn.jollify.app/how-to/dashboard/new/open-a-file-someone-sent-me/): Press Open a file… next to New (or New ▸ Open a file…), and choose the file.
 - [Use my brand for something new](https://learn.jollify.app/how-to/dashboard/new/use-my-brand-for-something-new/): Press New (+), choose a presentation, report or website and a start, then choose your brand beside Look: it starts in your colours and fonts.
+- [Write down an idea quickly](https://learn.jollify.app/how-to/dashboard/new/write-down-an-idea-quickly/): Press New (+), and under More choose Note, then Make note.
 - [In every editor](https://learn.jollify.app/how-to/everywhere/): How to… that works the same in several editors.
 - [Find the keyboard shortcuts](https://learn.jollify.app/how-to/everywhere/find-the-keyboard-shortcuts/): Help ▸ Keyboard shortcuts, or press ? when you are not typing.
-- [Save my work](https://learn.jollify.app/how-to/everywhere/save-my-work/): Your work is kept in this browser as you go: the bottom bar says Saved.
+- [Save my work](https://learn.jollify.app/how-to/everywhere/save-my-work/): Your work is kept in this browser as you go: you don’t need to press anything.
 - [Add a formula, such as a fraction](https://learn.jollify.app/how-to/everywhere/add-a-formula-such-as-a-fraction/): Press Insert on the top bar ▸ Formula…, choose In the sentence or On its own line, then pick one of your formulas or press New formula….
 - [Add sheet music](https://learn.jollify.app/how-to/everywhere/add-sheet-music/): Press Insert on the top bar ▸ Music…, then pick one of your tunes or press New music….
 - [Make a title in Word art](https://learn.jollify.app/how-to/everywhere/make-a-title-in-word-art/): Press Insert on the top bar ▸ Word art…, then pick one of yours or press New Word art….
@@ -47,12 +56,19 @@
 - [See it in 3D](https://learn.jollify.app/how-to/layout/scene/see-it-in-3d/): The scene beside the plan is built as you draw.
 - [Top bar](https://learn.jollify.app/how-to/layout/top/): Things for the whole layout: Insert, Undo and Redo, Help, Walk through and Export.
 - [Show it to visitors](https://learn.jollify.app/how-to/layout/top/show-it-to-visitors/): Press Walk through to visit it full screen, or Export to send it.
+- [Notes](https://learn.jollify.app/how-to/notes/): How to… on the notes screen.
+- [Top bar](https://learn.jollify.app/how-to/notes/top/): The note’s name, and the buttons that make a presentation or a report from it.
+- [Make a presentation or a report from a note](https://learn.jollify.app/how-to/notes/top/make-a-presentation-or-a-report-from-a-note/): Press Make a presentation or Make a report along the top.
+- [Find what I made from a note](https://learn.jollify.app/how-to/notes/top/find-what-i-made-from-a-note/): Open the note again: what you have made from it is listed along the bottom.
+- [Change a note’s name](https://learn.jollify.app/how-to/notes/top/change-a-notes-name/): Click its name at the top of the note, type a new one and press Rename.
+- [The note](https://learn.jollify.app/how-to/notes/words/): The words of your note. Type as you would anywhere: a heading, short lines, a list.
+- [Write a note that makes a good presentation or report](https://learn.jollify.app/how-to/notes/words/write-a-note/): Type as you would anywhere.
 - [Packages](https://learn.jollify.app/how-to/package/): How to… on the packages screen.
 - [Details](https://learn.jollify.app/how-to/package/details/): The chosen item’s title and picture, or the package’s own when nothing is chosen.
-- [Change an item’s title or picture](https://learn.jollify.app/how-to/package/details/change-an-items-title-or-picture/): Select it, and change them under Details.
+- [Change an item’s title or picture](https://learn.jollify.app/how-to/package/details/change-an-items-title-or-picture/): Select it in the list.
 - [Items](https://learn.jollify.app/how-to/package/items/): What is in the package, in the order the Jollify app shows it. Drag to change the order; New group puts items under a heading.
 - [Add something to the package](https://learn.jollify.app/how-to/package/items/add-something-to-the-package/): On the Dashboard, press ⋯ on a document’s card ▸ Add to package….
-- [Put items under a heading](https://learn.jollify.app/how-to/package/items/put-items-under-a-heading/): Press New group, then drag items into it.
+- [Put items under a heading](https://learn.jollify.app/how-to/package/items/put-items-under-a-heading/): Press New group, then drag items into it, or choose an item and pick the group in its In list.
 - [Top bar](https://learn.jollify.app/how-to/package/top/): Download makes the file to send; it opens in the Jollify app.
 - [Make the file to send](https://learn.jollify.app/how-to/package/top/make-the-file-to-send/): Press Download.
 - [Presentations](https://learn.jollify.app/how-to/presentation/): How to… on the presentations screen.
@@ -72,6 +88,10 @@
 - [Editor](https://learn.jollify.app/how-to/presentation/editor/): The same presentation as words you type. A line of three dashes, ---, starts a new slide, as between the slides already there; change either side and the other follows.
 - [Type the slides instead](https://learn.jollify.app/how-to/presentation/editor/type-the-slides-instead/): Press Write (or Split, to see the slides beside it).
 - [Keep lines apart: song words, addresses, poems](https://learn.jollify.app/how-to/presentation/editor/keep-lines-apart-song-words-addresses-poems/): Lines typed one under the other run together on the slide.
+- [Everywhere](https://learn.jollify.app/how-to/presentation/everywhere/): Things that work wherever you are on the page.
+- [See the words, the slides, or both](https://learn.jollify.app/how-to/presentation/everywhere/see-the-words-the-slides-or-both/): Use the three buttons on the top bar: Write shows your words, Design the slides, and Split both side by side.
+- [Make a panel wider, or fold it away](https://learn.jollify.app/how-to/presentation/everywhere/make-a-panel-wider-or-fold-it-away/): Drag the line between two panels, or press Collapse at the top of the Outline or the Style panel.
+- [Find out how to do something](https://learn.jollify.app/how-to/presentation/everywhere/find-out-how-to-do-something/): Press ? on the top bar, then How to…, and press a question.
 - [Writing guide](https://learn.jollify.app/how-to/presentation/guide/): What you can write in the Editor, each with an example you can put in with one press.
 - [Find out what I can write](https://learn.jollify.app/how-to/presentation/guide/find-out-what-i-can-write/): Help ▸ Writing guide opens it beside the Editor.
 - [Notes](https://learn.jollify.app/how-to/presentation/notes/): What you want to say on each slide. Only you see them, in Present ▸ Presenter view.
@@ -81,24 +101,27 @@
 - [Delete several slides at once](https://learn.jollify.app/how-to/presentation/outline/delete-several-slides-at-once/): In the Outline, hold Ctrl and click each slide (or click the first and Shift-click the last; from the keys, Shift+↑ or ↓), then press Delete, or ⋯ ▸ Delete.
 - [Style panel](https://learn.jollify.app/how-to/presentation/style/): How the thing you chose on the slide looks. Style has its colours, fonts and sizes; Effects has see-through, shadows and turning. Advanced styles… at the bottom shows every style written out.
 - [Change colours, fonts or sizes](https://learn.jollify.app/how-to/presentation/style/change-colours-fonts-or-sizes/): Click the thing on the slide, then choose in the Style panel.
-- [Give something a shadow](https://learn.jollify.app/how-to/presentation/style/give-something-a-shadow/): Click it on the slide, then in the Style panel open Style ▸ Shadows and press Add text shadow (for words) or Add shadow (for the box round it).
+- [Give something a shadow](https://learn.jollify.app/how-to/presentation/style/give-something-a-shadow/): Click it on the slide, then in the Style panel open Style ▸ Shadows and press Text (for words) or Box (for the box round it).
 - [Cut a picture to a shape](https://learn.jollify.app/how-to/presentation/style/cut-a-picture-to-a-shape/): Click the picture on the slide, then in the Style panel open Style ▸ Spacing & size.
 - [Make something move, turn or fill in as the presentation goes on](https://learn.jollify.app/how-to/presentation/style/make-something-move-turn-or-fill-in-as-the-presentation-goes-on/): Click it on the slide, then Effects in the Style panel ▸ Follow the progress: Move across, Turn, Grow, Fade in, Uncover or Colour in, and which way.
+- [Use a font of my own](https://learn.jollify.app/how-to/presentation/style/use-a-font-of-my-own/): Click some words on the slide.
 - [Top bar](https://learn.jollify.app/how-to/presentation/top/): Things for the whole presentation: Insert, Theme, Undo and Redo, Help, Present and Export.
-- [Add a picture, chart, table, video or quiz](https://learn.jollify.app/how-to/presentation/top/add-a-picture-chart-table-video-or-quiz/): Press Insert on the top bar and choose it.
+- [Add a picture, chart, table, video or quiz](https://learn.jollify.app/how-to/presentation/top/add-a-picture-chart-table-video-or-quiz/): Press Insert on the top bar and choose it: Table, Quiz and the rest, with pictures and video under Graphics ▸ Media…, and charts under Graphics ▸ Chart….
 - [Start a video part-way through](https://learn.jollify.app/how-to/presentation/top/start-a-video-part-way-through/): Press Insert on the top bar ▸ Graphics ▸ Media…, press Cancel in your library, and paste a YouTube or Vimeo link with a time at its end: ?t=90 starts it 90 seconds in (YouTube’s Share ▸ Start at gives you one).
 - [Lay a slide out in columns](https://learn.jollify.app/how-to/presentation/top/lay-a-slide-out-in-columns/): Press Insert on the top bar and choose a layout under Slides: Two columns, Big numbers, Feature cards or Section, then press Insert.
 - [Put a quiz on a slide](https://learn.jollify.app/how-to/presentation/top/put-a-quiz-on-a-slide/): Press Insert on the top bar ▸ Interactive ▸ Quiz….
 - [Put a chart on a slide](https://learn.jollify.app/how-to/presentation/top/put-a-chart-on-a-slide/): Press Insert on the top bar ▸ Graphics ▸ Chart…, and press Insert.
 - [Show a shape that fills up as the presentation goes on](https://learn.jollify.app/how-to/presentation/top/show-a-shape-that-fills-up-as-the-presentation-goes-on/): Insert ▸ Shape ▸ Progress: a ring, pie, battery, thermometer, a line round the slide and more.
 - [Make things that follow the progress jump instead of glide](https://learn.jollify.app/how-to/presentation/top/make-things-that-follow-the-progress-jump-instead-of-glide/): Press Theme on the top bar ▸ Progress moves ▸ In steps.
-- [Change the look of every slide at once](https://learn.jollify.app/how-to/presentation/top/change-the-look-of-every-slide-at-once/): Press Theme on the top bar and choose a theme, an accent colour and fonts.
+- [Change the look of every slide at once](https://learn.jollify.app/how-to/presentation/top/change-the-look-of-every-slide-at-once/): Press Theme on the top bar and choose a theme, an accent colour and fonts, then press Save.
 - [Bring in a poster or sign from Publisher](https://learn.jollify.app/how-to/presentation/top/bring-in-a-poster-or-sign-from-publisher/): On the Dashboard, press New, then Open a file…, pick the Publisher file and choose Presentation.
 - [Stop the slides moving](https://learn.jollify.app/how-to/presentation/top/stop-the-slides-moving/): Press Theme on the top bar and tick Calm (no movement).
 - [Show or hide "3 of 9" on a tablet](https://learn.jollify.app/how-to/presentation/top/show-or-hide-3-of-9-on-a-tablet/): On a tablet or phone the slides show Back and Next at the sides and where you are, "3 of 9", at the foot.
 - [Show it to people](https://learn.jollify.app/how-to/presentation/top/show-it-to-people/): Press Present.
 - [Let my recorded talk play by itself](https://learn.jollify.app/how-to/presentation/top/let-my-recorded-talk-play-by-itself/): Record it first: More ways to present (beside Present) ▸ Record with my voice….
 - [Send it to someone or keep a copy](https://learn.jollify.app/how-to/presentation/top/send-it-to-someone-or-keep-a-copy/): Press Export: a PDF, a web page, a video, plain text, or a Jollify package to open in the Jollify app.
+- [See what the buttons along the top do](https://learn.jollify.app/how-to/presentation/top/see-what-the-buttons-along-the-top-do/): From the left: Jollify's logo (your documents, files and preferences), the name, Insert, Theme, Undo and Redo, Help, the view (Write, Design or Split), Export and Present.
+- [Use a file from my Library](https://learn.jollify.app/how-to/presentation/top/use-a-file-from-my-library/): Press Jollify's logo, then Files….
 - [Reports](https://learn.jollify.app/how-to/report/): How to… on the reports screen.
 - [Outline](https://learn.jollify.app/how-to/report/outline/): The report’s chapters, in order. Click one to go to it. The ⚙ at the top has the report’s settings: title, cover and paper.
 - [Go to a chapter](https://learn.jollify.app/how-to/report/outline/go-to-a-chapter/): Click it in the Outline: the Writer and the Pages both go to it.
@@ -107,7 +130,7 @@
 - [Change words on a page](https://learn.jollify.app/how-to/report/pages/change-words-on-a-page/): Double-click them on the Pages and type.
 - [Style panel](https://learn.jollify.app/how-to/report/style/): How the thing you chose on the page looks. Style has its colours, fonts and sizes; Effects has see-through, shadows and turning. Advanced styles… at the bottom shows every style written out.
 - [Change colours, fonts or sizes](https://learn.jollify.app/how-to/report/style/change-colours-fonts-or-sizes/): Click the thing on the Pages, then choose in the Style panel.
-- [Top bar](https://learn.jollify.app/how-to/report/top/): Things for the whole report: Insert, Theme, Undo and Redo, Help, and making a PDF.
+- [Top bar](https://learn.jollify.app/how-to/report/top/): Things for the whole report: Insert, Undo and Redo, Help, and making a PDF.
 - [Add a callout, columns, a picture or a QR code](https://learn.jollify.app/how-to/report/top/add-a-callout-columns-a-picture-or-a-qr-code/): Press Insert on the top bar and choose it.
 - [Put a chart in a chapter](https://learn.jollify.app/how-to/report/top/put-a-chart-in-a-chapter/): Press Insert on the top bar ▸ Chart.
 - [Start a new page (a page break)](https://learn.jollify.app/how-to/report/top/start-a-new-page-a-page-break/): Press Insert on the top bar ▸ Heading on a new page: the printed pages start a new page at that heading.
@@ -115,7 +138,7 @@
 - [Bring in a report from Word](https://learn.jollify.app/how-to/report/top/bring-in-a-report-from-word/): On the Dashboard, press New, then Open a file…, and pick the Word document.
 - [Bring in a newsletter or leaflet from Publisher](https://learn.jollify.app/how-to/report/top/bring-in-a-newsletter-or-leaflet-from-publisher/): On the Dashboard, press New, then Open a file…, pick the Publisher file and choose Report.
 - [Writer](https://learn.jollify.app/how-to/report/writer/): The report as words you type. Each main heading starts a chapter.
-- [Write a chapter](https://learn.jollify.app/how-to/report/writer/write-a-chapter/): Click the chapter in the Outline and type in the Writer.
+- [Write a chapter](https://learn.jollify.app/how-to/report/writer/write-a-chapter/): Press Split on the top bar, so the words and the pages are side by side.
 - [VR presentations](https://learn.jollify.app/how-to/vr/): How to… on the vr presentations screen.
 - [Editor](https://learn.jollify.app/how-to/vr/editor/): The slides as words you type. Each heading starts a slide, and each slide is a platform you stand on.
 - [Add a platform](https://learn.jollify.app/how-to/vr/editor/add-a-platform/): Each slide is a platform in the scene: a new heading in the Editor is a new slide, and a platform appears for it.
@@ -131,7 +154,7 @@
 - [Put a scene round the slides](https://learn.jollify.app/how-to/vr/top/put-a-scene-round-the-slides/): Insert ▸ Scene, and choose a ready-made scene.
 - [Make a 360° photo the scene](https://learn.jollify.app/how-to/vr/top/make-a-360-photo-the-scene/): Put the cursor in the slide, then Insert ▸ Scene ▸ 360° photo… and choose a photo from your files: one twice as wide as it is high, from a 360° camera or a phone’s panorama.
 - [Make the ## slides stand higher (or lower)](https://learn.jollify.app/how-to/vr/top/make-the-slides-stand-higher-or-lower/): A ## slide stands on a platform above its # slide.
-- [Show it in a headset](https://learn.jollify.app/how-to/vr/top/show-it-in-a-headset/): Use Export ▸ Put it online…, then open its address in the headset’s browser.
+- [Show it in a headset](https://learn.jollify.app/how-to/vr/top/show-it-in-a-headset/): Press Export ▸ Put it online… ▸ Download it as a website, and unzip the file.
 - [Websites](https://learn.jollify.app/how-to/website/): How to… on the websites screen.
 - [Outline](https://learn.jollify.app/how-to/website/outline/): The website’s pages and what is on each. + Page adds a page; the ⚙ at the top has the site’s settings, the shop’s too.
 - [Add a page](https://learn.jollify.app/how-to/website/outline/add-a-page/): Press + Page in the Outline and give the page a name.
@@ -143,12 +166,12 @@
 - [Change words on a page](https://learn.jollify.app/how-to/website/preview/change-words-on-a-page/): Double-click them in the Preview and type.
 - [Style panel](https://learn.jollify.app/how-to/website/style/): How the thing you chose in the Preview looks. Style has its colours, fonts and sizes; Effects has see-through, shadows and turning. Advanced styles… at the bottom shows every style written out.
 - [Change colours, fonts or sizes](https://learn.jollify.app/how-to/website/style/change-colours-fonts-or-sizes/): Click the thing in the Preview, then choose in the Style panel.
-- [Top bar](https://learn.jollify.app/how-to/website/top/): Things for the whole website: Insert, Theme, Undo and Redo, Help, and Export to put it online.
+- [Top bar](https://learn.jollify.app/how-to/website/top/): Things for the whole website: Insert, Undo and Redo, Help, and Export to put it online.
 - [Add a picture or a 3D model](https://learn.jollify.app/how-to/website/top/add-a-picture-or-a-3d-model/): Press Insert on the top bar and choose it.
 - [Show a list’s cards on a page (your team, opening hours)](https://learn.jollify.app/how-to/website/top/show-a-lists-cards-on-a-page-your-team-opening-hours/): Put the cursor where they go, then press Insert on the top bar ▸ Cards from a list ▸ and choose the list: a card for each row.
-- [Sell something or take donations](https://learn.jollify.app/how-to/website/top/sell-something-or-take-donations/): In a shop website, Insert ▸ Something for sale… or Donation….
+- [Sell something or take donations](https://learn.jollify.app/how-to/website/top/sell-something-or-take-donations/): In a website made from the Shop template, press Insert ▸ Something for sale… or Donation….
 - [Make a website from a Publisher newsletter](https://learn.jollify.app/how-to/website/top/make-a-website-from-a-publisher-newsletter/): On the Dashboard, press New, then Open a file…, pick the Publisher file and choose Website.
-- [Put the website online](https://learn.jollify.app/how-to/website/top/put-the-website-online/): Press Export ▸ Put it online…, or save it ready to upload to your own web host.
+- [Put the website online](https://learn.jollify.app/how-to/website/top/put-the-website-online/): Press Export ▸ Put it online… ▸ Download the website, and unzip the file.
 - [Writer](https://learn.jollify.app/how-to/website/writer/): The page as words you type. Each heading under the title is a panel on the page.
 - [Type a page instead](https://learn.jollify.app/how-to/website/writer/type-a-page-instead/): Press Write (or Split).
 - [Tour of the screen](https://learn.jollify.app/screens/): What each part of each screen is for.
@@ -159,6 +182,7 @@
 - [The virtual layout screen](https://learn.jollify.app/screens/layout/): What each part of the virtual layout screen is for, and its tour.
 - [The VR presentation screen](https://learn.jollify.app/screens/vr/): What each part of the VR presentation screen is for, and its tour.
 - [The package screen](https://learn.jollify.app/screens/package/): What each part of the package screen is for, and its tour.
+- [The note screen](https://learn.jollify.app/screens/notes/): What each part of the note screen is for.
 - [Writing guide](https://learn.jollify.app/writing/): What you can write in Jollify, with an example for each thing.
 - [The basics](https://learn.jollify.app/writing/basics/): The Markdown that works in every Jollify document, from headings and lists to blocks and shapes.
 - [Presentations](https://learn.jollify.app/writing/presentation/): How to write a presentation in Jollify, from the first slide to quizzes and charts.

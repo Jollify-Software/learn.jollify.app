@@ -1,0 +1,31 @@
+[
+  {
+    "id": "index",
+    "name": "Learn Jollify: Notes",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/notes/index",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: Notes",
+      "description": "How to\u2026 on the notes screen."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "How to\u2026 on the notes screen.",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  }
+]

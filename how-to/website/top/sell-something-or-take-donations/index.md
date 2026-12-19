@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-16"
+updated: "2026-12-18"
 pagetitle: "Sell something or take donations"
 pageurl: "https://learn.jollify.app/how-to/website/top/sell-something-or-take-donations/"
 pageimage: "https://learn.jollify.app/media/site-sell.png"
@@ -9,19 +9,19 @@ panel: top
 order: 5
 demo: site-sell
 applies: [browser, windows, android]
-description: "In a shop website, Insert ▸ Something for sale… or Donation…."
+description: "In a website made from the Shop template, press Insert ▸ Something for sale… or Donation…."
 template: writing
 ---
 
 # Sell something or take donations
 
-In a shop website, Insert ▸ Something for sale… or Donation…. Your shop’s details are in the ⚙ at the top of the Outline, under Shop.
+In a website made from the Shop template, press Insert ▸ Something for sale… or Donation…. Your shop’s details are in the ⚙ at the top of the Outline, under Shop.
 
 <section class="stepper" data-steps="../../../../steps/site-sell/steps.json" aria-label="Show me: Sell something or take donations" data-pagefind-ignore>
 <div class="stepper-head"><h2 id="show-me">Show me</h2><div class="tabs" role="tablist" aria-label="Show me as"><button type="button" role="tab" id="sm-site-sell-t1" aria-controls="sm-site-sell-p1" aria-selected="true">Step by step</button><button type="button" role="tab" id="sm-site-sell-t2" aria-controls="sm-site-sell-p2" aria-selected="false">Watch it</button></div></div>
 <div id="sm-site-sell-p1" role="tabpanel" aria-labelledby="sm-site-sell-t1" tabindex="0">
-<div class="stepper-frame"><juel-image-map src="../../../../steps/site-sell/step-1-800.webp" alt="In a shop website, Insert has…" width="1200" height="750"></juel-image-map><img class="map-fallback" fetchpriority="high" src="../../../../steps/site-sell/step-1-800.webp" srcset="../../../../steps/site-sell/step-1-800.webp 800w, ../../../../steps/site-sell/step-1.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="In a shop website, Insert has…" width="1200" height="750"></div>
-<div class="stepper-caption"><span class="n" aria-hidden="true">1</span><p>In a shop website, Insert has…</p><div class="stepper-controls"><button type="button" data-act="back">Back</button><button type="button" data-act="play">Play</button><button type="button" data-act="next" class="primary">Next</button></div></div>
+<div class="stepper-frame"><juel-image-map src="../../../../steps/site-sell/step-1-800.webp" alt="Press Insert on the top bar…" width="1200" height="750"></juel-image-map><img class="map-fallback" fetchpriority="high" src="../../../../steps/site-sell/step-1-800.webp" srcset="../../../../steps/site-sell/step-1-800.webp 800w, ../../../../steps/site-sell/step-1.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Press Insert on the top bar…" width="1200" height="750"></div>
+<div class="stepper-caption"><span class="n" aria-hidden="true">1</span><p>Press Insert on the top bar…</p><div class="stepper-controls"><button type="button" data-act="back">Back</button><button type="button" data-act="play">Play</button><button type="button" data-act="next" class="primary">Next</button></div></div>
 <div class="stepper-dots" aria-hidden="true"></div>
 </div>
 <div id="sm-site-sell-p2" role="tabpanel" aria-labelledby="sm-site-sell-t2" hidden>
@@ -34,13 +34,13 @@ In a shop website, Insert ▸ Something for sale… or Donation…. Your shop’
 
 ## Steps
 
-<ol class="steps"><li><p>In a shop website, Insert has…</p><figure class="shot"><img loading="lazy" src="../../../../steps/site-sell/step-1-800.webp" srcset="../../../../steps/site-sell/step-1-800.webp 800w, ../../../../steps/site-sell/step-1.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="In a shop website, Insert has…" width="1200" height="750"></figure></li><li><p>…Something for sale… and Donation… (a website made from the Shop template).</p><figure class="shot"><img loading="lazy" src="../../../../steps/site-sell/step-2-800.webp" srcset="../../../../steps/site-sell/step-2-800.webp 800w, ../../../../steps/site-sell/step-2.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="…Something for sale… and Donation… (a website made from the Shop template)." width="1600" height="1000"></figure></li><li><p>The shop’s details, and how you are paid, are in ⚙ ▸ Shop.</p><figure class="shot"><img loading="lazy" src="../../../../steps/site-sell/step-3-800.webp" srcset="../../../../steps/site-sell/step-3-800.webp 800w, ../../../../steps/site-sell/step-3.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="The shop’s details, and how you are paid, are in ⚙ ▸ Shop." width="1200" height="750"></figure></li></ol>
+<ol class="steps"><li><p>Press Insert on the top bar…</p><figure class="shot"><img loading="lazy" src="../../../../steps/site-sell/step-1-800.webp" srcset="../../../../steps/site-sell/step-1-800.webp 800w, ../../../../steps/site-sell/step-1.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Press Insert on the top bar…" width="1200" height="750"></figure></li><li><p>…and choose Something for sale….</p><figure class="shot"><img loading="lazy" src="../../../../steps/site-sell/step-2-800.webp" srcset="../../../../steps/site-sell/step-2-800.webp 800w, ../../../../steps/site-sell/step-2.webp 1492w" sizes="(max-width: 900px) 100vw, 760px" alt="…and choose Something for sale…." width="1492" height="932"></figure></li><li><p>Type its name…</p><figure class="shot"><img loading="lazy" src="../../../../steps/site-sell/step-3-800.webp" srcset="../../../../steps/site-sell/step-3-800.webp 800w, ../../../../steps/site-sell/step-3.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="Type its name…" width="1600" height="1000"></figure></li><li><p>…and its price.</p><figure class="shot"><img loading="lazy" src="../../../../steps/site-sell/step-4-800.webp" srcset="../../../../steps/site-sell/step-4-800.webp 800w, ../../../../steps/site-sell/step-4.webp 1566w" sizes="(max-width: 900px) 100vw, 760px" alt="…and its price." width="1566" height="978"></figure></li><li><p>Choose its picture here.</p><figure class="shot"><img loading="lazy" src="../../../../steps/site-sell/step-5-800.webp" srcset="../../../../steps/site-sell/step-5-800.webp 800w, ../../../../steps/site-sell/step-5.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="Choose its picture here." width="1600" height="1000"></figure></li><li><p>Press Add.</p><figure class="shot"><img loading="lazy" src="../../../../steps/site-sell/step-6-800.webp" srcset="../../../../steps/site-sell/step-6-800.webp 800w, ../../../../steps/site-sell/step-6.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Press Add." width="1200" height="750"></figure></li><li><p>Its card is on the page, with a button to buy it.</p><figure class="shot"><img loading="lazy" src="../../../../steps/site-sell/step-7-800.webp" srcset="../../../../steps/site-sell/step-7-800.webp 800w, ../../../../steps/site-sell/step-7.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="Its card is on the page, with a button to buy it." width="1600" height="1000"></figure></li><li><p>The shop’s details, and how you are paid, are in ⚙ ▸ Shop.</p><figure class="shot"><img loading="lazy" src="../../../../steps/site-sell/step-8-800.webp" srcset="../../../../steps/site-sell/step-8-800.webp 800w, ../../../../steps/site-sell/step-8.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="The shop’s details, and how you are paid, are in ⚙ ▸ Shop." width="1200" height="750"></figure></li></ol>
 
 [Try it in Jollify](https://jollify.app/app/#/site?demo=site-sell){.try}
 
 ## Top bar
 
-Things for the whole website: Insert, Theme, Undo and Redo, Help, and Export to put it online.
+Things for the whole website: Insert, Undo and Redo, Help, and Export to put it online.
 
 ## Related
 

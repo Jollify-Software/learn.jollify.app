@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-16"
+updated: "2026-12-18"
 pagetitle: "The website screen"
 pageurl: "https://learn.jollify.app/screens/website/"
 pageimage: "https://learn.jollify.app/media/screens/website.png"
@@ -22,7 +22,7 @@ panels:
     what: "How the thing you chose in the Preview looks. Style has its colours, fonts and sizes; Effects has see-through, shadows and turning. Advanced styles… at the bottom shows every style written out."
   - id: top
     title: "Top bar"
-    what: "Things for the whole website: Insert, Theme, Undo and Redo, Help, and Export to put it online."
+    what: "Things for the whole website: Insert, Undo and Redo, Help, and Export to put it online."
   - id: everywhere
     title: "Everywhere"
     what: "Things that work wherever you are on the page."
@@ -30,7 +30,7 @@ panels:
 
 # The website screen
 
-<div class="screen-map" data-pagefind-ignore><div class="screen-map-bar"><button type="button" class="btn btn-primary" data-tour="screen-website">Take the tour</button><span>Point at any part to see what it is. Press it for what you can do there.</span></div><juel-image-map id="screen-website" class="screen" src="../../media/screens/website.png" alt="The website screen in Jollify" width="1280" height="800"><juel-hotspot name="outline" number="1" x="0" y="46" w="508" h="707" label="Outline" href="../../how-to/website/outline/">The website’s pages and what is on each. + Page adds a page; the ⚙ at the top has the site’s settings, the shop’s too.</juel-hotspot><juel-hotspot name="preview" number="3" x="516" y="46" w="732" h="707" label="Preview" href="../../how-to/website/preview/">The page as visitors will see it. Click something to style it; double-click words to change them.</juel-hotspot></juel-image-map><img class="screen map-fallback" src="../../media/screens/website.png" alt="The website screen in Jollify" width="1280" height="800"></div>
+<div class="screen-map" data-pagefind-ignore><div class="screen-map-bar"><button type="button" class="btn btn-primary" data-tour="screen-website">Take the tour</button><span>Point at any part to see what it is. Press it for what you can do there.</span></div><juel-image-map id="screen-website" class="screen" src="../../media/screens/website.png" alt="The website screen in Jollify" width="1280" height="800"><juel-hotspot name="outline" number="1" x="0" y="46" w="508" h="719" label="Outline" href="../../how-to/website/outline/">The website’s pages and what is on each. + Page adds a page; the ⚙ at the top has the site’s settings, the shop’s too.</juel-hotspot><juel-hotspot name="preview" number="3" x="516" y="46" w="732" h="719" label="Preview" href="../../how-to/website/preview/">The page as visitors will see it. Click something to style it; double-click words to change them.</juel-hotspot></juel-image-map><img class="screen map-fallback" src="../../media/screens/website.png" alt="The website screen in Jollify" width="1280" height="800"></div>
 
 1. **Outline**: The website’s pages and what is on each. + Page adds a page; the ⚙ at the top has the site’s settings, the shop’s too.
 
@@ -40,7 +40,7 @@ panels:
 
 4. **Style panel**: How the thing you chose in the Preview looks. Style has its colours, fonts and sizes; Effects has see-through, shadows and turning. Advanced styles… at the bottom shows every style written out.
 
-5. **Top bar**: Things for the whole website: Insert, Theme, Undo and Redo, Help, and Export to put it online.
+5. **Top bar**: Things for the whole website: Insert, Undo and Redo, Help, and Export to put it online.
 
 6. **Everywhere**: Things that work wherever you are on the page.
 

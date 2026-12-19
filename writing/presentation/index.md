@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-17"
+updated: "2026-12-18"
 pagetitle: "Presentations"
 pageurl: "https://learn.jollify.app/writing/presentation/"
 pageimage: "https://learn.jollify.app/images/share-card.png"
@@ -31,7 +31,7 @@ the slide it is under: put three dashes before it (below) to start a new slide t
 ## Behind on volunteers
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#slides-and-sections-slides-and-sections){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#slides-and-sections){.try}
 
 
 You get two slides, each with "Results" as a small label over its title.
@@ -50,7 +50,7 @@ Five of us, all volunteers.
 A quiet slide with only this sentence on it.
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#a-slide-without-a-heading-a-slide-without-a-heading){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#a-slide-without-a-heading){.try}
 
 
 You get two slides; the second has no heading.
@@ -65,7 +65,7 @@ Put `{.cover}` after the first heading to draw that slide as the title page.
 ## A day out for the whole village
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#the-cover-the-cover){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#the-cover){.try}
 
 
 You get a cover slide, with the second line as its subtitle.
@@ -92,7 +92,7 @@ turn, coming back to the zoom slide between them, then on to the slides after th
 ## Three launches
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#a-zoom-slide-a-zoom-slide){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#a-zoom-slide){.try}
 
 
 You get a slide with two pictures, Sales and Product. To show only some sections, or another order, list them:
@@ -137,7 +137,7 @@ One online form, open all year.
 :::
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#columns-columns){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#columns){.try}
 
 
 You get two columns side by side on the slide.
@@ -157,7 +157,7 @@ with the number in **bold**. Two to four read best.
 :::
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#big-numbers-big-numbers){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#big-numbers){.try}
 
 
 You get the numbers side by side across the slide, each large in the theme's accent colour, with
@@ -189,7 +189,7 @@ Point the camera and the claim fills itself in.
 :::::
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#feature-cards-feature-cards){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#feature-cards){.try}
 
 
 You get two cards side by side, each with a numbered circle over its heading and sentence.
@@ -211,7 +211,7 @@ To make any table large, put `{.large}` on the line just before it. To colour a 
 | Launch | Jo | Red |
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#tables-at-slide-size-tables-at-slide-size){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#tables-at-slide-size){.try}
 
 
 You get the table across the slide, with a coloured dot and coloured words in each status cell.
@@ -229,7 +229,7 @@ own last paragraph, and it shows small underneath.
 > — Dana Reyes, Head of Operations
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#a-pull-quote-a-pull-quote){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#a-pull-quote){.try}
 
 
 You get the quote across the slide in large type, with the name small under it.
@@ -249,7 +249,7 @@ says how each one arrives.
 :::
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#fragments-and-builds-fragments-and-builds){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#fragments-and-builds){.try}
 
 
 You get the heading first; each press brings in the next point, rising into place.
@@ -264,7 +264,7 @@ You get the heading first; each press brings in the next point, rising into plac
 Forty-two. {in=zoomIn}
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#a-word-or-picture-that-arrives-a-word-or-picture-that-arrives){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#a-word-or-picture-that-arrives){.try}
 
 
 You get a slide that starts empty; the heading drops in, then the answer zooms in.
@@ -285,7 +285,7 @@ Founded in 1998 by two engineers. {in=fadeInUp when=#logo}
 Click the logo to find out. {out=fadeOut when=#logo}
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#click-to-play-click-to-play){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#click-to-play){.try}
 
 
 You get the logo and the line under it; a click on the logo brings in the story and takes the hint
@@ -306,7 +306,7 @@ a picture:
 ![A wooden box with a hinged lid](models/box.glb)
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#3d-models-3d-models){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#3d-models){.try}
 
 
 When you present, people can drag to turn it and pinch or Ctrl+wheel to zoom, and that doesn't move
@@ -349,7 +349,7 @@ In **Insert › Media…**, choose the model and tick **Use as the slide's backg
 Every box is cut from one oak board.
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#a-model-behind-the-slide-a-model-behind-the-slide){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#a-model-behind-the-slide){.try}
 
 
 You get the model filling the slide behind the heading and the words, turning by itself. A click on a word
@@ -380,7 +380,7 @@ or from rows you type or paste.
 :::
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#charts-charts){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#charts){.try}
 
 
 You get a bar chart in your theme's colours, with a key for Online and In person. The other kinds
@@ -401,7 +401,7 @@ it later, pick it and choose **Edit diagram…**.
 :::
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#diagrams-diagrams){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#diagrams){.try}
 
 
 You get three steps joined by arrows, drawn in your theme's colours.
@@ -420,7 +420,7 @@ A = \pi r^2
 $$
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#formulas-and-music-on-a-slide-formulas-and-music-on-a-slide){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#formulas-and-music-on-a-slide){.try}
 
 
 You get a slide with the formula on a line of its own.
@@ -438,7 +438,7 @@ Free to all, every weekend.
 :::
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#shapes-and-icons-shapes-and-icons){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#shapes-and-icons){.try}
 
 
 You get a pink circle with the words in the middle.
@@ -447,16 +447,15 @@ You get a pink circle with the words in the middle.
 
 About 40 shapes come with Jollify: everyday shapes, arrows, speech bubbles, banners, stars and flowchart boxes.
 They're in Insert › Shape…, on the **Built in** tab: click one and it goes in as a picture, and a copy is kept with
-your own shapes. They're also on the Dashboard's Assets tab, under Shapes. A built-in shape can't be changed itself:
-to change one, pick ⋯ › Duplicate on its card, then click your copy to draw on it.
+your own shapes. That copy is on the Dashboard's Assets tab, under Shapes: click it there to draw on it.
 
-The fonts that come with Jollify are on the Assets tab too, under Fonts, each one shown in itself. They're free to
-use, including in work you sell, and the link on each card has its licence.
+The fonts that come with Jollify are in every list of fonts, each one shown in itself. They're free to use, including in
+work you sell.
 
 ### Draw your own
 
 To draw a shape of your own, as you would in Paint, use Draw a shape… in Insert › Shape…, or on the
-Dashboard's Assets tab, New › Draw a shape… under Shapes. Press and drag to make a mark. Each mark stays
+Dashboard's Assets tab, **Draw** beside Shapes. Press and drag to make a mark. Each mark stays
 separate, so you can pick it later and move it, turn it or change its colour. Hover over a tool to see
 what it does and its key. Shapes you've saved are at the top of Insert › Shape…, under **Your shapes**: click one to use it again.
 
@@ -485,7 +484,7 @@ use somewhere else.
 The garden opens on the first of April.
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#pictures-and-backgrounds-pictures-and-backgrounds){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#pictures-and-backgrounds){.try}
 
 
 You get a slide with a green background behind the words.
@@ -508,7 +507,7 @@ rows, each cropped to fill its share.
 :::
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#picture-galleries-picture-galleries){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#picture-galleries){.try}
 
 
 You get a mosaic of the three pictures across the slide, with no gaps between them.
@@ -521,10 +520,10 @@ Paste a YouTube or Vimeo link as a picture and you get the video's player. Inser
 ```markdown
 ## Our film
 
-![video: The harbour walk](https://youtu.be/dQw4w9WgXcQ)
+![video: The harbour walk](https://youtu.be/aqz-KE-bpKQ)
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#youtube-and-vimeo-youtube-and-vimeo){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#youtube-and-vimeo){.try}
 
 
 You get the video on the slide, ready to play when you present. With no internet it shows the
@@ -540,7 +539,7 @@ video's picture with a play button instead.
 ![bg](https://vimeo.com/1084537)
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#a-video-behind-the-slide-a-video-behind-the-slide){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#a-video-behind-the-slide){.try}
 
 
 You get the video filling the slide, muted and looping, behind the heading.
@@ -586,7 +585,7 @@ The first coach gets in at six.
 The last one leaves at ten.
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#one-background-for-several-slides-one-background-for-several-slides){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#one-background-for-several-slides){.try}
 
 
 You get both slides drawn over the same dark blue, and no slide of its own for the background.
@@ -611,7 +610,7 @@ after it.
 ## Dancing
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#shapes-that-fill-as-you-go-shapes-that-fill-as-you-go){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#shapes-that-fill-as-you-go){.try}
 
 
 You get a battery that is a third full on the first slide, two thirds full on the next and full on the last.
@@ -643,7 +642,7 @@ Which planet is the largest?
 :::
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#quizzes-quizzes){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#quizzes){.try}
 
 
 You get the question with three choices; when you show the answer, Jupiter is marked right and the
@@ -664,6 +663,12 @@ as a spreadsheet. Answers are kept in your account for a year.
 **Export**, then **Share to Google Classroom…** posts the presentation to a class in Google Classroom. You sign in
 with your school account and choose the class there. Students who open it can go through it and answer its quizzes.
 
+When you're signed in, both put a copy of the presentation online for your students, without the quiz answers or your
+notes. Anyone with its address can open it. To take it down, choose **Present**, then **Class results…**: under **Shared
+with students**, press **Stop sharing…** beside it. The address stops working for good, and a class that's using it ends.
+You keep the class's results, and sharing the presentation again makes a new address. Deleting the presentation takes its
+copy down too.
+
 ## Particles {#particles}
 
 Snow, rain, petals, feathers, confetti or bubbles falling over a slide.
@@ -675,7 +680,7 @@ Snow, rain, petals, feathers, confetti or bubbles falling over a slide.
 :::
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#particles-particles){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#particles){.try}
 
 
 You get snow falling gently over the slide while it is shown. On a light slide, the pale
@@ -694,7 +699,7 @@ To give slides their own time, choose **Rehearse timings** from the arrow beside
 ## Our results {data-duration=20}
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#make-a-video-make-a-video){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#make-a-video){.try}
 
 
 The slide stays up for 20 seconds, shared between it and its builds. It changes how long a video or an animated picture shows the slide, and nothing when you present.
@@ -729,7 +734,7 @@ Thank everyone for coming. Mention the new volunteers.
 :::
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#speaker-notes-speaker-notes){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#speaker-notes){.try}
 
 
 You get a slide with the heading only; the notes wait in the presenter view. A short note can
@@ -752,7 +757,7 @@ slide.
 ## Next year {data-transition="fade"}
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#slide-transitions-slide-transitions){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#slide-transitions){.try}
 
 
 You get a slide that fades in instead of sliding. `transition` at the top of the deck does the same
@@ -781,7 +786,7 @@ Add `{.hidden}` to a slide's heading to skip it when you present, without deleti
 Only if there is time.
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#hide-a-slide-hide-a-slide){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#hide-a-slide){.try}
 
 
 You get a slide that stays in your document but is stepped over in the show.
@@ -800,7 +805,7 @@ theme: dusk
 # Summer fair {.cover}
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#themes-themes){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#themes){.try}
 
 
 You get the whole deck drawn in the dusk theme. `accent` changes the theme's accent colour:
@@ -831,7 +836,7 @@ aspect: 4:3
 # Staff meeting {.cover}
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#slide-size-slide-size){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#slide-size){.try}
 
 
 You get slides four wide to three high.
@@ -854,7 +859,7 @@ paginate: bottom
 ## Agenda
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#page-numbers-and-progress-page-numbers-and-progress){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#page-numbers-and-progress){.try}
 
 
 You get a progress bar along the bottom of every slide, and the slide's number in the corner after the cover.
@@ -878,7 +883,7 @@ author: Parish council
 # Summer fair {.cover}
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#title-description-and-author-title-description-and-author){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=presentation#title-description-and-author){.try}
 
 
 You get the description and author in the page's own details, and filled in when the dialog asks.
@@ -894,7 +899,7 @@ deck, so changing the deck afterwards doesn't change the package until you choos
 When you change a deck after copying it, its card says, for example, **In Pitches · out of date**, and its Update
 in "…" is in bold; the package editor shows **The original has changed** on that item, with an
 **Update** button. If the package's copy has been edited too, Update asks before replacing it.
-You can also start an empty one: **New** (+), then **Package**, and give it a title.
+You can also start an empty one: **New package…** on the Dashboard, and give it a title.
 A package can hold reports, websites and venue layouts as well as decks: their ⋯ menus have
 **Add to package…** too, and everything below works for them the same way.
 

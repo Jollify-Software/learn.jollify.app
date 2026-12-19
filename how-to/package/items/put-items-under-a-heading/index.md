@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-16"
+updated: "2026-12-18"
 pagetitle: "Put items under a heading"
 pageurl: "https://learn.jollify.app/how-to/package/items/put-items-under-a-heading/"
 pageimage: "https://learn.jollify.app/images/share-card.png"
@@ -8,13 +8,13 @@ kinds: [package]
 panel: items
 order: 1
 applies: [browser, windows, android]
-description: "Press New group, then drag items into it."
+description: "Press New group, then drag items into it, or choose an item and pick the group in its In list."
 template: writing
 ---
 
 # Put items under a heading
 
-Press New group, then drag items into it.
+Press New group, then drag items into it, or choose an item and pick the group in its In list.
 
 ## Items
 

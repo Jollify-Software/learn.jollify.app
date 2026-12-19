@@ -31,10 +31,22 @@
     <loc>https://learn.jollify.app/how-to/dashboard</loc>
   </url>
   <url>
+    <loc>https://learn.jollify.app/how-to/dashboard/assets-panel/draw-my-own-shape</loc>
+  </url>
+  <url>
     <loc>https://learn.jollify.app/how-to/dashboard/assets-panel</loc>
   </url>
   <url>
     <loc>https://learn.jollify.app/how-to/dashboard/assets-panel/keep-my-logo-colours-and-fonts-together</loc>
+  </url>
+  <url>
+    <loc>https://learn.jollify.app/how-to/dashboard/assets-panel/keep-one-list-of-references-for-several-reports</loc>
+  </url>
+  <url>
+    <loc>https://learn.jollify.app/how-to/dashboard/assets-panel/make-a-diagram</loc>
+  </url>
+  <url>
+    <loc>https://learn.jollify.app/how-to/dashboard/assets-panel/make-a-theme-of-my-own</loc>
   </url>
   <url>
     <loc>https://learn.jollify.app/how-to/dashboard/documents/copy-rename-or-delete-a-document</loc>
@@ -47,6 +59,18 @@
   </url>
   <url>
     <loc>https://learn.jollify.app/how-to/dashboard/documents/put-several-documents-in-one-file</loc>
+  </url>
+  <url>
+    <loc>https://learn.jollify.app/how-to/dashboard/files/bring-in-my-pictures-and-files</loc>
+  </url>
+  <url>
+    <loc>https://learn.jollify.app/how-to/dashboard/files/find-a-file-and-see-what-it-is</loc>
+  </url>
+  <url>
+    <loc>https://learn.jollify.app/how-to/dashboard/files</loc>
+  </url>
+  <url>
+    <loc>https://learn.jollify.app/how-to/dashboard/files/rename-move-or-delete-a-file</loc>
   </url>
   <url>
     <loc>https://learn.jollify.app/how-to/dashboard/new</loc>
@@ -62,6 +86,9 @@
   </url>
   <url>
     <loc>https://learn.jollify.app/how-to/dashboard/new/use-my-brand-for-something-new</loc>
+  </url>
+  <url>
+    <loc>https://learn.jollify.app/how-to/dashboard/new/write-down-an-idea-quickly</loc>
   </url>
   <url>
     <loc>https://learn.jollify.app/how-to/everywhere/add-a-formula-such-as-a-fraction</loc>
@@ -128,6 +155,27 @@
   </url>
   <url>
     <loc>https://learn.jollify.app/how-to/layout/top/show-it-to-visitors</loc>
+  </url>
+  <url>
+    <loc>https://learn.jollify.app/how-to/notes</loc>
+  </url>
+  <url>
+    <loc>https://learn.jollify.app/how-to/notes/top/change-a-notes-name</loc>
+  </url>
+  <url>
+    <loc>https://learn.jollify.app/how-to/notes/top/find-what-i-made-from-a-note</loc>
+  </url>
+  <url>
+    <loc>https://learn.jollify.app/how-to/notes/top</loc>
+  </url>
+  <url>
+    <loc>https://learn.jollify.app/how-to/notes/top/make-a-presentation-or-a-report-from-a-note</loc>
+  </url>
+  <url>
+    <loc>https://learn.jollify.app/how-to/notes/words</loc>
+  </url>
+  <url>
+    <loc>https://learn.jollify.app/how-to/notes/words/write-a-note</loc>
   </url>
   <url>
     <loc>https://learn.jollify.app/how-to/package</loc>
@@ -205,6 +253,18 @@
     <loc>https://learn.jollify.app/how-to/presentation/editor/type-the-slides-instead</loc>
   </url>
   <url>
+    <loc>https://learn.jollify.app/how-to/presentation/everywhere/find-out-how-to-do-something</loc>
+  </url>
+  <url>
+    <loc>https://learn.jollify.app/how-to/presentation/everywhere</loc>
+  </url>
+  <url>
+    <loc>https://learn.jollify.app/how-to/presentation/everywhere/make-a-panel-wider-or-fold-it-away</loc>
+  </url>
+  <url>
+    <loc>https://learn.jollify.app/how-to/presentation/everywhere/see-the-words-the-slides-or-both</loc>
+  </url>
+  <url>
     <loc>https://learn.jollify.app/how-to/presentation/guide/find-out-what-i-can-write</loc>
   </url>
   <url>
@@ -241,6 +301,9 @@
     <loc>https://learn.jollify.app/how-to/presentation/style/make-something-move-turn-or-fill-in-as-the-presentation-goes-on</loc>
   </url>
   <url>
+    <loc>https://learn.jollify.app/how-to/presentation/style/use-a-font-of-my-own</loc>
+  </url>
+  <url>
     <loc>https://learn.jollify.app/how-to/presentation/top/add-a-picture-chart-table-video-or-quiz</loc>
   </url>
   <url>
@@ -268,6 +331,9 @@
     <loc>https://learn.jollify.app/how-to/presentation/top/put-a-quiz-on-a-slide</loc>
   </url>
   <url>
+    <loc>https://learn.jollify.app/how-to/presentation/top/see-what-the-buttons-along-the-top-do</loc>
+  </url>
+  <url>
     <loc>https://learn.jollify.app/how-to/presentation/top/send-it-to-someone-or-keep-a-copy</loc>
   </url>
   <url>
@@ -284,6 +350,9 @@
   </url>
   <url>
     <loc>https://learn.jollify.app/how-to/presentation/top/stop-the-slides-moving</loc>
+  </url>
+  <url>
+    <loc>https://learn.jollify.app/how-to/presentation/top/use-a-file-from-my-library</loc>
   </url>
   <url>
     <loc>https://learn.jollify.app/how-to/report</loc>
@@ -449,6 +518,9 @@
   </url>
   <url>
     <loc>https://learn.jollify.app/screens/layout</loc>
+  </url>
+  <url>
+    <loc>https://learn.jollify.app/screens/notes</loc>
   </url>
   <url>
     <loc>https://learn.jollify.app/screens/package</loc>

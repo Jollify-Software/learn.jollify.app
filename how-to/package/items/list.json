@@ -67,12 +67,12 @@
     "isCollection": false,
     "info": {
       "name": "Learn Jollify: Put items under a heading",
-      "description": "Press New group, then drag items into it."
+      "description": "Press New group, then drag items into it, or choose an item and pick the group in its In list."
     },
     "items": [],
     "level": 0,
     "isActive": false,
-    "description": "Press New group, then drag items into it.",
+    "description": "Press New group, then drag items into it, or choose an item and pick the group in its In list.",
     "date": null,
     "showItems": false,
     "order": null,

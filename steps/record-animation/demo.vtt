@@ -1,25 +1,33 @@
 WEBVTT
 
 1
-00:00:00.018 --> 00:00:02.942
+00:00:00.025 --> 00:00:01.429
 Click the thing to animate: this heading.
 
 2
-00:00:02.942 --> 00:00:05.434
+00:00:01.429 --> 00:00:03.838
 Open Animate in the Style panel.
 
 3
-00:00:05.434 --> 00:00:10.903
+00:00:03.838 --> 00:00:08.809
 Press Record. Each change you make now is a step of the animation.
 
 4
-00:00:10.907 --> 00:00:13.978
+00:00:08.819 --> 00:00:11.469
 Change how it looks: here, its colour.
 
 5
-00:00:16.359 --> 00:00:21.816
-Press Stop, and it plays: from how it was to how you made it.
+00:00:11.469 --> 00:00:12.792
+Press the square beside Colour…
 
 6
-00:00:24.137 --> 00:00:29.956
+00:00:12.792 --> 00:00:14.057
+…and choose a colour.
+
+7
+00:00:14.057 --> 00:00:18.435
+Press Stop, and it plays: from how it was to how you made it.
+
+8
+00:00:20.661 --> 00:00:26.159
 Play, in Animate, plays it again. Record again makes a new one.

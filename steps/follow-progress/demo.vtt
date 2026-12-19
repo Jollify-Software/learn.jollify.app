@@ -1,25 +1,25 @@
 WEBVTT
 
 1
-00:00:00.623 --> 00:00:03.859
+00:00:00.867 --> 00:00:02.173
 Click the thing that should move: the car.
 
 2
-00:00:03.859 --> 00:00:06.234
+00:00:02.173 --> 00:00:04.481
 Open Effects in the Style panel.
 
 3
-00:00:06.234 --> 00:00:09.116
+00:00:04.481 --> 00:00:07.422
 Under Follow the progress, choose Move across.
 
 4
-00:00:09.166 --> 00:00:14.838
+00:00:07.473 --> 00:00:10.111
 Which way says where it starts and ends: Left to right, Bottom to top…
 
 5
-00:00:14.847 --> 00:00:21.898
+00:00:10.123 --> 00:00:16.702
 Now it starts on the left on the first slide and reaches the right on the last, gliding a little further on each.
 
 6
-00:00:21.898 --> 00:00:29.224
+00:00:16.702 --> 00:00:23.655
 Put it on a background slide (Insert ▸ Background slide) and it stays on screen all the way. Your presentation goes back as it was now.

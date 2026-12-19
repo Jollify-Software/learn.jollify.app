@@ -1,13 +1,21 @@
 WEBVTT
 
 1
-00:00:00.017 --> 00:00:03.793
+00:00:00.035 --> 00:00:01.453
 Click the thing you want to change: this heading.
 
 2
-00:00:03.793 --> 00:00:07.419
+00:00:01.453 --> 00:00:04.771
 The Style panel shows how it looks. Open Style…
 
 3
-00:00:09.805 --> 00:00:15.556
+00:00:04.771 --> 00:00:06.669
+Press the square beside Colour…
+
+4
+00:00:06.669 --> 00:00:08.302
+…and choose a colour.
+
+5
+00:00:08.302 --> 00:00:13.865
 …and choose a colour. Its font, size and spacing are here too.

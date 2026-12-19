@@ -40,7 +40,7 @@ Press Insert on the top bar ▸ Chart. A bar chart with sample numbers goes wher
 
 ## Top bar
 
-Things for the whole report: Insert, Theme, Undo and Redo, Help, and making a PDF.
+Things for the whole report: Insert, Undo and Redo, Help, and making a PDF.
 
 ## Related
 

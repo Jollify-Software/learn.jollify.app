@@ -9,12 +9,12 @@
     "isCollection": false,
     "info": {
       "name": "Learn Jollify: Change an item\u2019s title or picture",
-      "description": "Select it, and change them under Details."
+      "description": "Select it in the list."
     },
     "items": [],
     "level": 0,
     "isActive": false,
-    "description": "Select it, and change them under Details.",
+    "description": "Select it in the list.",
     "date": null,
     "showItems": false,
     "order": null,

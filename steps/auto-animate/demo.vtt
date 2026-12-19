@@ -1,17 +1,17 @@
 WEBVTT
 
 1
-00:00:00.648 --> 00:00:05.668
+00:00:00.839 --> 00:00:05.878
 These two slides have the same heading; the second adds a line.
 
 2
-00:00:05.668 --> 00:00:07.925
+00:00:05.878 --> 00:00:08.026
 Click the first slide's heading.
 
 3
-00:00:07.929 --> 00:00:13.884
+00:00:08.035 --> 00:00:13.689
 Press Auto-animate, on the Style panel's title bar: this slide now flows into the next.
 
 4
-00:00:13.889 --> 00:00:21.266
+00:00:13.698 --> 00:00:20.757
 When you present, the heading and the first line glide into place and the new line fades in. Press it again to turn it off.

@@ -18,7 +18,7 @@ Put the cursor where they go, then press Insert on the top bar ▸ Cards from a 
 
 ## Top bar
 
-Things for the whole website: Insert, Theme, Undo and Redo, Help, and Export to put it online.
+Things for the whole website: Insert, Undo and Redo, Help, and Export to put it online.
 
 ## Related
 

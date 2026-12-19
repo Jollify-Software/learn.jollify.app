@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-16"
+updated: "2026-12-18"
 pagetitle: "Write a chapter"
 pageurl: "https://learn.jollify.app/how-to/report/writer/write-a-chapter/"
 pageimage: "https://learn.jollify.app/media/report-write.png"
@@ -9,13 +9,13 @@ panel: writer
 order: 0
 demo: report-write
 applies: [browser, windows, android]
-description: "Click the chapter in the Outline and type in the Writer."
+description: "Press Split on the top bar, so the words and the pages are side by side."
 template: writing
 ---
 
 # Write a chapter
 
-Click the chapter in the Outline and type in the Writer. The Pages beside it show it laid out as printed pages as you go.
+Press Split on the top bar, so the words and the pages are side by side. Click the chapter in the Outline and type in the Writer. The Pages beside it show it laid out as printed pages as you go.
 
 <section class="stepper" data-steps="../../../../steps/report-write/steps.json" aria-label="Show me: Write a chapter" data-pagefind-ignore>
 <div class="stepper-head"><h2 id="show-me">Show me</h2><div class="tabs" role="tablist" aria-label="Show me as"><button type="button" role="tab" id="sm-report-write-t1" aria-controls="sm-report-write-p1" aria-selected="true">Step by step</button><button type="button" role="tab" id="sm-report-write-t2" aria-controls="sm-report-write-p2" aria-selected="false">Watch it</button></div></div>

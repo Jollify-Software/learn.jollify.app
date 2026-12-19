@@ -154,12 +154,12 @@
     "isCollection": false,
     "info": {
       "name": "Learn Jollify: Save my work",
-      "description": "Your work is kept in this browser as you go: the bottom bar says Saved."
+      "description": "Your work is kept in this browser as you go: you don\u2019t need to press anything."
     },
     "items": [],
     "level": 0,
     "isActive": false,
-    "description": "Your work is kept in this browser as you go: the bottom bar says Saved.",
+    "description": "Your work is kept in this browser as you go: you don\u2019t need to press anything.",
     "date": null,
     "showItems": false,
     "order": null,

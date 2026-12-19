@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-16"
+updated: "2026-12-18"
 pagetitle: "Change an item’s title or picture"
 pageurl: "https://learn.jollify.app/how-to/package/details/change-an-items-title-or-picture/"
 pageimage: "https://learn.jollify.app/images/share-card.png"
@@ -8,13 +8,13 @@ kinds: [package]
 panel: details
 order: 0
 applies: [browser, windows, android]
-description: "Select it, and change them under Details."
+description: "Select it in the list."
 template: writing
 ---
 
 # Change an item’s title or picture
 
-Select it, and change them under Details.
+Select it in the list. Its Title and Thumbnail are under the list: type a new title, or choose another picture.
 
 ## Details
 

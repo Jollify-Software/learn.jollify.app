@@ -1,17 +1,17 @@
 WEBVTT
 
 1
-00:00:00.028 --> 00:00:03.726
+00:00:00.040 --> 00:00:03.706
 Press Split, to see the Editor beside the slides.
 
 2
-00:00:03.741 --> 00:00:05.745
+00:00:04.076 --> 00:00:06.079
 Type the first line…
 
 3
-00:00:07.666 --> 00:00:12.061
+00:00:08.003 --> 00:00:12.405
 …then press Shift+Enter, not Enter, and type the next line.
 
 4
-00:00:14.756 --> 00:00:22.469
+00:00:15.182 --> 00:00:23.072
 The slide keeps them one under the other. The Editor shows the kept break as a \ at the end of the line; Shift+Enter does the same while you change words on the slide.

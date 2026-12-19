@@ -38,12 +38,12 @@
     "isCollection": false,
     "info": {
       "name": "Learn Jollify: Write a chapter",
-      "description": "Click the chapter in the Outline and type in the Writer."
+      "description": "Press Split on the top bar, so the words and the pages are side by side."
     },
     "items": [],
     "level": 0,
     "isActive": false,
-    "description": "Click the chapter in the Outline and type in the Writer.",
+    "description": "Press Split on the top bar, so the words and the pages are side by side.",
     "date": null,
     "showItems": false,
     "order": null,

@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-17"
+updated: "2026-12-18"
 pagetitle: "The basics"
 pageurl: "https://learn.jollify.app/writing/basics/"
 pageimage: "https://learn.jollify.app/images/share-card.png"
@@ -29,12 +29,15 @@ here, **Shared into Jollify** asks what it becomes: a **Note**, a **Presentation
 
 ## Keeping a copy of everything {#keeping-a-copy-of-everything}
 
-Your documents live in this browser. On the home page, **Backup**, then **Back up all documents…** saves every
-document in one file, and **Restore from backup…** brings them back. Your pictures, fonts and other files are kept
-separately: on the **Files** tab, select them all (Ctrl+A in the list), then **Download** saves them, folders and
-all, in one zip. When you're signed in,
+Your documents live in this browser. On the home page, **Backup**, then **Back up everything…** saves them
+all in one file, with your pictures, fonts and other files, and **Restore from backup…** brings everything back. To
+save only your files, go to the **Files** tab, select them all (Ctrl+A in the list), then **Download**. When you're signed in,
 **Profile**, then **Export my data**, gives you all of it in one file: what your account keeps, your documents, and
 your files and folders.
+
+**Delete my account** is at the end of the same page. Your account, and what Jollify keeps for it online, go after 7 days;
+sign in before then and nothing is deleted. The documents in this browser stay. A paid plan ends then too, and
+a shop on your website stops selling.
 
 ## Writing without the preview {#writing-without-the-preview}
 
@@ -54,7 +57,7 @@ one at a time.
 ## Headings {#headings}
 
 A line starting with `#` is a heading. In a presentation a heading starts a new slide (three dashes
-on a line of their own always do); in a report a `#` heading starts a new chapter on a new page.
+on a line of their own always do); in a report a `#` heading starts a new chapter.
 
 ```markdown
 # Our year
@@ -62,7 +65,7 @@ on a line of their own always do); in a report a `#` heading starts a new chapte
 ## What went well
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=basics#headings-headings){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=basics#headings){.try}
 
 
 You get a big heading, then a smaller one under it.
@@ -75,7 +78,7 @@ Put two stars round words to make them bold, and one star to make them italic.
 This is **important**, and this is *a little different*.
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=basics#bold-and-italic-bold-and-italic){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=basics#bold-and-italic){.try}
 
 
 You get: This is **important**, and this is *a little different*.
@@ -95,7 +98,7 @@ Mary had a little lamb,\
 Its fleece was white as snow.
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=basics#keeping-lines-apart-keeping-lines-apart){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=basics#keeping-lines-apart){.try}
 
 
 You get the two lines one under the other, with no gap between them.
@@ -115,7 +118,7 @@ spaces to put it under the one above.
 2. Mix the flour and butter
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=basics#lists-lists){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=basics#lists){.try}
 
 
 You get a bulleted list with two pears under "Pears", and a numbered list.
@@ -130,7 +133,7 @@ Start a list item with `[ ]` for an empty tick box, or `[x]` for a ticked one.
 - [ ] Collect the consent forms
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=basics#checklists-checklists){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=basics#checklists){.try}
 
 
 You get a list with tick boxes, the first two ticked.
@@ -143,7 +146,7 @@ Put the words in square brackets and the web address in round brackets straight 
 Read more on [our website](https://jollify.app).
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=basics#links-links){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=basics#links){.try}
 
 
 You get "our website" as a link: clicking it opens the page.
@@ -158,7 +161,7 @@ your files; in a report, typing `](` lists your pictures.
 ![The team at the summer fair](https://jollify.app/images/logo.svg)
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=basics#pictures-pictures){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=basics#pictures){.try}
 
 
 You get the picture, with its description for screen readers.
@@ -174,7 +177,7 @@ Draw a table with `|` between the cells. The second line, of dashes, separates t
 | June  | 1,850    |
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=basics#tables-tables){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=basics#tables){.try}
 
 
 You get a table with a heading row. A `:` on the right of the dashes lines that column's numbers up
@@ -189,7 +192,7 @@ themes use classes for special looks; a class needs two letters or more.
 Every walk is free. {.lead}
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=basics#classes-and-attributes-classes-and-attributes){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=basics#classes-and-attributes){.try}
 
 
 You get the paragraph with the class `lead`. What a class looks like is up to the theme: the guide
@@ -205,7 +208,7 @@ those words. This works in presentations and reports.
 The coach leaves at [8:45 sharp]{.accent}.
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=basics#highlight-a-few-words-highlight-a-few-words){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=basics#highlight-a-few-words){.try}
 
 
 You get "8:45 sharp" styled on its own by the theme, often in the theme's accent colour.
@@ -226,7 +229,7 @@ On the right.
 :::
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=basics#blocks-blocks){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=basics#blocks){.try}
 
 
 You get two columns side by side.
@@ -257,7 +260,7 @@ x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
 $$
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=basics#formulas-and-music-formulas-and-music){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=basics#formulas-and-music){.try}
 
 
 You get the first formula drawn in the sentence and the second on its own line. A tune typed in
@@ -284,7 +287,7 @@ reads them:
 ![Summer Fair](<assets/word-art/Summer Fair.svg>)
 ```
 
-[Try it in Jollify](https://jollify.app/app/#/edit?example=basics#word-art-word-art){.try}
+[Try it in Jollify](https://jollify.app/app/#/edit?example=basics#word-art){.try}
 
 
 Change one later from ⋯ on its card ▸ Edit, or put the cursor on it and press Insert › Word art…:

@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-16"
+updated: "2026-12-18"
 pagetitle: "Put the website online"
 pageurl: "https://learn.jollify.app/how-to/website/top/put-the-website-online/"
 pageimage: "https://learn.jollify.app/media/site-online.png"
@@ -9,13 +9,13 @@ panel: top
 order: 7
 demo: site-online
 applies: [browser, windows, android]
-description: "Press Export ▸ Put it online…, or save it ready to upload to your own web host."
+description: "Press Export ▸ Put it online… ▸ Download the website, and unzip the file."
 template: writing
 ---
 
 # Put the website online
 
-Press Export ▸ Put it online…, or save it ready to upload to your own web host.
+Press Export ▸ Put it online… ▸ Download the website, and unzip the file. Put the folder online with one of the companies the window lists, such as Netlify: drag it onto their page, and they give you its address. If you have a web host already, Website, ready to upload… gives you the same file for them.
 
 <section class="stepper" data-steps="../../../../steps/site-online/steps.json" aria-label="Show me: Put the website online" data-pagefind-ignore>
 <div class="stepper-head"><h2 id="show-me">Show me</h2><div class="tabs" role="tablist" aria-label="Show me as"><button type="button" role="tab" id="sm-site-online-t1" aria-controls="sm-site-online-p1" aria-selected="true">Step by step</button><button type="button" role="tab" id="sm-site-online-t2" aria-controls="sm-site-online-p2" aria-selected="false">Watch it</button></div></div>
@@ -40,7 +40,7 @@ Press Export ▸ Put it online…, or save it ready to upload to your own web ho
 
 ## Top bar
 
-Things for the whole website: Insert, Theme, Undo and Redo, Help, and Export to put it online.
+Things for the whole website: Insert, Undo and Redo, Help, and Export to put it online.
 
 ## Related
 

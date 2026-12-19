@@ -1,21 +1,21 @@
 WEBVTT
 
 1
-00:00:00.015 --> 00:00:03.710
+00:00:00.032 --> 00:00:01.423
 Click the thing that should wait for a press.
 
 2
-00:00:03.710 --> 00:00:06.059
+00:00:01.423 --> 00:00:03.798
 Open Animate in the Style panel.
 
 3
-00:00:06.059 --> 00:00:08.620
+00:00:03.798 --> 00:00:06.196
 Choose how it comes in: Fade in.
 
 4
-00:00:08.620 --> 00:00:10.360
+00:00:06.196 --> 00:00:07.725
 Preview shows it arriving.
 
 5
-00:00:12.471 --> 00:00:17.369
+00:00:09.801 --> 00:00:14.462
 When you present, it waits for your press of Next.

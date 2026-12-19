@@ -25,7 +25,7 @@
 </head>
 
 <body>
-    <a class="skip-link" href="#main">Skip to the page</a>
+    <a class="skip-link" href="#page-title">Skip to the page</a>
     <header class="site-header"><div class="wrap">
         <a class="brand" href="../../">Jollify <small>Learn</small></a>
         <nav class="site-nav" aria-label="Sections">
@@ -55,7 +55,7 @@
     <nav class="doc-side" aria-label="Pages near this one" data-pagefind-ignore=""><p class="group"><a href="../../writing/">Writing guide</a></p><ul><li><a href="../../writing/basics/">The basics</a></li><li><a href="../../writing/presentation/">Presentations</a></li><li><a href="../../writing/report/" aria-current="page">Reports</a></li><li><a href="../../writing/website/">Websites</a></li><li><a href="../../writing/vr/">VR presentations</a></li><li><a href="../../writing/venues/">Venues</a></li><li><a href="../../cheat-sheet/">Cheat sheets</a></li></ul></nav>
     <article class="doc doc-main">
         <nav class="breadcrumbs" aria-label="Breadcrumbs"><ol><li><a href="../../">Learn</a></li><li><a href="../">Writing guide</a></li><li aria-current="page">Reports</li></ol></nav>
-        <h1>Reports</h1>
+        <h1 id="page-title" tabindex="-1">Reports</h1>
         <p class="cheat-link" data-pagefind-ignore=""><a href="../../cheat-sheet/report/">Cheat sheet, to print</a></p>
         <section class="section-1 section-reports" data-level="H1">
 
@@ -65,15 +65,15 @@ you are writing, at the cursor, and the Pages move to it.</p>
 <section class="section-1 section-chapters" data-level="H2">
 <h2 id="chapters">Chapters</h2>
 <p>Each <code>#</code> heading starts a chapter. Chapters run on, one after another, so short ones share a page.
-<code>##</code> and <code>###</code> headings go in the contents under it.</p>
+The contents lists the chapters; <code>##</code> and <code>###</code> headings are the parts inside one.</p>
 <pre><code class="markdown"># Our year
 
 ## Highlights
 
 The harbour walks ran every weekend from April.
 </code></pre>
-<p><a href="https://jollify.app/app/#/report?example=report#chapters-chapters" class="try" target="_blank">Try it in Jollify</a></p>
-<p>You get a chapter, listed in the contents with "Highlights" under it. To start a chapter on a new page,
+<p><a href="https://jollify.app/app/#/report?example=report#chapters" class="try" target="_blank">Try it in Jollify</a></p>
+<p>You get a chapter called "Our year", listed in the contents, with a part called "Highlights" in it. To start a chapter on a new page,
 choose Start on a new page in its ⋯ menu in the chapter list, or put <code>{.new-page}</code> on its <code>#</code> heading.</p>
 </section>
 <section class="section-2 section-a-page-that-isn-t-counted" data-level="H2">
@@ -84,7 +84,7 @@ or a foreword.</p>
 
 Thank you for reading our plan.
 </code></pre>
-<p><a href="https://jollify.app/app/#/report?example=report#a-page-that-isn-t-counted-a-page-that-isn-t-counted" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/report?example=report#a-page-that-isn-t-counted" class="try" target="_blank">Try it in Jollify</a></p>
 <p>You get a page before the contents, without a page number.</p>
 </section>
 <section class="section-3 section-a-kicker-and-a-lead" data-level="H2">
@@ -97,7 +97,7 @@ Thank you for reading our plan.
 
 Every walk is free, and always will be. {.lead}
 </code></pre>
-<p><a href="https://jollify.app/app/#/report?example=report#a-kicker-and-a-lead-a-kicker-and-a-lead" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/report?example=report#a-kicker-and-a-lead" class="try" target="_blank">Try it in Jollify</a></p>
 <p>You get a small capital line over the heading, and a larger first paragraph.</p>
 </section>
 <section class="section-4 section-a-callout" data-level="H2">
@@ -109,7 +109,7 @@ Every walk is free, and always will be. {.lead}
 Wear boots: the cliff path is muddy after rain.
 :::
 </code></pre>
-<p><a href="https://jollify.app/app/#/report?example=report#a-callout-a-callout" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/report?example=report#a-callout" class="try" target="_blank">Try it in Jollify</a></p>
 <p>You get the sentence in a coloured box. A <code>banner</code> is a strip across the page, and a <code>card</code> a
 rounded panel:</p>
 <pre><code class="markdown">::: banner
@@ -128,7 +128,7 @@ dark card.</p>
 <p>Add <code>{.bleed}</code> to a picture to run it out to the edges of the paper.</p>
 <pre><code class="markdown">![The team at the summer camp](https://jollify.app/images/logo.svg){.bleed}
 </code></pre>
-<p><a href="https://jollify.app/app/#/report?example=report#pictures-to-the-edge-pictures-to-the-edge" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/report?example=report#pictures-to-the-edge" class="try" target="_blank">Try it in Jollify</a></p>
 <p>You get the picture across the full width of the page, with no white margin either side.</p>
 </section>
 <section class="section-6 section-text-in-columns" data-level="H2">
@@ -142,7 +142,7 @@ The new benches went in at the start of May, paid for by the summer fair.
 Volunteers painted them in the harbour's colours, and the school chose the names.
 ::::
 </code></pre>
-<p><a href="https://jollify.app/app/#/report?example=report#text-in-columns-text-in-columns" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/report?example=report#text-in-columns" class="try" target="_blank">Try it in Jollify</a></p>
 <p>You get the paragraphs set in two columns.</p>
 </section>
 <section class="section-7 section-numbered-promises" data-level="H2">
@@ -156,7 +156,7 @@ is the box's heading.</p>
 2. **Better paths.** The cliff path resurfaced.
 :::
 </code></pre>
-<p><a href="https://jollify.app/app/#/report?example=report#numbered-promises-numbered-promises" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/report?example=report#numbered-promises" class="try" target="_blank">Try it in Jollify</a></p>
 <p>You get two large numbered boxes, each with a bold heading.</p>
 </section>
 <section class="section-8 section-shapes" data-level="H2">
@@ -178,7 +178,7 @@ the right, the units above them.</p>
 | **Total** | **6,200** | **7,600** |
 :::
 </code></pre>
-<p><a href="https://jollify.app/app/#/report?example=report#a-table-of-figures-a-table-of-figures" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/report?example=report#a-table-of-figures" class="try" target="_blank">Try it in Jollify</a></p>
 <p>You get a clean table of figures with a total row under a double rule.</p>
 </section>
 <section class="section-10 section-charts" data-level="H2">
@@ -195,7 +195,7 @@ Type it as below, or Insert the example here and change the rows.</p>
 | June  | 240 |
 :::
 </code></pre>
-<p><a href="https://jollify.app/app/#/report?example=report#charts-charts" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/report?example=report#charts" class="try" target="_blank">Try it in Jollify</a></p>
 <p>You get a line chart in the report's colours.</p>
 </section>
 <section class="section-11 section-diagrams" data-level="H2">
@@ -208,7 +208,7 @@ block, or keep them in a file and name it with <code>src=</code>, as in <code>::
 { "type": "process", "nodes": [ { "id": "a", "text": "Fill in the form" }, { "id": "b", "text": "Meet the team" }, { "id": "c", "text": "First shift" } ] }
 :::
 </code></pre>
-<p><a href="https://jollify.app/app/#/report?example=report#diagrams-diagrams" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/report?example=report#diagrams" class="try" target="_blank">Try it in Jollify</a></p>
 <p>You get three steps joined by arrows, drawn in the report's colours and kept to a modest height on
 the page.</p>
 </section>
@@ -221,7 +221,7 @@ them.</p>
 
 Each bed is a circle, so its area is $\pi r^2$ where $r$ is half its width.
 </code></pre>
-<p><a href="https://jollify.app/app/#/report?example=report#formulas-and-music-in-a-report-formulas-and-music-in-a-report" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/report?example=report#formulas-and-music-in-a-report" class="try" target="_blank">Try it in Jollify</a></p>
 <p>You get the formulas drawn in the sentence, on the page and in the PDF.</p>
 </section>
 <section class="section-13 section-footnotes" data-level="H2">
@@ -233,7 +233,7 @@ Walkers rose by half.[^1]
 
 [^1]: From the counts at the harbour gate.
 </code></pre>
-<p><a href="https://jollify.app/app/#/report?example=report#footnotes-footnotes" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/report?example=report#footnotes" class="try" target="_blank">Try it in Jollify</a></p>
 <p>You get a small number after "half", and the note at the foot of that page.</p>
 </section>
 <section class="section-14 section-references" data-level="H2">
@@ -243,7 +243,7 @@ Walkers rose by half.[^1]
 
 Walkers rose by half [@smith2020, p. 12].
 </code></pre>
-<p><a href="https://jollify.app/app/#/report?example=report#references-references" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/report?example=report#references" class="try" target="_blank">Try it in Jollify</a></p>
 <p>You get (Smith, 2020, p. 12), linked to its entry in the list of references at the end of the report. <strong>Report settings &gt; References</strong> chooses how they show (in the text, as footnotes, or numbered [1]), the style, and the list's heading, and whether it lists everything or only what's cited. <strong>Insert &gt; For a paper &gt; Bibliography here</strong> puts the list at the cursor instead of at the end.</p>
 </section>
 <section class="section-15 section-numbered-tables-and-pictures" data-level="H2">
@@ -259,7 +259,7 @@ Table: Walkers by month {#tbl:walkers-by-month}
 
 Most came in May (@tbl:walkers-by-month).
 </code></pre>
-<p><a href="https://jollify.app/app/#/report?example=report#numbered-tables-and-pictures-numbered-tables-and-pictures" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/report?example=report#numbered-tables-and-pictures" class="try" target="_blank">Try it in Jollify</a></p>
 <p>You get "<strong>Table 1.</strong> Walkers by month" with the table, and "Table 1" in the sentence, linked to the table. Move tables around and the numbers follow.</p>
 </section>
 <section class="section-16 section-a-paper-title-authors-abstract-and-numbered-headings" data-level="H2">
@@ -280,7 +280,7 @@ The method is in @sec:method.
 
 ## Thanks {.unnumbered}
 </code></pre>
-<p><a href="https://jollify.app/app/#/report?example=report#a-paper-title-authors-abstract-and-numbered-headings-a-paper-title-authors-abstract-and-numbered-headings" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/report?example=report#a-paper-title-authors-abstract-and-numbered-headings" class="try" target="_blank">Try it in Jollify</a></p>
 <p>You get "1 Introduction" and "1.1 Method", and "Section 1.1" in the sentence. <code>{.unnumbered}</code> leaves a heading without
 a number. The contents shows the numbers too.</p>
 <p><strong>New &gt; Report &gt; From a template &gt; Scientific paper</strong> starts you with all of this, in two columns, with a figure, a
@@ -295,7 +295,7 @@ the title, the abstract and anything wide go across both. <strong>Insert &gt; Pi
 
 The routes along the seafront and the cliff path. {.caption}
 </code></pre>
-<p><a href="https://jollify.app/app/#/report?example=report#two-columns-two-columns" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/report?example=report#two-columns" class="try" target="_blank">Try it in Jollify</a></p>
 <p>An equation with a label shows its number at the right, "(1)":</p>
 <pre><code class="markdown">$$
 \Delta r = r_{\text{end}} - r_{\text{start}}
@@ -317,7 +317,7 @@ The [promenade]{ix="promenade" ix-see="seafront"} is the same walk.
 ::: index
 :::
 </code></pre>
-<p><a href="https://jollify.app/app/#/report?example=report#an-index-an-index" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/report?example=report#an-index" class="try" target="_blank">Try it in Jollify</a></p>
 </section>
 <section class="section-19 section-a-form-to-fill-in" data-level="H2">
 <h2 id="a-form-to-fill-in">A form to fill in</h2>
@@ -331,7 +331,7 @@ handwriting; on screen it can be typed into.</p>
 
 Town [ ]{.field type=choice name=town choices="Felixstowe, Southwold"}
 </code></pre>
-<p><a href="https://jollify.app/app/#/report?example=report#a-form-to-fill-in-a-form-to-fill-in" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/report?example=report#a-form-to-fill-in" class="try" target="_blank">Try it in Jollify</a></p>
 </section>
 <section class="section-20 section-a-new-page" data-level="H2">
 <h2 id="a-new-page">A new page</h2>
@@ -345,7 +345,7 @@ The summary comes first.
 
 Line by line.
 </code></pre>
-<p><a href="https://jollify.app/app/#/report?example=report#a-new-page-a-new-page" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/report?example=report#a-new-page" class="try" target="_blank">Try it in Jollify</a></p>
 <p>You get "The details" at the top of a new page.</p>
 </section>
 <section class="section-21 section-a-coloured-page" data-level="H2">
@@ -356,21 +356,21 @@ words. Give a colour's name or its code. A chapter in colour starts on a page of
 
 Thank you for reading our plan.
 </code></pre>
-<p><a href="https://jollify.app/app/#/report?example=report#a-coloured-page-a-coloured-page" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/report?example=report#a-coloured-page" class="try" target="_blank">Try it in Jollify</a></p>
 <p>You get a navy page with white words, and the chapter after it starts on a new page.</p>
 </section>
 <section class="section-22 section-a-video" data-level="H2">
 <h2 id="a-video">A video</h2>
 <p>Paper can't play a video, so a YouTube or Vimeo link prints as its title, with its address in a footnote at
 the foot of the page. Both are links in a PDF or on screen. With no title it prints the address alone, on the line.</p>
-<pre><code class="markdown">![video: The lake walk](https://youtu.be/dQw4w9WgXcQ)
+<pre><code class="markdown">![video: The lake walk](https://youtu.be/aqz-KE-bpKQ)
 </code></pre>
-<p><a href="https://jollify.app/app/#/report?example=report#a-video-a-video" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/report?example=report#a-video" class="try" target="_blank">Try it in Jollify</a></p>
 <p>You get "The lake walk", and the video's address at the foot of the page. To let people scan it from the
 page, turn on <strong>A QR code beside each video</strong> in Report settings: every video gets one, and it's off until
 you do. It's the <code>VideoQr: true</code> line in the settings file.</p>
 <p>For one video to differ from the rest, put <code>{.qr}</code> or <code>{.no-qr}</code> straight after its line:</p>
-<pre><code class="markdown">![video: The lake walk](https://youtu.be/dQw4w9WgXcQ){.qr}
+<pre><code class="markdown">![video: The lake walk](https://youtu.be/aqz-KE-bpKQ){.qr}
 </code></pre>
 </section>
 <section class="section-23 section-a-qr-code" data-level="H2">
@@ -381,7 +381,7 @@ you do. It's the <code>VideoQr: true</code> line in the settings file.</p>
 ::: qr https://jollify.app
 :::
 </code></pre>
-<p><a href="https://jollify.app/app/#/report?example=report#a-qr-code-a-qr-code" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/report?example=report#a-qr-code" class="try" target="_blank">Try it in Jollify</a></p>
 <p>You get a QR code that opens the address.</p>
 </section>
 <section class="section-24 section-moving-between-pages-on-a-phone" data-level="H2">
@@ -441,7 +441,7 @@ websites and venues too). The package keeps its own copy; <strong>Play</strong> 
 </section>
 </section>
 
-        <p class="updated">Updated 2026-12-16</p>
+        <p class="updated">Updated 2026-12-18</p>
         <nav class="prev-next" aria-label="Previous and next" data-pagefind-ignore="">
             <a class="prev" rel="prev" href="../presentation/"><small>Previous</small>Presentations</a>
             <a class="next" rel="next" href="../website/"><small>Next</small>Websites</a>

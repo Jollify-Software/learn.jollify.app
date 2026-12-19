@@ -25,7 +25,7 @@
 </head>
 
 <body>
-    <a class="skip-link" href="#main">Skip to the page</a>
+    <a class="skip-link" href="#page-title">Skip to the page</a>
     <header class="site-header"><div class="wrap">
         <a class="brand" href="../../">Jollify <small>Learn</small></a>
         <nav class="site-nav" aria-label="Sections">
@@ -55,7 +55,7 @@
     <nav class="doc-side" aria-label="Pages near this one" data-pagefind-ignore=""><p class="group"><a href="../../writing/">Writing guide</a></p><ul><li><a href="../../writing/basics/">The basics</a></li><li><a href="../../writing/presentation/">Presentations</a></li><li><a href="../../writing/report/">Reports</a></li><li><a href="../../writing/website/" aria-current="page">Websites</a></li><li><a href="../../writing/vr/">VR presentations</a></li><li><a href="../../writing/venues/">Venues</a></li><li><a href="../../cheat-sheet/">Cheat sheets</a></li></ul></nav>
     <article class="doc doc-main">
         <nav class="breadcrumbs" aria-label="Breadcrumbs"><ol><li><a href="../../">Learn</a></li><li><a href="../">Writing guide</a></li><li aria-current="page">Websites</li></ol></nav>
-        <h1>Websites</h1>
+        <h1 id="page-title" tabindex="-1">Websites</h1>
         <p class="cheat-link" data-pagefind-ignore=""><a href="../../cheat-sheet/website/">Cheat sheet, to print</a></p>
         <section class="section-1 section-websites" data-level="H1">
 
@@ -79,7 +79,7 @@ order: 2
 
 We are a small team in the village.
 </code></pre>
-<p><a href="https://jollify.app/app/#/site?example=website#a-page-s-title-and-order-a-page-s-title-and-order" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/site?example=website#a-page-s-title-and-order" class="try" target="_blank">Try it in Jollify</a></p>
 <p>You get a page called "About us", second in the site's menu. The page's file name becomes its web
 address, so a page called <code>about</code> is at <code>about/</code>.</p>
 </section>
@@ -95,7 +95,7 @@ parent: Our menu
 
 # Cakes
 </code></pre>
-<p><a href="https://jollify.app/app/#/site?example=website#menus-menus" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/site?example=website#menus" class="try" target="_blank">Try it in Jollify</a></p>
 <p>You get a "Cakes" item grouped under "Our menu". A page with <code>menu: false</code> is still built and can be
 linked to, but is not in the menu.</p>
 </section>
@@ -113,7 +113,7 @@ Walks, talks and a summer fair.
 
 Saturdays, ten till four.
 </code></pre>
-<p><a href="https://jollify.app/app/#/site?example=website#panels-panels" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/site?example=website#panels" class="try" target="_blank">Try it in Jollify</a></p>
 <p>You get two panels; a link to <code>#times</code> jumps to the second.</p>
 </section>
 <section class="section-4 section-links-to-your-other-pages" data-level="H2">
@@ -123,7 +123,7 @@ Saturdays, ten till four.
 
 See [who we are](about/) or email [hello@example.com](mailto:hello@example.com).
 </code></pre>
-<p><a href="https://jollify.app/app/#/site?example=website#links-to-your-other-pages-links-to-your-other-pages" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/site?example=website#links-to-your-other-pages" class="try" target="_blank">Try it in Jollify</a></p>
 <p>You get a link to the About page, and one that opens an email to you. Jollify writes the email
 address in a way that spam robots find hard to read, but visitors see it as normal.</p>
 </section>
@@ -136,7 +136,7 @@ All our cakes are made on site.[^1]
 
 [^1]: Apart from the gluten-free brownies, which come from a local bakery.
 </code></pre>
-<p><a href="https://jollify.app/app/#/site?example=website#footnotes-footnotes" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/site?example=website#footnotes" class="try" target="_blank">Try it in Jollify</a></p>
 <p>You get a small number after "on site", and the note at the bottom of the page with a link back.</p>
 </section>
 <section class="section-6 section-pictures-on-a-page" data-level="H2">
@@ -147,7 +147,7 @@ path for you.</p>
 
 ![The garden in June](https://jollify.app/images/logo.svg)
 </code></pre>
-<p><a href="https://jollify.app/app/#/site?example=website#pictures-on-a-page-pictures-on-a-page" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/site?example=website#pictures-on-a-page" class="try" target="_blank">Try it in Jollify</a></p>
 <p>You get the picture on the page, with its description for screen readers.</p>
 </section>
 <section class="section-7 section-shapes" data-level="H2">
@@ -160,7 +160,7 @@ lets you pick one. On its <strong>Built in</strong> tab, about 40 that come with
 Open **now**
 :::
 </code></pre>
-<p><a href="https://jollify.app/app/#/site?example=website#shapes-shapes" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/site?example=website#shapes" class="try" target="_blank">Try it in Jollify</a></p>
 <p>You get a pink eight-pointed star with "Open now" in the middle.</p>
 </section>
 <section class="section-8 section-formulas-and-music-on-a-page" data-level="H2">
@@ -172,7 +172,7 @@ them. The website carries each one itself, so it needs nothing else when it is o
 
 This week: why $a^2 + b^2 = c^2$ works for every right-angled triangle.
 </code></pre>
-<p><a href="https://jollify.app/app/#/site?example=website#formulas-and-music-on-a-page-formulas-and-music-on-a-page" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/site?example=website#formulas-and-music-on-a-page" class="try" target="_blank">Try it in Jollify</a></p>
 <p>You get the formula drawn in the sentence.</p>
 </section>
 <section class="section-9 section-tables-on-a-page" data-level="H2">
@@ -185,7 +185,7 @@ This week: why $a^2 + b^2 = c^2$ works for every right-angled triangle.
 | Adult  | £5    |
 | Child  | Free  |
 </code></pre>
-<p><a href="https://jollify.app/app/#/site?example=website#tables-on-a-page-tables-on-a-page" class="try" target="_blank">Try it in Jollify</a></p>
+<p><a href="https://jollify.app/app/#/site?example=website#tables-on-a-page" class="try" target="_blank">Try it in Jollify</a></p>
 <p>You get a table of prices, the prices lined up on the right.</p>
 </section>
 <section class="section-10 section-styling-something-on-the-page" data-level="H2">
@@ -295,6 +295,9 @@ Stripe…</strong>. Stripe's own pages ask for your details and your bank. The m
 your sales, refunds and payouts there. When you come back, Site settings says whether buyers can pay. <strong>Put it online…</strong>
 then sends your things for sale to Jollify before you download the website, so the basket knows the real prices and
 how many are left. Until then, the website still works, and its basket says it isn't taking payments yet.</p>
+<p>If you delete your Jollify account, your shop stops selling when the account goes. Your website stays online wherever you
+put it, so take it down or remove the things for sale. Jollify keeps a record of what the shop sold, for its own accounts,
+with none of your buyers' details. Your Stripe account stays yours.</p>
 </section>
 <section class="section-15 section-from-a-publisher-newsletter" data-level="H2">
 <h2 id="from-a-publisher-newsletter">From a Publisher newsletter</h2>
@@ -326,7 +329,7 @@ websites and venues too). The package keeps its own copy; <strong>Play</strong> 
 </section>
 </section>
 
-        <p class="updated">Updated 2026-12-16</p>
+        <p class="updated">Updated 2026-12-18</p>
         <nav class="prev-next" aria-label="Previous and next" data-pagefind-ignore="">
             <a class="prev" rel="prev" href="../report/"><small>Previous</small>Reports</a>
             <a class="next" rel="next" href="../vr/"><small>Next</small>VR presentations</a>

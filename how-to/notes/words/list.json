@@ -1,0 +1,60 @@
+[
+  {
+    "id": "index",
+    "name": "Learn Jollify: The note",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/notes/words/index",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: The note",
+      "description": "The words of your note. Type as you would anywhere: a heading, short lines, a list."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "The words of your note. Type as you would anywhere: a heading, short lines, a list.",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  },
+  {
+    "id": "write-a-note",
+    "name": "Learn Jollify: Write a note that makes a good presentation or report",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "how-to/notes/words/write-a-note",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: Write a note that makes a good presentation or report",
+      "description": "Type as you would anywhere."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "Type as you would anywhere.",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  }
+]

@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-16"
+updated: "2026-12-18"
 pagetitle: "Show it in a headset"
 pageurl: "https://learn.jollify.app/how-to/vr/top/show-it-in-a-headset/"
 pageimage: "https://learn.jollify.app/media/vr-headset.png"
@@ -9,13 +9,13 @@ panel: top
 order: 3
 demo: vr-headset
 applies: [browser, windows, android]
-description: "Use Export ▸ Put it online…, then open its address in the headset’s browser."
+description: "Press Export ▸ Put it online… ▸ Download it as a website, and unzip the file."
 template: writing
 ---
 
 # Show it in a headset
 
-Use Export ▸ Put it online…, then open its address in the headset’s browser.
+Press Export ▸ Put it online… ▸ Download it as a website, and unzip the file. Put the folder online with one of the companies the window lists, such as Netlify: drag it onto their page, and they give you an address. Paste that address into the window, and it draws a code. Scan the code with the headset, or type the address in its browser, then choose Enter VR.
 
 <section class="stepper" data-steps="../../../../steps/vr-headset/steps.json" aria-label="Show me: Show it in a headset" data-pagefind-ignore>
 <div class="stepper-head"><h2 id="show-me">Show me</h2><div class="tabs" role="tablist" aria-label="Show me as"><button type="button" role="tab" id="sm-vr-headset-t1" aria-controls="sm-vr-headset-p1" aria-selected="true">Step by step</button><button type="button" role="tab" id="sm-vr-headset-t2" aria-controls="sm-vr-headset-p2" aria-selected="false">Watch it</button></div></div>

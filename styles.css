@@ -59,7 +59,7 @@ dialog.search::backdrop { background: rgb(28 23 32 / .55); }
 .menu-search { display: block; width: 100%; text-align: left; padding: 10px 12px; border: 0; border-radius: var(--radius-sm); background: var(--surface-2); color: var(--text); font: 700 1rem var(--font); cursor: pointer; margin-bottom: 4px; }
 
 /* Cheat sheets (QUESTIONS §103 Q1): a guide page's examples under its headings, in columns; a page or two printed. */
-.cheat-sheet { max-width: none; }
+.cheat-sheet { max-width: none; padding: 0 clamp(1rem, 4vw, 3rem); }
 .cheat-sheet .sheet { columns: 2 22rem; column-gap: 2rem; }
 .cheat-sheet .sheet h2 { font-size: 1rem; margin: .9rem 0 .3rem; break-after: avoid; }
 .cheat-sheet .sheet pre { font-size: .8rem; margin: 0 0 .5rem; padding: .4rem .6rem; break-inside: avoid; white-space: pre-wrap; }
@@ -67,6 +67,7 @@ dialog.search::backdrop { background: rgb(28 23 32 / .55); }
     .site-header, .site-footer, dialog.search, .breadcrumbs, .on-this-page, .doc-side, .prev-next, .cheat-link, .skip-link, a.try, .stepper { display: none !important; }
     body { font-size: 11pt; background: #fff; color: #000; }
     .doc-grid { display: block; padding: 0; }
+    .cheat-sheet { padding: 0; }
     .cheat-sheet h1 { font-size: 15pt; margin: 0 0 4pt; }
     .cheat-sheet .sheet { columns: 3; column-gap: 5mm; }
     .cheat-sheet .sheet h2 { font-size: 9pt; margin: 5pt 0 2pt; }
@@ -87,3 +88,46 @@ dialog.search::backdrop { background: rgb(28 23 32 / .55); }
 .screen-map-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-bottom: 12px; color: var(--muted); font-size: .95rem; }
 .screen-map juel-image-map, .screen-map img.screen { border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); background: var(--surface); }
 .stepper-frame juel-image-map { display: block; }
+
+/* The course (SITES-PLAN §5.0, WS5a): a lesson's place and what it teaches, its end, the lists of lessons, progress. */
+.lesson-meta { color: var(--muted); font-size: .95rem; margin: -6px 0 18px; }
+.lesson-learn { background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 20px; margin: 0 0 26px; }
+.lesson-learn .eyebrow { margin: 0 0 4px; }
+.lesson-learn ul { margin: 0; padding-left: 1.2em; }
+.lesson-end { display: flex; flex-wrap: wrap; align-items: stretch; gap: 14px; margin: 36px 0 8px; padding-top: 24px; border-top: 1px solid var(--line); }
+.lesson-end .lesson-done { align-self: center; }
+.lesson-done[aria-pressed=true] { background: var(--good-bg); color: var(--good); border-color: var(--good); }
+.lesson-done[aria-pressed=true]::before { content: '✓ '; }
+.next-lesson { flex: 1 1 260px; display: flex; flex-direction: column; gap: 2px; padding: 14px 20px; border-radius: var(--radius);
+    background: var(--primary); color: var(--on-primary); text-decoration: none; box-shadow: var(--shadow); text-align: right; }
+.next-lesson:hover { background: var(--primary-hover); color: var(--on-primary); }
+.next-lesson small { font-size: .85rem; }
+.next-lesson strong { font-size: 1.15rem; }
+.next-lesson strong::after { content: ' →'; }
+.lesson-list { padding-left: 0; list-style: none; counter-reset: lesson; margin: 10px 0 18px; }
+.lesson-list > li { counter-increment: lesson; display: flex; align-items: baseline; gap: 10px; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.lesson-list > li::before { content: counter(lesson); min-width: 1.6em; color: var(--muted); font-weight: 800; }
+.lesson-list > li.done::before, .lesson-list a.done::before { color: var(--good); }
+.lesson-list > li.done::before { content: '✓'; }
+.lesson-list small, .soon small { color: var(--muted); }
+.lesson-list .soon span, span.soon { color: var(--muted); }
+.course-chapter { margin: 30px 0; }
+.course-chapter h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.course-chapter .chapter-n { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: var(--accent-text); }
+.course-chapter.soon h2 { color: var(--muted); }
+.course-chapter h2 small { font-size: .85rem; font-weight: 600; color: var(--muted); }
+.carry-on { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; padding: 20px 24px; margin: 8px 0 24px;
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow); }
+.carry-on .eyebrow { margin: 0; }
+.carry-on-words { margin: 2px 0 0; font-size: 1.1rem; font-weight: 700; }
+.doc-side .course-nav { list-style: none; padding: 0; margin: 4px 0 0; }
+.doc-side .course-nav > li { margin: 2px 0; }
+.doc-side .course-nav > li > a, .doc-side .course-nav > li > span { font-weight: 700; }
+.doc-side .course-nav ul { margin: 2px 0 10px; }
+.doc-side .course-nav .soon, .doc-side .course-nav .soon span { color: var(--muted); padding: 6px 10px; display: block; font-size: .95rem; }
+.doc-side a.done::after { content: ' ✓'; color: var(--good); font-weight: 800; }
+figure.labelled { margin: 8px 0 18px; }
+figure.labelled juel-image-map, figure.labelled img.screen { border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); background: var(--surface); }
+/* A lesson ends with its own Next lesson: the theme's Previous / Next (in page order) would point elsewhere. */
+.doc-main:has(.lesson-end) .prev-next { display: none; }
+.soon-tag { color: var(--muted); }

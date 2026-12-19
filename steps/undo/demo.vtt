@@ -1,13 +1,17 @@
 WEBVTT
 
 1
-00:00:00.016 --> 00:00:01.648
+00:00:00.040 --> 00:00:02.095
 Say you change something…
 
 2
-00:00:03.581 --> 00:00:07.160
-…Undo on the top bar takes it back (Ctrl+Z).
+00:00:02.095 --> 00:00:04.023
+Type something, and press Enter.
 
 3
-00:00:07.163 --> 00:00:10.292
+00:00:05.240 --> 00:00:08.536
+…Undo on the top bar takes it back (Ctrl+Z).
+
+4
+00:00:08.550 --> 00:00:11.439
 Redo puts it back again (Ctrl+Y).

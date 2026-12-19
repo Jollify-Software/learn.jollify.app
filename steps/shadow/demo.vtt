@@ -1,21 +1,21 @@
 WEBVTT
 
 1
-00:00:00.014 --> 00:00:03.827
+00:00:00.033 --> 00:00:01.506
 Click the thing you want to change: this heading.
 
 2
-00:00:03.827 --> 00:00:06.297
+00:00:01.506 --> 00:00:03.738
 Open Style in the Style panel…
 
 3
-00:00:06.297 --> 00:00:07.697
+00:00:03.738 --> 00:00:05.107
 …and open Shadows.
 
 4
-00:00:07.697 --> 00:00:09.503
-Press Add text shadow.
+00:00:05.107 --> 00:00:06.727
+Under Shadows, press Text.
 
 5
-00:00:09.509 --> 00:00:16.960
+00:00:06.735 --> 00:00:13.888
 The words have a shadow. Change how far it falls, how soft it is and its colour here.

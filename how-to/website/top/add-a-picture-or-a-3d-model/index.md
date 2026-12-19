@@ -40,7 +40,7 @@ Press Insert on the top bar and choose it. It goes on the page you are on.
 
 ## Top bar
 
-Things for the whole website: Insert, Theme, Undo and Redo, Help, and Export to put it online.
+Things for the whole website: Insert, Undo and Redo, Help, and Export to put it online.
 
 ## Related
 

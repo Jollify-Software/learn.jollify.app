@@ -18,7 +18,7 @@ On the Dashboard, press New, then Open a file…, and pick the Word document. Ea
 
 ## Top bar
 
-Things for the whole report: Insert, Theme, Undo and Redo, Help, and making a PDF.
+Things for the whole report: Insert, Undo and Redo, Help, and making a PDF.
 
 ## Related
 
