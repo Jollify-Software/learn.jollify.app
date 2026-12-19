@@ -32,9 +32,7 @@ Press ⚙ at the top of the Outline.
 </div>
 </section>
 
-## Steps
-
-<ol class="steps"><li><p>Press ⚙ at the top of the Outline.</p><figure class="shot"><img loading="lazy" src="../../../../steps/report-settings/step-1-800.webp" srcset="../../../../steps/report-settings/step-1-800.webp 800w, ../../../../steps/report-settings/step-1.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Press ⚙ at the top of the Outline." width="1200" height="750"></figure></li><li><p>The title, the cover, the paper size and the page numbers are here.</p><figure class="shot"><img loading="lazy" src="../../../../steps/report-settings/step-2-800.webp" srcset="../../../../steps/report-settings/step-2-800.webp 800w, ../../../../steps/report-settings/step-2.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="The title, the cover, the paper size and the page numbers are here." width="1600" height="1000"></figure></li></ol>
+<details class="written-steps" id="steps"><summary>Both steps, written out</summary><ol class="steps"><li><p>Press ⚙ at the top of the Outline.</p><figure class="shot"><img loading="lazy" src="../../../../steps/report-settings/step-1-800.webp" srcset="../../../../steps/report-settings/step-1-800.webp 800w, ../../../../steps/report-settings/step-1.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Press ⚙ at the top of the Outline." width="1200" height="750"></figure></li><li><p>The title, the cover, the paper size and the page numbers are here.</p><figure class="shot"><img loading="lazy" src="../../../../steps/report-settings/step-2-800.webp" srcset="../../../../steps/report-settings/step-2-800.webp 800w, ../../../../steps/report-settings/step-2.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="The title, the cover, the paper size and the page numbers are here." width="1600" height="1000"></figure></li></ol></details>
 
 [Try it in Jollify](https://jollify.app/app/#/report?demo=report-settings){.try}
 

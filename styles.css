@@ -10,6 +10,9 @@ main { display: block; }
 .home-sections > .section-flush { padding-top: 48px; }
 .home-sections > p:empty { display: none; }
 .hero .start-title { font-size: 1.4rem; margin-bottom: 6px; }
+.hero .made-with { color: var(--muted); font-size: .88rem; margin: 0 0 10px; }
+.hero .start-more { margin: 14px 0 0; }
+.hero .carry-on { border: 0; box-shadow: none; padding: 0; margin: 0; background: none; border-radius: 0; }
 .hero .card a.tile { font-weight: 700; }
 .card-text { border-top: 5px solid var(--accent); }
 .card-grid h2.card-title { font-size: 1.2rem; margin-bottom: 4px; }
@@ -25,6 +28,12 @@ main { display: block; }
 .doc .stepper { margin: 8px 0 12px; }
 .doc .stepper .stepper-head h2 { margin: 0; }
 .doc .steps p { margin: 0; }
+/* The steps as a list, folded under the step-through; open on paper, where the step-through is left out. */
+.written-steps { margin: 0 0 24px; }
+.written-steps > summary { display: inline-flex; align-items: center; min-height: 40px; color: var(--link); font-weight: 700; cursor: pointer; }
+.written-steps > summary::before { content: '▸'; margin-right: 8px; }
+.written-steps[open] > summary::before { content: '▾'; }
+.written-steps > .steps { margin-top: 12px; }
 .doc .steps .shot { max-width: 760px; }
 .doc > p:first-of-type { font-size: 1.12em; }
 .doc img.screen { border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); margin: 8px 0 20px; }
@@ -65,6 +74,9 @@ dialog.search::backdrop { background: rgb(28 23 32 / .55); }
 .cheat-sheet .sheet pre { font-size: .8rem; margin: 0 0 .5rem; padding: .4rem .6rem; break-inside: avoid; white-space: pre-wrap; }
 @media print {
     .site-header, .site-footer, dialog.search, .breadcrumbs, .on-this-page, .doc-side, .prev-next, .cheat-link, .skip-link, a.try, .stepper { display: none !important; }
+    .written-steps::details-content { display: block; content-visibility: visible; block-size: auto; }
+    .written-steps > summary { display: none; }
+    .steps > li { break-inside: avoid; }
     body { font-size: 11pt; background: #fff; color: #000; }
     .doc-grid { display: block; padding: 0; }
     .cheat-sheet { padding: 0; }

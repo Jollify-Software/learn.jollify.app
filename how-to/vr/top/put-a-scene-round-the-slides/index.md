@@ -32,9 +32,7 @@ Insert ▸ Scene, and choose a ready-made scene. A 360° photo can be the scene 
 </div>
 </section>
 
-## Steps
-
-<ol class="steps"><li><p>Insert ▸ Scene, and choose one: a classroom.</p><figure class="shot"><img loading="lazy" src="../../../../steps/vr-scene/step-1-800.webp" srcset="../../../../steps/vr-scene/step-1-800.webp 800w, ../../../../steps/vr-scene/step-1.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Insert ▸ Scene, and choose one: a classroom." width="1200" height="750"></figure></li><li><p>The slide’s platform stands in it now. A 360° photo can be the scene too.</p><figure class="shot"><img loading="lazy" src="../../../../steps/vr-scene/step-2-800.webp" srcset="../../../../steps/vr-scene/step-2-800.webp 800w, ../../../../steps/vr-scene/step-2.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="The slide’s platform stands in it now. A 360° photo can be the scene too." width="1600" height="1000"></figure></li></ol>
+<details class="written-steps" id="steps"><summary>Both steps, written out</summary><ol class="steps"><li><p>Insert ▸ Scene, and choose one: a classroom.</p><figure class="shot"><img loading="lazy" src="../../../../steps/vr-scene/step-1-800.webp" srcset="../../../../steps/vr-scene/step-1-800.webp 800w, ../../../../steps/vr-scene/step-1.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Insert ▸ Scene, and choose one: a classroom." width="1200" height="750"></figure></li><li><p>The slide’s platform stands in it now. A 360° photo can be the scene too.</p><figure class="shot"><img loading="lazy" src="../../../../steps/vr-scene/step-2-800.webp" srcset="../../../../steps/vr-scene/step-2-800.webp 800w, ../../../../steps/vr-scene/step-2.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="The slide’s platform stands in it now. A 360° photo can be the scene too." width="1600" height="1000"></figure></li></ol></details>
 
 [Try it in Jollify](https://jollify.app/app/#/vr?demo=vr-scene){.try}
 

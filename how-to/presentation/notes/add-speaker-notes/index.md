@@ -32,9 +32,7 @@ Open Notes under the slide and type. They show only to you, in Present ▸ Prese
 </div>
 </section>
 
-## Steps
-
-<ol class="steps"><li><p>Type what you want to say on this slide.</p><figure class="shot"><img loading="lazy" src="../../../../steps/notes/step-1-800.webp" srcset="../../../../steps/notes/step-1-800.webp 800w, ../../../../steps/notes/step-1.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="Type what you want to say on this slide." width="1600" height="1000"></figure></li><li><p>Only you see them: in Present ▸ Presenter view they are beside the slide, with a timer.</p><figure class="shot"><img loading="lazy" src="../../../../steps/notes/step-2-800.webp" srcset="../../../../steps/notes/step-2-800.webp 800w, ../../../../steps/notes/step-2.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="Only you see them: in Present ▸ Presenter view they are beside the slide, with a timer." width="1600" height="1000"></figure></li></ol>
+<details class="written-steps" id="steps"><summary>Both steps, written out</summary><ol class="steps"><li><p>Type what you want to say on this slide.</p><figure class="shot"><img loading="lazy" src="../../../../steps/notes/step-1-800.webp" srcset="../../../../steps/notes/step-1-800.webp 800w, ../../../../steps/notes/step-1.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="Type what you want to say on this slide." width="1600" height="1000"></figure></li><li><p>Only you see them: in Present ▸ Presenter view they are beside the slide, with a timer.</p><figure class="shot"><img loading="lazy" src="../../../../steps/notes/step-2-800.webp" srcset="../../../../steps/notes/step-2-800.webp 800w, ../../../../steps/notes/step-2.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="Only you see them: in Present ▸ Presenter view they are beside the slide, with a timer." width="1600" height="1000"></figure></li></ol></details>
 
 [Try it in Jollify](https://jollify.app/app/#/edit?demo=notes){.try}
 

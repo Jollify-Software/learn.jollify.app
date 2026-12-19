@@ -1,0 +1,60 @@
+[
+  {
+    "id": "index",
+    "name": "Learn Jollify: Sharing, and the Jollify app",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "course/sharing/index",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: Sharing, and the Jollify app",
+      "description": "What to send for each kind of document; then the Jollify app, its files and the phone remote."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "What to send for each kind of document; then the Jollify app, its files and the phone remote.",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  },
+  {
+    "id": "sending",
+    "name": "Learn Jollify: Sending your work",
+    "image": null,
+    "iconClass": null,
+    "class": null,
+    "route": "course/sharing/sending",
+    "isCollection": false,
+    "info": {
+      "name": "Learn Jollify: Sending your work",
+      "description": "What to send, and how: a PDF, a web page, a video, a website\u0027s address or one file with everything in it."
+    },
+    "items": [],
+    "level": 0,
+    "isActive": false,
+    "description": "What to send, and how: a PDF, a web page, a video, a website\u0027s address or one file with everything in it.",
+    "date": null,
+    "showItems": false,
+    "order": null,
+    "category": null,
+    "parent": null,
+    "hidden": false,
+    "link": null,
+    "page": null,
+    "part": null,
+    "external": false,
+    "activeOn": null,
+    "onPage": false
+  }
+]

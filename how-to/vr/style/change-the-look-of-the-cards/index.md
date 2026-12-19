@@ -32,9 +32,7 @@ Each slide shows on a card on its platform: choose their colours, fonts and size
 </div>
 </section>
 
-## Steps
-
-<ol class="steps"><li><p>The Style panel changes how the slides’ cards look: their colours, fonts and sizes.</p><figure class="shot"><img loading="lazy" src="../../../../steps/vr-style/step-1-800.webp" srcset="../../../../steps/vr-style/step-1-800.webp 800w, ../../../../steps/vr-style/step-1.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="The Style panel changes how the slides’ cards look: their colours, fonts and sizes." width="1200" height="750"></figure></li></ol>
+<details class="written-steps" id="steps"><summary>The step, written out</summary><ol class="steps"><li><p>The Style panel changes how the slides’ cards look: their colours, fonts and sizes.</p><figure class="shot"><img loading="lazy" src="../../../../steps/vr-style/step-1-800.webp" srcset="../../../../steps/vr-style/step-1-800.webp 800w, ../../../../steps/vr-style/step-1.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="The Style panel changes how the slides’ cards look: their colours, fonts and sizes." width="1200" height="750"></figure></li></ol></details>
 
 [Try it in Jollify](https://jollify.app/app/#/vr?demo=vr-style){.try}
 

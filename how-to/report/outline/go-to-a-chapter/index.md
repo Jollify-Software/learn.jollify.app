@@ -32,9 +32,7 @@ Click it in the Outline: the Writer and the Pages both go to it.
 </div>
 </section>
 
-## Steps
-
-<ol class="steps"><li><p>Click a chapter in the Outline:</p><figure class="shot"><img loading="lazy" src="../../../../steps/report-go/step-1-800.webp" srcset="../../../../steps/report-go/step-1-800.webp 800w, ../../../../steps/report-go/step-1.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Click a chapter in the Outline:" width="1200" height="750"></figure></li><li><p>the Writer shows its words, and the Pages go to where it starts.</p><figure class="shot"><img loading="lazy" src="../../../../steps/report-go/step-2-800.webp" srcset="../../../../steps/report-go/step-2-800.webp 800w, ../../../../steps/report-go/step-2.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="the Writer shows its words, and the Pages go to where it starts." width="1600" height="1000"></figure></li></ol>
+<details class="written-steps" id="steps"><summary>Both steps, written out</summary><ol class="steps"><li><p>Click a chapter in the Outline:</p><figure class="shot"><img loading="lazy" src="../../../../steps/report-go/step-1-800.webp" srcset="../../../../steps/report-go/step-1-800.webp 800w, ../../../../steps/report-go/step-1.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Click a chapter in the Outline:" width="1200" height="750"></figure></li><li><p>the Writer shows its words, and the Pages go to where it starts.</p><figure class="shot"><img loading="lazy" src="../../../../steps/report-go/step-2-800.webp" srcset="../../../../steps/report-go/step-2-800.webp 800w, ../../../../steps/report-go/step-2.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="the Writer shows its words, and the Pages go to where it starts." width="1600" height="1000"></figure></li></ol></details>
 
 [Try it in Jollify](https://jollify.app/app/#/report?demo=report-go){.try}
 

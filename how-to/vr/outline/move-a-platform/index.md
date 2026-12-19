@@ -32,9 +32,7 @@ Press Plan… in the Outline, and drag the platform on the floor plan.
 </div>
 </section>
 
-## Steps
-
-<ol class="steps"><li><p>Press Plan… in the Outline.</p><figure class="shot"><img loading="lazy" src="../../../../steps/vr-move/step-1-800.webp" srcset="../../../../steps/vr-move/step-1-800.webp 800w, ../../../../steps/vr-move/step-1.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Press Plan… in the Outline." width="1200" height="750"></figure></li><li><p>The platforms are on this floor plan: drag one to move it.</p><figure class="shot"><img loading="lazy" src="../../../../steps/vr-move/step-2-800.webp" srcset="../../../../steps/vr-move/step-2-800.webp 800w, ../../../../steps/vr-move/step-2.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="The platforms are on this floor plan: drag one to move it." width="1200" height="750"></figure></li></ol>
+<details class="written-steps" id="steps"><summary>Both steps, written out</summary><ol class="steps"><li><p>Press Plan… in the Outline.</p><figure class="shot"><img loading="lazy" src="../../../../steps/vr-move/step-1-800.webp" srcset="../../../../steps/vr-move/step-1-800.webp 800w, ../../../../steps/vr-move/step-1.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Press Plan… in the Outline." width="1200" height="750"></figure></li><li><p>The platforms are on this floor plan: drag one to move it.</p><figure class="shot"><img loading="lazy" src="../../../../steps/vr-move/step-2-800.webp" srcset="../../../../steps/vr-move/step-2-800.webp 800w, ../../../../steps/vr-move/step-2.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="The platforms are on this floor plan: drag one to move it." width="1200" height="750"></figure></li></ol></details>
 
 [Try it in Jollify](https://jollify.app/app/#/vr?demo=vr-move){.try}
 

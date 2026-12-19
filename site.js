@@ -36,6 +36,14 @@ addEventListener('DOMContentLoaded', () => {
     }
 });
 
+// The written steps are folded under their step-through: a printed page has them open (the step-through isn't printed).
+addEventListener('beforeprint', () => {
+    for (const d of document.querySelectorAll('details.written-steps:not([open])')) { d.open = true; d.dataset.printed = ''; }
+});
+addEventListener('afterprint', () => {
+    for (const d of document.querySelectorAll('details.written-steps[data-printed]')) { d.open = false; delete d.dataset.printed; }
+});
+
 // Take the tour (Tour of the screen pages): Juel's guide round the screen picture's hotspots (juel-image-map's tour()).
 addEventListener('DOMContentLoaded', () => {
     for (const button of document.querySelectorAll('[data-tour]')) {

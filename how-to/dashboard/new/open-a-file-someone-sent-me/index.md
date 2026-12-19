@@ -32,9 +32,7 @@ Press Open a file… next to New (or New ▸ Open a file…), and choose the fil
 </div>
 </section>
 
-## Steps
-
-<ol class="steps"><li><p>Open a file… opens your computer’s files: choose the PowerPoint, Word or Publisher file, and Jollify makes it something you can change.</p><figure class="shot"><img loading="lazy" src="../../../../steps/dashboard-open-file/step-1-800.webp" srcset="../../../../steps/dashboard-open-file/step-1-800.webp 800w, ../../../../steps/dashboard-open-file/step-1.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="Open a file… opens your computer’s files: choose the PowerPoint, Word or Publisher file, and Jollify makes it something you can change." width="1600" height="1000"></figure></li></ol>
+<details class="written-steps" id="steps"><summary>The step, written out</summary><ol class="steps"><li><p>Open a file… opens your computer’s files: choose the PowerPoint, Word or Publisher file, and Jollify makes it something you can change.</p><figure class="shot"><img loading="lazy" src="../../../../steps/dashboard-open-file/step-1-800.webp" srcset="../../../../steps/dashboard-open-file/step-1-800.webp 800w, ../../../../steps/dashboard-open-file/step-1.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="Open a file… opens your computer’s files: choose the PowerPoint, Word or Publisher file, and Jollify makes it something you can change." width="1600" height="1000"></figure></li></ol></details>
 
 ## New (+)
 

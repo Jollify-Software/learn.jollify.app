@@ -32,9 +32,7 @@ Press New slide at the bottom of the Outline. It goes after the slide you are on
 </div>
 </section>
 
-## Steps
-
-<ol class="steps"><li><p>Press New slide, at the bottom of the Outline.</p><figure class="shot"><img loading="lazy" src="../../../../steps/add-slide/step-1-800.webp" srcset="../../../../steps/add-slide/step-1-800.webp 800w, ../../../../steps/add-slide/step-1.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="Press New slide, at the bottom of the Outline." width="1600" height="1000"></figure></li><li><p>Here it is, after the slide you were on. Double-click its words on the slide to change them.</p><figure class="shot"><img loading="lazy" src="../../../../steps/add-slide/step-2-800.webp" srcset="../../../../steps/add-slide/step-2-800.webp 800w, ../../../../steps/add-slide/step-2.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="Here it is, after the slide you were on. Double-click its words on the slide to change them." width="1600" height="1000"></figure></li></ol>
+<details class="written-steps" id="steps"><summary>Both steps, written out</summary><ol class="steps"><li><p>Press New slide, at the bottom of the Outline.</p><figure class="shot"><img loading="lazy" src="../../../../steps/add-slide/step-1-800.webp" srcset="../../../../steps/add-slide/step-1-800.webp 800w, ../../../../steps/add-slide/step-1.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="Press New slide, at the bottom of the Outline." width="1600" height="1000"></figure></li><li><p>Here it is, after the slide you were on. Double-click its words on the slide to change them.</p><figure class="shot"><img loading="lazy" src="../../../../steps/add-slide/step-2-800.webp" srcset="../../../../steps/add-slide/step-2-800.webp 800w, ../../../../steps/add-slide/step-2.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="Here it is, after the slide you were on. Double-click its words on the slide to change them." width="1600" height="1000"></figure></li></ol></details>
 
 [Try it in Jollify](https://jollify.app/app/#/edit?demo=add-slide){.try}
 

@@ -12,6 +12,112 @@
 - [Cheat sheet: Websites](https://learn.jollify.app/cheat-sheet/website/): Every example from the Writing guide's Websites page, to print.
 - [Cheat sheet: VR presentations](https://learn.jollify.app/cheat-sheet/vr/): Every example from the Writing guide's VR presentations page, to print.
 - [Cheat sheet: Venues](https://learn.jollify.app/cheat-sheet/venues/): Every example from the Writing guide's Venues page, to print.
+- [The course](https://learn.jollify.app/course/): Jollify from the start: every screen, tab and panel, a short lesson at a time.
+- [Assets](https://learn.jollify.app/course/assets-tab/): Things you make once and use again: brands, themes, charts, shapes and more.
+- [Brands](https://learn.jollify.app/course/assets-tab/brands/): A brand keeps your logo, colours and fonts together, so every document you make can look like yours.
+- [Charts](https://learn.jollify.app/course/assets-tab/charts/): Keep a chart's figures as an asset, so one table of numbers can feed charts in any document.
+- [Diagrams](https://learn.jollify.app/course/assets-tab/diagrams/): Make a process, an org chart, a timeline or a flowchart, and use it in any presentation.
+- [Fonts](https://learn.jollify.app/course/assets-tab/fonts/): Use a font of your own: bring it in from a font file and choose it like any other.
+- [Formulas](https://learn.jollify.app/course/assets-tab/formulas/): Write a formula, such as a fraction, once, and use it in any document.
+- [Kinds of list](https://learn.jollify.app/course/assets-tab/lists/): Save a website list's columns and cards as an asset, and use the same kind of list in your other websites.
+- [Music](https://learn.jollify.app/course/assets-tab/music/): Write a tune on a stave, or bring one in, and use it in any document.
+- [References](https://learn.jollify.app/course/assets-tab/references/): Keep one list of references for several reports, typed in or brought in from Zotero, Mendeley, EndNote or Google Scholar.
+- [Shapes](https://learn.jollify.app/course/assets-tab/shapes/): Draw a shape of your own, or bring in one you have, to use on your slides.
+- [Themes](https://learn.jollify.app/course/assets-tab/themes/): A theme is a whole look of your own: design it on a sample, or on one of your own documents.
+- [What an asset is](https://learn.jollify.app/course/assets-tab/what-an-asset-is/): Assets are things you make once and use in any document: the Assets tab, its sections and each card's ⋯.
+- [Word art](https://learn.jollify.app/course/assets-tab/word-art/): Make your name or a title once, as a picture in a style, and use it in every document.
+- [Bringing in your work](https://learn.jollify.app/course/bringing-in/): PowerPoint, Google Slides, Word, Publisher and spreadsheets: what comes through.
+- [PowerPoint and Google Slides](https://learn.jollify.app/course/bringing-in/powerpoint/): Bring in a PowerPoint presentation, or one from Google Slides, keeping its look or in a Jollify theme.
+- [Publisher](https://learn.jollify.app/course/bringing-in/publisher/): Bring a Publisher file in as a report, a poster or a presentation, or a website.
+- [Spreadsheets](https://learn.jollify.app/course/bringing-in/spreadsheets/): Bring figures in from a spreadsheet for a chart, or rows for a website's list.
+- [Word](https://learn.jollify.app/course/bringing-in/word/): Bring a Word document in as a report: each main heading becomes a chapter.
+- [The Dashboard](https://learn.jollify.app/course/dashboard/): Where everything starts: making something new, finding it again, and keeping a copy of it all.
+- [A card’s ⋯ menu](https://learn.jollify.app/course/dashboard/card-menu/): Rename, duplicate, delete, export or add to a package: everything on a document's ⋯ menu.
+- [Backup and restore](https://learn.jollify.app/course/dashboard/backup/): Keep a copy of all your work in one file, and bring it back on this computer or another.
+- [Documents: finding and opening your work](https://learn.jollify.app/course/dashboard/documents/): The Documents tab: your work as cards, and how to show, search and sort them.
+- [New: making a document](https://learn.jollify.app/course/dashboard/new/): Start a document empty, from a template, from a file or from your own words.
+- [What the Dashboard is](https://learn.jollify.app/course/dashboard/what-the-dashboard-is/): The Dashboard's three tabs, and every button on it, named.
+- [Every editor](https://learn.jollify.app/course/every-editor/): What works the same in every kind of document.
+- [Export](https://learn.jollify.app/course/every-editor/export/): Make something to send, share or print: a PDF, a web page, a video, pictures and more.
+- [Help: How to…, Show me and tours](https://learn.jollify.app/course/every-editor/help/): Help is built into every editor: a tour, How to… answers, Show me, the Writing guide and each panel's ?.
+- [Insert and Theme](https://learn.jollify.app/course/every-editor/insert-and-theme/): Put things into a document with Insert, and change how the whole document looks.
+- [Keyboard shortcuts](https://learn.jollify.app/course/every-editor/keyboard-shortcuts/): The keys that save you time in every editor, and where to find the full list.
+- [Panels: moving, resizing and keeping your layout](https://learn.jollify.app/course/every-editor/panels/): Make the editor's panels wider or narrower, fold them away, move them, and put them back as they started.
+- [The top bar](https://learn.jollify.app/course/every-editor/top-bar/): The bar along the top of every editor: the Jollify logo's menu, the name, Insert, Undo, Help, Write, Design and Split, Export and Present.
+- [Undo, redo and saving](https://learn.jollify.app/course/every-editor/undo-and-saving/): Take a change back, bring it back, and how Jollify keeps your work as you go.
+- [Write, Design and Split](https://learn.jollify.app/course/every-editor/write-design-split/): Work on the words, on the look, or both side by side: the three ways to see a document.
+- [Files](https://learn.jollify.app/course/files/): The pictures, videos, sounds and other files your documents use.
+- [Bringing files in](https://learn.jollify.app/course/files/bringing-files-in/): Upload files and folders, drop them in, paste a screenshot, or unpack a zip into your Library.
+- [Moving, renaming and deleting](https://learn.jollify.app/course/files/moving-renaming-deleting/): Rename, move, copy, download and delete files, and what happens to the documents that use them.
+- [The Files tab](https://learn.jollify.app/course/files/files-tab/): Your Library on the Files tab: folders, finding a file, looking at one, and every button, named.
+- [Using a file in a document](https://learn.jollify.app/course/files/using-a-file/): Put a picture, video, sound or 3D model from your Library into a document, and mend a missing one.
+- [What a file is](https://learn.jollify.app/course/files/what-a-file-is/): Files are the pictures, videos, sounds and other things your documents use: how they differ from documents.
+- [Virtual layouts](https://learn.jollify.app/course/layouts/): A floor plan you can walk round in 3D.
+- [Make your first walk-through](https://learn.jollify.app/course/layouts/first-layout/): Draw a building's rooms and doors on a plan, see it in 3D, and walk round it.
+- [Outline](https://learn.jollify.app/course/layouts/outline/): The storeys and the rooms on each: add a floor above, or one under the ground.
+- [Plan](https://learn.jollify.app/course/layouts/plan/): Draw rooms, doors and walls on the floor plan, hang pictures, and put up signs.
+- [Properties](https://learn.jollify.app/course/layouts/properties/): The room, door or wall you chose: its name, size, colours, and what covers its walls.
+- [Scene](https://learn.jollify.app/course/layouts/scene/): The place in 3D, built as you draw: look from above, or walk round at eye height.
+- [The layout screen](https://learn.jollify.app/course/layouts/the-screen/): The parts of the virtual layout screen, and what each is for, every control named.
+- [Top bar: walking round it](https://learn.jollify.app/course/layouts/top-bar/): Walk round your layout full screen at eye height, and send it to visitors.
+- [Notes](https://learn.jollify.app/course/notes/): Quick words you can turn into something bigger.
+- [From a note to a document](https://learn.jollify.app/course/notes/note-to-document/): Turn a note into a presentation or a report with one press; the note stays as it was.
+- [What a note is](https://learn.jollify.app/course/notes/what-a-note-is/): A note is words written quickly, with no design to think about, that can become a presentation or a report later.
+- [Writing a note](https://learn.jollify.app/course/notes/writing-a-note/): Write a note the way you'd write anywhere: headings, lists and plain lines.
+- [Packages](https://learn.jollify.app/course/packages/): Several documents in one file, to send to anyone.
+- [Details](https://learn.jollify.app/course/packages/details/): The chosen item's title and picture, or the package's own.
+- [Items](https://learn.jollify.app/course/packages/items/): What's in the package, in order: add, move, group and remove items.
+- [Top bar: one file to send](https://learn.jollify.app/course/packages/sending/): Send the package's file to someone, to open in the Jollify app.
+- [What a package is](https://learn.jollify.app/course/packages/what-a-package-is/): A package puts several documents in one file, in the order you choose, to open in the Jollify app.
+- [Presentations](https://learn.jollify.app/course/presentations/): Slides that move, with notes, a presenter view and a phone remote; and posters.
+- [Animate](https://learn.jollify.app/course/presentations/animate/): Make things appear on a click, in the order you choose, or flowing from one slide to the next.
+- [Designer](https://learn.jollify.app/course/presentations/designer/): Your slide as people will see it: change its words, and move, turn or resize anything on it.
+- [Editor](https://learn.jollify.app/course/presentations/editor/): Type your whole presentation as words: three dashes start a new slide, and the Designer follows.
+- [Make your first presentation](https://learn.jollify.app/course/presentations/first-presentation/): A short talk of your own in about five minutes: start from a template, put your words in, and present it.
+- [Notes](https://learn.jollify.app/course/presentations/notes/): Write what you want to say on each slide: only you see it, in the presenter view.
+- [Outline](https://learn.jollify.app/course/presentations/outline/): Every slide in order: add, move, copy, hide and delete slides in the Outline.
+- [Posters](https://learn.jollify.app/course/presentations/posters/): A poster or flyer is a one-slide presentation the size of paper: make one and print it.
+- [Presenting](https://learn.jollify.app/course/presentations/presenting/): Show your presentation full screen, from any slide, with your notes and a timer, or record it with your voice.
+- [Split words into letters](https://learn.jollify.app/course/presentations/split-into/): Cut a heading into words, letters or lines, then colour, move, turn or animate each piece on its own.
+- [Style panel](https://learn.jollify.app/course/presentations/style/): How the thing you chose looks: colours, fonts, sizes, shadows, shapes, and things that change as the presentation goes on.
+- [The presentation screen](https://learn.jollify.app/course/presentations/the-screen/): The parts of the presentation screen, and what each is for, every control named.
+- [Top bar](https://learn.jollify.app/course/presentations/top-bar/): The presentation's own top bar: Insert, Theme, Export and Present, and what each offers.
+- [Writing guide](https://learn.jollify.app/course/presentations/writing-guide/): What you can type in the Editor, each with an example you can put in with one press.
+- [Reports](https://learn.jollify.app/course/reports/): Printed pages with a cover, contents and charts, and a PDF.
+- [Make your first report](https://learn.jollify.app/course/reports/first-report/): Start a report from a template, write a chapter, add a callout and a chart, and save it as a PDF.
+- [Outline](https://learn.jollify.app/course/reports/outline/): The report's chapters in order, and its settings: title, cover and paper.
+- [Pages](https://learn.jollify.app/course/reports/pages/): The report laid out as printed pages, as you write: change words and choose things to style.
+- [Printing and PDF](https://learn.jollify.app/course/reports/printing/): Print your report, or save it as a PDF to send.
+- [Style panel](https://learn.jollify.app/course/reports/style/): How the thing you chose on the pages looks: colours, fonts and sizes.
+- [The report screen](https://learn.jollify.app/course/reports/the-screen/): The parts of the report screen, and what each is for, every control named.
+- [Top bar](https://learn.jollify.app/course/reports/top-bar/): The report's top bar: Insert, Export and Print preview.
+- [Writer](https://learn.jollify.app/course/reports/writer/): Write the report as words: each main heading starts a chapter, and the pages follow as you type.
+- [Sharing, and the Jollify app](https://learn.jollify.app/course/sharing/): What to send for each kind of document; then the Jollify app, its files and the phone remote.
+- [Sending your work](https://learn.jollify.app/course/sharing/sending/): What to send, and how: a PDF, a web page, a video, a website's address or one file with everything in it.
+- [Start here](https://learn.jollify.app/course/start-here/): What Jollify makes, how to open it, a first look round, and where your work is kept.
+- [Opening Jollify](https://learn.jollify.app/course/start-here/opening-jollify/): Open Jollify in your browser, with nothing to install, and find your way back to it.
+- [What Jollify is](https://learn.jollify.app/course/start-here/what-jollify-is/): The five kinds of document Jollify makes, and the two that help you with them.
+- [Where your work is kept](https://learn.jollify.app/course/start-here/where-your-work-is-kept/): Your work stays in your browser on this computer: what that means, how to keep a copy, and how to move it.
+- [Your first look round](https://learn.jollify.app/course/start-here/first-look-round/): Make a presentation from a template, look round its editor, present it and come back: two minutes.
+- [VR presentations](https://learn.jollify.app/course/vr/): Each slide a platform you stand on, in a world you can look round.
+- [Editor](https://learn.jollify.app/course/vr/editor/): Type the slides: each heading is a slide on its own platform, with notes and quizzes.
+- [Looking round and headsets](https://learn.jollify.app/course/vr/headsets/): Show your VR presentation in a headset, or on a screen for anyone without one.
+- [Make your first VR presentation](https://learn.jollify.app/course/vr/first-vr/): Make a presentation people walk through in VR: each slide a platform in a 3D world, then show it in a headset.
+- [Outline](https://learn.jollify.app/course/vr/outline/): The storeys and what stands on each, and the floor plan where the platforms are placed.
+- [Scene](https://learn.jollify.app/course/vr/scene/): The world round your slides in 3D: look round it, and give it a scene or a 360° photo.
+- [Style panel](https://learn.jollify.app/course/vr/style/): Change the look of the cards your slides show on.
+- [The VR screen](https://learn.jollify.app/course/vr/the-screen/): The parts of the VR presentation screen, and what each is for, every control named.
+- [Top bar](https://learn.jollify.app/course/vr/top-bar/): The VR presentation's top bar: Insert, with its scenes, and Export.
+- [Websites](https://learn.jollify.app/course/websites/): Pages, a menu and a look, ready to put online.
+- [Lists of cards](https://learn.jollify.app/course/websites/lists-of-cards/): Your team, your events, your opening hours: a list whose rows show as cards on a page.
+- [Make your first website](https://learn.jollify.app/course/websites/first-website/): Start a website from a template, add pages, change the menu, and put it online.
+- [Outline](https://learn.jollify.app/course/websites/outline/): The website's pages, the menu's order, its lists, and its settings.
+- [Preview](https://learn.jollify.app/course/websites/preview/): The page as visitors will see it: change words and choose things to style.
+- [Putting it online](https://learn.jollify.app/course/websites/putting-it-online/): Put your website on the internet, or save it ready to upload to your own web host.
+- [Style panel](https://learn.jollify.app/course/websites/style/): How the thing you chose in the Preview looks: colours, fonts and sizes.
+- [The website screen](https://learn.jollify.app/course/websites/the-screen/): The parts of the website screen, and what each is for, every control named.
+- [Top bar](https://learn.jollify.app/course/websites/top-bar/): The website's top bar: Insert, Export and View site, and selling things in a shop website.
+- [Writer](https://learn.jollify.app/course/websites/writer/): Type a page as words: each heading under the title is a panel on the page.
 - [How to…](https://learn.jollify.app/how-to/): Answers to what people ask, screen by screen, in plain words.
 - [Dashboard](https://learn.jollify.app/how-to/dashboard/): How to… on the Dashboard.
 - [Assets](https://learn.jollify.app/how-to/dashboard/assets-panel/): Things you use again and again: brands (your logo, colours and fonts), charts, diagrams, shapes, pictures, formulas, music and kinds of list for websites.

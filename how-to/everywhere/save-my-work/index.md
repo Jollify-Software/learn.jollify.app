@@ -35,9 +35,7 @@ Your work is kept in this browser as you go: you don’t need to press anything.
 </div>
 </section>
 
-### Steps {#steps-saved}
-
-<ol class="steps"><li><p>Saved, down here, means your work is kept in this browser as you go.</p><figure class="shot"><img loading="lazy" src="../../../steps/saved/step-1-800.webp" srcset="../../../steps/saved/step-1-800.webp 800w, ../../../steps/saved/step-1.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Saved, down here, means your work is kept in this browser as you go." width="1200" height="750"></figure></li><li><p>To keep a copy somewhere else, or send it to someone, use Export.</p><figure class="shot"><img loading="lazy" src="../../../steps/saved/step-2-800.webp" srcset="../../../steps/saved/step-2-800.webp 800w, ../../../steps/saved/step-2.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="To keep a copy somewhere else, or send it to someone, use Export." width="1200" height="750"></figure></li></ol>
+<details class="written-steps" id="steps-saved"><summary>Both steps, written out</summary><ol class="steps"><li><p>Saved, down here, means your work is kept in this browser as you go.</p><figure class="shot"><img loading="lazy" src="../../../steps/saved/step-1-800.webp" srcset="../../../steps/saved/step-1-800.webp 800w, ../../../steps/saved/step-1.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Saved, down here, means your work is kept in this browser as you go." width="1200" height="750"></figure></li><li><p>To keep a copy somewhere else, or send it to someone, use Export.</p><figure class="shot"><img loading="lazy" src="../../../steps/saved/step-2-800.webp" srcset="../../../steps/saved/step-2-800.webp 800w, ../../../steps/saved/step-2.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="To keep a copy somewhere else, or send it to someone, use Export." width="1200" height="750"></figure></li></ol></details>
 
 [Try it in Jollify](https://jollify.app/app/#/edit?demo=saved){.try}
 
@@ -58,9 +56,7 @@ Your work is kept in this browser as you go: you don’t need to press anything.
 </div>
 </section>
 
-### Steps {#steps-report-saved}
-
-<ol class="steps"><li><p>Your report is kept in this browser as you work: there is nothing to press.</p><figure class="shot"><img loading="lazy" src="../../../steps/report-saved/step-1-800.webp" srcset="../../../steps/report-saved/step-1-800.webp 800w, ../../../steps/report-saved/step-1.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="Your report is kept in this browser as you work: there is nothing to press." width="1600" height="1000"></figure></li><li><p>To keep a copy somewhere else, or send it to someone, use Export.</p><figure class="shot"><img loading="lazy" src="../../../steps/report-saved/step-2-800.webp" srcset="../../../steps/report-saved/step-2-800.webp 800w, ../../../steps/report-saved/step-2.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="To keep a copy somewhere else, or send it to someone, use Export." width="1200" height="750"></figure></li></ol>
+<details class="written-steps" id="steps-report-saved"><summary>Both steps, written out</summary><ol class="steps"><li><p>Your report is kept in this browser as you work: there is nothing to press.</p><figure class="shot"><img loading="lazy" src="../../../steps/report-saved/step-1-800.webp" srcset="../../../steps/report-saved/step-1-800.webp 800w, ../../../steps/report-saved/step-1.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="Your report is kept in this browser as you work: there is nothing to press." width="1600" height="1000"></figure></li><li><p>To keep a copy somewhere else, or send it to someone, use Export.</p><figure class="shot"><img loading="lazy" src="../../../steps/report-saved/step-2-800.webp" srcset="../../../steps/report-saved/step-2-800.webp 800w, ../../../steps/report-saved/step-2.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="To keep a copy somewhere else, or send it to someone, use Export." width="1200" height="750"></figure></li></ol></details>
 
 [Try it in Jollify](https://jollify.app/app/#/report?demo=report-saved){.try}
 
@@ -81,9 +77,7 @@ Your work is kept in this browser as you go: you don’t need to press anything.
 </div>
 </section>
 
-### Steps {#steps-website-saved}
-
-<ol class="steps"><li><p>Your website is kept in this browser as you work: there is nothing to press.</p><figure class="shot"><img loading="lazy" src="../../../steps/website-saved/step-1-800.webp" srcset="../../../steps/website-saved/step-1-800.webp 800w, ../../../steps/website-saved/step-1.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="Your website is kept in this browser as you work: there is nothing to press." width="1600" height="1000"></figure></li><li><p>To keep a copy somewhere else, or send it to someone, use Export.</p><figure class="shot"><img loading="lazy" src="../../../steps/website-saved/step-2-800.webp" srcset="../../../steps/website-saved/step-2-800.webp 800w, ../../../steps/website-saved/step-2.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="To keep a copy somewhere else, or send it to someone, use Export." width="1200" height="750"></figure></li></ol>
+<details class="written-steps" id="steps-website-saved"><summary>Both steps, written out</summary><ol class="steps"><li><p>Your website is kept in this browser as you work: there is nothing to press.</p><figure class="shot"><img loading="lazy" src="../../../steps/website-saved/step-1-800.webp" srcset="../../../steps/website-saved/step-1-800.webp 800w, ../../../steps/website-saved/step-1.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="Your website is kept in this browser as you work: there is nothing to press." width="1600" height="1000"></figure></li><li><p>To keep a copy somewhere else, or send it to someone, use Export.</p><figure class="shot"><img loading="lazy" src="../../../steps/website-saved/step-2-800.webp" srcset="../../../steps/website-saved/step-2-800.webp 800w, ../../../steps/website-saved/step-2.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="To keep a copy somewhere else, or send it to someone, use Export." width="1200" height="750"></figure></li></ol></details>
 
 [Try it in Jollify](https://jollify.app/app/#/site?demo=website-saved){.try}
 
@@ -104,9 +98,7 @@ Your work is kept in this browser as you go: you don’t need to press anything.
 </div>
 </section>
 
-### Steps {#steps-layout-saved}
-
-<ol class="steps"><li><p>Your layout is kept in this browser as you work: there is nothing to press.</p><figure class="shot"><img loading="lazy" src="../../../steps/layout-saved/step-1-800.webp" srcset="../../../steps/layout-saved/step-1-800.webp 800w, ../../../steps/layout-saved/step-1.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="Your layout is kept in this browser as you work: there is nothing to press." width="1600" height="1000"></figure></li><li><p>To keep a copy somewhere else, or send it to someone, use Export.</p><figure class="shot"><img loading="lazy" src="../../../steps/layout-saved/step-2-800.webp" srcset="../../../steps/layout-saved/step-2-800.webp 800w, ../../../steps/layout-saved/step-2.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="To keep a copy somewhere else, or send it to someone, use Export." width="1200" height="750"></figure></li></ol>
+<details class="written-steps" id="steps-layout-saved"><summary>Both steps, written out</summary><ol class="steps"><li><p>Your layout is kept in this browser as you work: there is nothing to press.</p><figure class="shot"><img loading="lazy" src="../../../steps/layout-saved/step-1-800.webp" srcset="../../../steps/layout-saved/step-1-800.webp 800w, ../../../steps/layout-saved/step-1.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="Your layout is kept in this browser as you work: there is nothing to press." width="1600" height="1000"></figure></li><li><p>To keep a copy somewhere else, or send it to someone, use Export.</p><figure class="shot"><img loading="lazy" src="../../../steps/layout-saved/step-2-800.webp" srcset="../../../steps/layout-saved/step-2-800.webp 800w, ../../../steps/layout-saved/step-2.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="To keep a copy somewhere else, or send it to someone, use Export." width="1200" height="750"></figure></li></ol></details>
 
 [Try it in Jollify](https://jollify.app/app/#/layout?demo=layout-saved){.try}
 
@@ -127,9 +119,7 @@ Your work is kept in this browser as you go: you don’t need to press anything.
 </div>
 </section>
 
-### Steps {#steps-vr-saved}
-
-<ol class="steps"><li><p>Your VR presentation is kept in this browser as you work: there is nothing to press.</p><figure class="shot"><img loading="lazy" src="../../../steps/vr-saved/step-1-800.webp" srcset="../../../steps/vr-saved/step-1-800.webp 800w, ../../../steps/vr-saved/step-1.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="Your VR presentation is kept in this browser as you work: there is nothing to press." width="1600" height="1000"></figure></li><li><p>To keep a copy somewhere else, or send it to someone, use Export.</p><figure class="shot"><img loading="lazy" src="../../../steps/vr-saved/step-2-800.webp" srcset="../../../steps/vr-saved/step-2-800.webp 800w, ../../../steps/vr-saved/step-2.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="To keep a copy somewhere else, or send it to someone, use Export." width="1200" height="750"></figure></li></ol>
+<details class="written-steps" id="steps-vr-saved"><summary>Both steps, written out</summary><ol class="steps"><li><p>Your VR presentation is kept in this browser as you work: there is nothing to press.</p><figure class="shot"><img loading="lazy" src="../../../steps/vr-saved/step-1-800.webp" srcset="../../../steps/vr-saved/step-1-800.webp 800w, ../../../steps/vr-saved/step-1.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="Your VR presentation is kept in this browser as you work: there is nothing to press." width="1600" height="1000"></figure></li><li><p>To keep a copy somewhere else, or send it to someone, use Export.</p><figure class="shot"><img loading="lazy" src="../../../steps/vr-saved/step-2-800.webp" srcset="../../../steps/vr-saved/step-2-800.webp 800w, ../../../steps/vr-saved/step-2.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="To keep a copy somewhere else, or send it to someone, use Export." width="1200" height="750"></figure></li></ol></details>
 
 [Try it in Jollify](https://jollify.app/app/#/vr?demo=vr-saved){.try}
 

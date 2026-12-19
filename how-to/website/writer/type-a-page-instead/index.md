@@ -32,9 +32,7 @@ Press Write (or Split). Each heading under the page’s title is a panel on the 
 </div>
 </section>
 
-## Steps
-
-<ol class="steps"><li><p>Type in the Writer…</p><figure class="shot"><img loading="lazy" src="../../../../steps/site-write/step-1-800.webp" srcset="../../../../steps/site-write/step-1-800.webp 800w, ../../../../steps/site-write/step-1.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Type in the Writer…" width="1200" height="750"></figure></li><li><p>…and the Preview shows it as visitors will see it.</p><figure class="shot"><img loading="lazy" src="../../../../steps/site-write/step-2-800.webp" srcset="../../../../steps/site-write/step-2-800.webp 800w, ../../../../steps/site-write/step-2.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="…and the Preview shows it as visitors will see it." width="1600" height="1000"></figure></li></ol>
+<details class="written-steps" id="steps"><summary>Both steps, written out</summary><ol class="steps"><li><p>Type in the Writer…</p><figure class="shot"><img loading="lazy" src="../../../../steps/site-write/step-1-800.webp" srcset="../../../../steps/site-write/step-1-800.webp 800w, ../../../../steps/site-write/step-1.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Type in the Writer…" width="1200" height="750"></figure></li><li><p>…and the Preview shows it as visitors will see it.</p><figure class="shot"><img loading="lazy" src="../../../../steps/site-write/step-2-800.webp" srcset="../../../../steps/site-write/step-2-800.webp 800w, ../../../../steps/site-write/step-2.webp 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="…and the Preview shows it as visitors will see it." width="1600" height="1000"></figure></li></ol></details>
 
 [Try it in Jollify](https://jollify.app/app/#/site?demo=site-write){.try}
 

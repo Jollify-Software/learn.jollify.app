@@ -32,9 +32,7 @@ Press Export ▸ Put it online… ▸ Download the website, and unzip the file. 
 </div>
 </section>
 
-## Steps
-
-<ol class="steps"><li><p>Press Export on the top bar.</p><figure class="shot"><img loading="lazy" src="../../../../steps/site-online/step-1-800.webp" srcset="../../../../steps/site-online/step-1-800.webp 800w, ../../../../steps/site-online/step-1.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Press Export on the top bar." width="1200" height="750"></figure></li><li><p>Put it online… has the website ready for a host, with the steps for a few of them.</p><figure class="shot"><img loading="lazy" src="../../../../steps/site-online/step-2-800.webp" srcset="../../../../steps/site-online/step-2-800.webp 800w, ../../../../steps/site-online/step-2.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Put it online… has the website ready for a host, with the steps for a few of them." width="1200" height="750"></figure></li></ol>
+<details class="written-steps" id="steps"><summary>Both steps, written out</summary><ol class="steps"><li><p>Press Export on the top bar.</p><figure class="shot"><img loading="lazy" src="../../../../steps/site-online/step-1-800.webp" srcset="../../../../steps/site-online/step-1-800.webp 800w, ../../../../steps/site-online/step-1.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Press Export on the top bar." width="1200" height="750"></figure></li><li><p>Put it online… has the website ready for a host, with the steps for a few of them.</p><figure class="shot"><img loading="lazy" src="../../../../steps/site-online/step-2-800.webp" srcset="../../../../steps/site-online/step-2-800.webp 800w, ../../../../steps/site-online/step-2.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Put it online… has the website ready for a host, with the steps for a few of them." width="1200" height="750"></figure></li></ol></details>
 
 [Try it in Jollify](https://jollify.app/app/#/site?demo=site-online){.try}
 

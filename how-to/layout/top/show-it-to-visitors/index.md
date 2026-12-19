@@ -32,9 +32,7 @@ Press Walk through to visit it full screen, or Export to send it.
 </div>
 </section>
 
-## Steps
-
-<ol class="steps"><li><p>Walk through opens it full screen in a new window, to walk round.</p><figure class="shot"><img loading="lazy" src="../../../../steps/layout-walk/step-1-800.webp" srcset="../../../../steps/layout-walk/step-1-800.webp 800w, ../../../../steps/layout-walk/step-1.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Walk through opens it full screen in a new window, to walk round." width="1200" height="750"></figure></li><li><p>Export makes a copy to send, or to put online.</p><figure class="shot"><img loading="lazy" src="../../../../steps/layout-walk/step-2-800.webp" srcset="../../../../steps/layout-walk/step-2-800.webp 800w, ../../../../steps/layout-walk/step-2.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Export makes a copy to send, or to put online." width="1200" height="750"></figure></li></ol>
+<details class="written-steps" id="steps"><summary>Both steps, written out</summary><ol class="steps"><li><p>Walk through opens it full screen in a new window, to walk round.</p><figure class="shot"><img loading="lazy" src="../../../../steps/layout-walk/step-1-800.webp" srcset="../../../../steps/layout-walk/step-1-800.webp 800w, ../../../../steps/layout-walk/step-1.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Walk through opens it full screen in a new window, to walk round." width="1200" height="750"></figure></li><li><p>Export makes a copy to send, or to put online.</p><figure class="shot"><img loading="lazy" src="../../../../steps/layout-walk/step-2-800.webp" srcset="../../../../steps/layout-walk/step-2-800.webp 800w, ../../../../steps/layout-walk/step-2.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Export makes a copy to send, or to put online." width="1200" height="750"></figure></li></ol></details>
 
 [Try it in Jollify](https://jollify.app/app/#/layout?demo=layout-walk){.try}
 
